@@ -1,35 +1,35 @@
 {
- "aggiornato": "2026-11-28T14:13:18+00:00",
+ "aggiornato": "2026-11-28T21:45:55+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-11-28T14:13:18+00:00",
-   "ultimo_ok": "2026-11-28T14:13:18+00:00"
+   "controllato": "2026-11-28T21:45:55+00:00",
+   "ultimo_ok": "2026-11-28T21:45:55+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-11-28T14:13:18+00:00",
-   "ultimo_ok": "2026-11-28T14:13:18+00:00"
+   "controllato": "2026-11-28T21:45:55+00:00",
+   "ultimo_ok": "2026-11-28T21:45:55+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-11-28T14:13:18+00:00",
-   "ultimo_ok": "2026-11-28T14:13:18+00:00"
+   "controllato": "2026-11-28T21:45:55+00:00",
+   "ultimo_ok": "2026-11-28T21:45:55+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 26,
-   "controllato": "2026-11-28T14:13:18+00:00",
-   "ultimo_ok": "2026-11-28T14:13:18+00:00"
+   "voci": 27,
+   "controllato": "2026-11-28T21:45:55+00:00",
+   "ultimo_ok": "2026-11-28T21:45:55+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
-   "voci": 29,
-   "controllato": "2026-11-28T14:13:18+00:00",
-   "ultimo_ok": "2026-11-28T14:13:18+00:00"
+   "voci": 30,
+   "controllato": "2026-11-28T21:45:55+00:00",
+   "ultimo_ok": "2026-11-28T21:45:55+00:00"
   }
  },
  "notizie": [
@@ -65,6 +65,28 @@
     "scuole in carcere"
    ],
    "id": "d2bc6e20d953",
+   "raccolto": "2026-11-28",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/sostituzione-docenti-assenti-la-comunicazione-tramite-sms-o-messaggio-whatsapp-e-inopportuno-e-senza-valore-legale",
+   "titolo": "Sostituzione docenti assenti, la comunicazione tramite sms o messaggio whatsapp è inopportuna e senza valore legale",
+   "abstract": "Una docente X ci chiede se è normale il fatto che molto spesso le arriva, sul proprio cellulare privato, il seguente messaggio: “Buonasera, domani dovrai fare supplenza nella classe 4 C alla seconda ora. Grazie!“. Il messaggio, riferisce la docente X, è inviato da una delle…",
+   "data": "2026-11-28",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Dirigenti",
+    "Docenti",
+    "Ordine di servizio",
+    "Sostituzioni",
+    "WhatsApp"
+   ],
+   "id": "a1e8682d8825",
    "raccolto": "2026-11-28",
    "sezioni": [
     "riforme",
@@ -125,6 +147,27 @@
    "raccolto": "2026-11-28",
    "sezioni": [
     "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/ponte-dellimmacolata-2026-ecco-dove-non-ci-sara-lezione-il-7-dicembre-il-calendario-scolastico/",
+   "titolo": "Ponte dell’Immacolata 2026, ecco dove non ci sarà lezione il 7 dicembre: il calendario scolastico",
+   "abstract": "Quest'anno l'Immacolata cade di martedì 8 dicembre, e in 13 regioni il calendario scolastico ha previsto il ponte. Lunedì 7 dicembre le lezioni sono sospese, così la domenica e la festa sono collegate da un giorno di scuola in meno. Nel resto d'Italia, invece, si torna in classe…",
+   "data": "2026-11-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "Studenti",
+    "calendario scolastico"
+   ],
+   "id": "82a12acdf7c0",
+   "raccolto": "2026-11-28",
+   "sezioni": [
+    "studenti",
+    "personale"
    ],
    "superiori": false
   },
@@ -243,6 +286,24 @@
    "superiori": false
   },
   {
+   "url": "https://www.tecnicadellascuola.it/il-bambino-che-sognava-una-scuola-per-tutti-una-fiaba-per-ricordare-i-120-anni-dalla-nascita-di-gesualdo-nosengo-educatore-e-pedagogista",
+   "titolo": "Il bambino che sognava una scuola per tutti. Una fiaba per ricordare i 120 anni dalla nascita di Gesualdo Nosengo, educatore e pedagogista",
+   "abstract": "La collana “Piccole Fiabe per cittadine/i di domani”diretta da Simona Barberio, si arricchisce dell’incontro con un nuovo personaggio storico della scuola italiana: Gesualdo Nosengo, il primo insegnante laico di religione nelle aule scolastiche. Ogni fiaba civica realizza un…",
+   "data": "2026-11-28",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Educazione civica"
+   ],
+   "id": "cf6dacfe9851",
+   "raccolto": "2026-11-28",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.orizzontescuola.it/ia-in-classe-dalla-global-privacy-assembly-una-risoluzione-per-proteggere-gli-studenti-dati-mai-per-la-pubblicita-decisioni-non-solo-allalgoritmo-e-chatbot-che-dicano-di-essere-macchine/",
    "titolo": "IA a scuola, i chatbot non devono fingersi esseri umani né assecondare gli studenti. No ai dati per scopi pubblicitari. Le raccomandazioni della Global Privacy Assembly",
    "abstract": "I dati che bambini e ragazzi lasciano usando l'intelligenza artificiale a scuola non devono essere usati per scopi commerciali o pubblicitari. Le decisioni che li riguardano, poi, non dovrebbero dipendere solo da un algoritmo, e i chatbot dovrebbero avvisare con chiarezza che…",
@@ -281,6 +342,24 @@
     "studenti"
    ],
    "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/gestione-dei-questionari-di-autovalutazione-distituto-scarica-il-regolamento/",
+   "titolo": "Gestione dei questionari di autovalutazione d’Istituto. Scarica il regolamento",
+   "abstract": "I questionari di autovalutazione rappresentano uno strumento fondamentale per monitorare la qualità del servizio scolastico, il benessere organizzativo e l’efficacia delle azioni educative, in coerenza con il Rapporto di Autovalutazione (RAV) e il Piano di Miglioramento (PdM)…",
+   "data": "2026-11-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Gestire la scuola"
+   ],
+   "id": "53ef75489d9c",
+   "raccolto": "2026-11-28",
+   "sezioni": [
+    "riforme",
+    "studenti"
+   ],
+   "superiori": false
   },
   {
    "url": "https://www.tecnicadellascuola.it/funzioni-strumentali-docenti-chi-decide-ruoli-e-compensi-tra-collegio-e-contrattazione-distituto",
@@ -357,6 +436,44 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/dalla-scuola-al-lavoro-il-quattro-in-matematica-e-una-palestra-gratis-non-ci-sara-sempre-il-genitore-pronto-a-difenderti/",
+   "titolo": "Dalla scuola al lavoro: “Il quattro in matematica è una palestra gratis. Non ci sarà sempre il genitore pronto a difenderti”",
+   "abstract": "Un brutto voto portato a casa da scuola — come un “quattro in matematica” — dovrebbe essere il punto di partenza per capire dove intervenire e rimboccarsi le maniche, ma spesso diventa il pretesto per aprire un contenzioso tra famiglia e docenti: è su questo meccanismo educativo…",
+   "data": "2026-11-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "bcf00c5690e5",
+   "raccolto": "2026-11-28",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/carlo-acutis-dedicata-la-sala-della-scuola-per-genitori-alla-cerimonia-la-madre-antonia-salzano",
+   "titolo": "Carlo Acutis, dedicata la sala della Scuola per Genitori, alla cerimonia la madre Antonia Salzano",
+   "abstract": "A Lecce la sala conferenze di Masseria Tagliatelle porta da oggi il nome di San Carlo Acutis. La cerimonia di intitolazione si è svolta ieri, venerdì 27 novembre, alla presenza della madre del giovane santo, Antonia Salzano, ed è legata alla Scuola per Genitori “La vita è…",
+   "data": "2026-11-28",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "carlo acutis"
+   ],
+   "id": "201c28f14f17",
+   "raccolto": "2026-11-28",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.tecnicadellascuola.it/bocciata-con-4-insufficienze-la-famiglia-ricorre-al-tar-non-siamo-stati-informati-il-giudice-respinge-il-registro-elettronico-basta",
    "titolo": "Bocciata con 4 insufficienze, la famiglia ricorre al TAR: “Non siamo stati informati”. Il giudice respinge: “Il registro elettronico basta”",
    "abstract": "Il Tribunale Amministrativo Regionale per l’Emilia-Romagna (Sezione Prima), con la sentenza n. 01793/2026, ha respinto il ricorso presentato dalla madre di una studentessa di un Istituto Superiore di Modena, confermando la piena legittimità della bocciatura deliberata dal…",
@@ -369,6 +486,23 @@
     "Tar"
    ],
    "id": "2bc0fa70e6cd",
+   "raccolto": "2026-11-28",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/arriva-a-scuola-il-robot-assistente-che-gira-tra-i-banchi-e-segnala-gli-errori-ma-senza-sgridare-gli-alunni-la-dimostrazione-in-una-primaria/",
+   "titolo": "Arriva a scuola il robot assistente che gira tra i banchi e segnala gli errori, ma senza sgridare gli alunni. La dimostrazione in una primaria",
+   "abstract": "Saprà dirti che hai sbagliato un'operazione, ma non capirà mai se sei triste. Anzi: non dovrà capirlo. È la regola scelta per Vita Boy, il robot umanoide che un giorno potrebbe affiancare le maestre in classe e che in questi giorni ha fatto la sua prima apparizione in una scuola…",
+   "data": "2026-11-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "1d7d484c6b07",
    "raccolto": "2026-11-28",
    "sezioni": [
     "studenti"
@@ -392,6 +526,30 @@
    "sezioni": [
     "studenti",
     "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/a-scuola-massimo-20-alunni-per-classe-e-se-con-disabilita-non-piu-di-15-poi-stipendi-docenti-piu-alti-e-meno-precari-e-nel-programma-del-centro-sinistra-video",
+   "titolo": "A scuola massimo 20 alunni per classe e se con disabilità non più di 15, poi stipendi docenti più alti e meno precari: è nel programma del centro sinistra – VIDEO",
+   "abstract": "“Abbiamo presentato e proposto nel programma dell’opposizione di riformare le norme per mettere un tetto massimo non agli stranieri, ma agli alunni per classe. Stop alle classi pollaio, questo deve essere lo slogan di chi vuole cambiare questa scuola: massimo 20 alunni in tutte…",
+   "data": "2026-11-28",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Politica scolastica",
+    "Classi pollaio",
+    "Nicola Fratoianni",
+    "stipendi docenti"
+   ],
+   "id": "ed18b1844687",
+   "raccolto": "2026-11-28",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale",
+    "inclusione"
    ],
    "superiori": false
   },
