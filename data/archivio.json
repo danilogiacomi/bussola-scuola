@@ -1,38 +1,194 @@
 {
- "aggiornato": "2026-11-28T21:45:55+00:00",
+ "aggiornato": "2026-11-29T14:17:08+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-11-28T21:45:55+00:00",
-   "ultimo_ok": "2026-11-28T21:45:55+00:00"
+   "controllato": "2026-11-29T14:17:08+00:00",
+   "ultimo_ok": "2026-11-29T14:17:08+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-11-28T21:45:55+00:00",
-   "ultimo_ok": "2026-11-28T21:45:55+00:00"
+   "controllato": "2026-11-29T14:17:08+00:00",
+   "ultimo_ok": "2026-11-29T14:17:08+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-11-28T21:45:55+00:00",
-   "ultimo_ok": "2026-11-28T21:45:55+00:00"
+   "controllato": "2026-11-29T14:17:08+00:00",
+   "ultimo_ok": "2026-11-29T14:17:08+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 27,
-   "controllato": "2026-11-28T21:45:55+00:00",
-   "ultimo_ok": "2026-11-28T21:45:55+00:00"
+   "voci": 28,
+   "controllato": "2026-11-29T14:17:08+00:00",
+   "ultimo_ok": "2026-11-29T14:17:08+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-11-28T21:45:55+00:00",
-   "ultimo_ok": "2026-11-28T21:45:55+00:00"
+   "controllato": "2026-11-29T14:17:08+00:00",
+   "ultimo_ok": "2026-11-29T14:17:08+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.tecnicadellascuola.it/maturita-e-riforma-buona-scuola-renzi-non-e-giusto-che-chi-fa-lo-splendido-allultimo-momento-prende-il-massimo",
+   "titolo": "Maturità e riforma Buona Scuola, Renzi: “Non è giusto che chi fa lo splendido all’ultimo momento prende il massimo”",
+   "abstract": "L’ex presidente del Consiglio Matteo Renzi si è aperto ancora una volta ai microfoni di Skuola.net. Nel corso della lunga chiacchierata ha parlato di vari temi, tra cui la quattordicesima agli insegnanti, proposta su cui insiste da qualche mese. “Vannacci punta alla decima…",
+   "data": "2026-11-29",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Matteo Renzi",
+    "Maturità"
+   ],
+   "id": "0a8ed4339be3",
+   "raccolto": "2026-11-29",
+   "sezioni": [
+    "esami",
+    "riforme",
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/la-valutazione-formativa-non-serve-a-giudicare-lalunno-ma-a-mettere-in-discussione-linsegnamento-intervista-a-cinzia-mion",
+   "titolo": "La valutazione formativa non serve a “giudicare” l’alunno ma a mettere in discussione l’insegnamento [INTERVISTA a CINZIA MION]",
+   "abstract": "La scomparsa del pedagogista Benedetto Vertecchi ha riportato alla ribalta il dibattito sui problemi della selezione scolastica e del successo formativo. Ne parliamo con Cinzia Mion, già dirigente scolastica, pedagogista ed esperta di psicologia dell’apprendimento. La…",
+   "data": "2026-11-29",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Valutazione alunni",
+    "valutazione formativa"
+   ],
+   "id": "ac1135670a1f",
+   "raccolto": "2026-11-29",
+   "sezioni": [
+    "riforme",
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/insegnamento-della-lingua-arbereshe-come-materia-curricolare-nelle-scuole-primarie-e-medie-con-docenti-qualificati-e-risorse-stabili-governo-accoglie-odg-come-raccomandazione/",
+   "titolo": "Insegnamento della lingua arbëreshë come materia curricolare nelle scuole primarie e medie, con docenti qualificati e risorse stabili: Governo accoglie ODG come raccomandazione",
+   "abstract": "È quanto propone l'ordine del giorno 9/3189/86, a prima firma della deputata del Movimento 5 Stelle Anna Laura Orrico, sottoscritto anche da Amato e Caso, accolto dal Governo come raccomandazione durante l'esame alla Camera del Decreto Scuola, approvato definitivamente il 26…",
+   "data": "2026-11-29",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Politica scolastica"
+   ],
+   "id": "1863416e1cd4",
+   "raccolto": "2026-11-29",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/cooperative-learning-non-basta-dividere-la-classe-in-gruppi-come-trasformare-la-collaborazione-in-apprendimento",
+   "titolo": "Cooperative Learning, non basta dividere la classe in gruppi: come trasformare la collaborazione in apprendimento",
+   "abstract": "Lavorare in gruppo non significa necessariamente imparare insieme. Capita che gli studenti si dividano i compiti, che qualcuno finisca per fare tutto il lavoro e che il confronto tra pari rimanga in secondo piano. Per trasformare la collaborazione in una vera occasione di…",
+   "data": "2026-11-29",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Apprendimento cooperativo",
+    "Cooperative Learning"
+   ],
+   "id": "fe807c28c942",
+   "raccolto": "2026-11-29",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/conoscere-davvero-la-propria-classe-le-dinamiche-di-gruppo-non-sempre-sono-visibili",
+   "titolo": "Conoscere davvero la propria classe: le dinamiche di gruppo non sempre sono visibili. Il Lego Serious Play",
+   "abstract": "Una classe non è soltanto un insieme di studenti che condividono uno spazio e un percorso di apprendimento. Al suo interno si sviluppano relazioni, alleanze, piccoli gruppi, gerarchie informali e talvolta tensioni che non sempre emergono in modo esplicito. Per un docente…",
+   "data": "2026-11-29",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Classe"
+   ],
+   "id": "8a2edaefb96e",
+   "raccolto": "2026-11-29",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/concorso-docenti-2027-come-raggiungere-i-50-punti-per-i-titoli-dal-voto-di-laurea-al-servizio-dalle-certificazioni-linguistiche-ai-precedenti-concorsi-alcuni-esempi-di-calcolo",
+   "titolo": "Concorso docenti 2027, come raggiungere i 50 punti per i titoli? Dal voto di laurea al servizio, dalle certificazioni linguistiche ai precedenti concorsi: alcuni esempi di calcolo",
+   "abstract": "Le modifiche introdotte dal D.M. 214 del 6 novembre 2026 alle tabelle di valutazione dei titoli dei concorsi docenti consentono di valorizzare maggiormente l’esperienza professionale e alcuni titoli accademici e culturali dei candidati. Rimane invariato il limite massimo di 50…",
+   "data": "2026-11-29",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Come diventare insegnante",
+    "concorso docenti 2027"
+   ],
+   "id": "5c38b2579925",
+   "raccolto": "2026-11-29",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/compensi-accessori-docenti-e-ata-la-contrattazione-integrativa-distituto-puo-prevedere-un-tetto-massimo-individuale-il-chiarimento-aran/",
+   "titolo": "Compensi accessori docenti e ATA, la contrattazione integrativa d’istituto può prevedere un tetto massimo individuale. Il chiarimento ARAN",
+   "abstract": "È possibile stabilire, in sede di contrattazione integrativa d’istituto, un limite massimo individuale ai compensi accessori percepibili dal personale scolastico? A rispondere è l’ARAN con un recente orientamento applicativo. L'articolo Compensi accessori docenti e ATA, la…",
+   "data": "2026-11-29",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Scuole"
+   ],
+   "id": "49732e86c6eb",
+   "raccolto": "2026-11-29",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/bocciata-e-riammessa-dal-tar-il-superamento-dellanno-grazie-alla-misura-cautelare-rende-il-ricorso-improcedibile-ma-il-mim-deve-pagare-1-500-euro-alla-famiglia",
+   "titolo": "Bocciata e riammessa dal TAR: il superamento dell’anno grazie alla misura cautelare rende il ricorso improcedibile, ma il MIM deve pagare 1.500 euro alla famiglia",
+   "abstract": "Un provvedimento di non ammissione alla classe successiva impugnato dai genitori si conclude con la conferma del percorso scolastico dell’alunna e la condanna del Ministero dell’Istruzione al pagamento delle spese di giudizio. La vicenda è stata definita dal TAR Lazio (Sezione…",
+   "data": "2026-11-29",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Bocciatura",
+    "Tar"
+   ],
+   "id": "2e83a7ee251a",
+   "raccolto": "2026-11-29",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.tecnicadellascuola.it/valutazione-di-sistema-a-scuola-dai-dati-alle-decisioni-come-trasformare-rav-e-pdm-in-strumenti-concreti-di-miglioramento",
    "titolo": "Valutazione di sistema a scuola, dai dati alle decisioni: come trasformare RAV e PdM in strumenti concreti di miglioramento",
@@ -24778,24 +24934,6 @@
    "raccolto": "2026-11-05",
    "sezioni": [
     "personale"
-   ],
-   "superiori": false,
-   "abstract_tentato": true
-  },
-  {
-   "url": "https://www.mim.gov.it/web/guest/-/educare-al-rispetto-con-la-musica-prosegue-anche-per-l-anno-scolastico-2025-2026-il-protocollo-tra-il-mim-e-la-fondazione-mariele-ventre",
-   "titolo": "Educare al rispetto con la musica: prosegue anche per l’anno scolastico 2025/2026 il Protocollo tra il MIM e la Fondazione Mariele Ventre",
-   "abstract": "In attuazione del Protocollo d’intesa sottoscritto tra il Ministero dell’Istruzione e del Merito e la Fondazione Mariele Ventre il 17 giugno 2024, dal titolo “Educare al rispetto con la musica” , prosegue anche per l’anno scolastico 2025/2026 la collaborazione volta a promuovere…",
-   "data": "2025-10-24",
-   "fonte": "mim",
-   "tipo": "notizia",
-   "categorie": [
-    "Scuola"
-   ],
-   "id": "8ce0438bde7a",
-   "raccolto": "2026-11-05",
-   "sezioni": [
-    "altro"
    ],
    "superiori": false,
    "abstract_tentato": true
