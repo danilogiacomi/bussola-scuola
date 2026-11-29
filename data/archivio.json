@@ -1,38 +1,131 @@
 {
- "aggiornato": "2026-11-29T14:17:08+00:00",
+ "aggiornato": "2026-11-29T21:50:18+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-11-29T14:17:08+00:00",
-   "ultimo_ok": "2026-11-29T14:17:08+00:00"
+   "controllato": "2026-11-29T21:50:18+00:00",
+   "ultimo_ok": "2026-11-29T21:50:18+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-11-29T14:17:08+00:00",
-   "ultimo_ok": "2026-11-29T14:17:08+00:00"
+   "controllato": "2026-11-29T21:50:18+00:00",
+   "ultimo_ok": "2026-11-29T21:50:18+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-11-29T14:17:08+00:00",
-   "ultimo_ok": "2026-11-29T14:17:08+00:00"
+   "controllato": "2026-11-29T21:50:18+00:00",
+   "ultimo_ok": "2026-11-29T21:50:18+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 28,
-   "controllato": "2026-11-29T14:17:08+00:00",
-   "ultimo_ok": "2026-11-29T14:17:08+00:00"
+   "voci": 30,
+   "controllato": "2026-11-29T21:50:18+00:00",
+   "ultimo_ok": "2026-11-29T21:50:18+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-11-29T14:17:08+00:00",
-   "ultimo_ok": "2026-11-29T14:17:08+00:00"
+   "controllato": "2026-11-29T21:50:18+00:00",
+   "ultimo_ok": "2026-11-29T21:50:18+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.orizzontescuola.it/perche-non-passi-su-posto-comune-la-risposta-di-una-maestra-dopo-17-anni-sul-sostegno/",
+   "titolo": "“Perché non passi su posto comune?”: la risposta di una maestra dopo 17 anni sul sostegno",
+   "abstract": "\"Ma perché non passi su posto comune? Perché non diventi insegnante di classe?”, è una domanda che molti docenti specializzati si sentono rivolgere con regolarità, spesso con tono incuriosito o persino incoraggiante, come se il passaggio alla cattedra curricolare rappresentasse…",
+   "data": "2026-11-29",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Sostegno - Disabilità"
+   ],
+   "id": "ef3759adee3d",
+   "raccolto": "2026-11-29",
+   "sezioni": [
+    "riforme",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/titoli-di-studio-e-attestati-di-frequenza-scolastica-disponibili-sullapp-io-al-via-il-portafoglio-digitale-it-wallet-per-tutti/",
+   "titolo": "Titoli di studio e attestati di frequenza scolastica disponibili sull’app IO: al via il portafoglio digitale IT-Wallet per tutti",
+   "abstract": "Dal 23 novembre il portafoglio digitale pubblico IT-Wallet, integrato nell’app IO, è disponibile per tutti i cittadini e residenti. L'articolo Titoli di studio e attestati di frequenza scolastica disponibili sull’app IO: al via il portafoglio digitale IT-Wallet per tutti sembra…",
+   "data": "2026-11-29",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "bb6a5caf314a",
+   "raccolto": "2026-11-29",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/studente-espulso-da-scuola-tramite-voto-online-del-consiglio-distituto-il-tar-pero-blocca-tutto-votazione-a-distanza-non-garantisce-segretezza/",
+   "titolo": "Studente espulso da scuola tramite voto online del Consiglio d’Istituto. Il TAR, però, blocca tutto: votazione a distanza non garantisce segretezza",
+   "abstract": "Con l’ordinanza n. 00630/2026 pubblicata il 27 novembre scorso, Il TAR Piemonte ha accolto il ricorso cautelare presentato da uno studente contro il Ministero dell'Istruzione e del Merito e un Istituto Professionale di Stato, sospendendo l'efficacia del provvedimento…",
+   "data": "2026-11-29",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Sentenze"
+   ],
+   "id": "330632063da6",
+   "raccolto": "2026-11-29",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/salvini-agli-studenti-organizzate-autogestioni-pro-italia-e-non-pro-pal/",
+   "titolo": "Salvini agli studenti: “Organizzate autogestioni pro Italia e non pro Pal”",
+   "abstract": "Organizzare autogestioni nelle scuole per discutere delle esigenze dei giovani italiani anziché del conflitto in Medio Oriente. È l’invito rivolto dal vicepremier e segretario della Lega, Matteo Salvini, ai partecipanti all’assemblea della Lega Giovani, tenutasi il 28 novembre a…",
+   "data": "2026-11-29",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "c6061df1d980",
+   "raccolto": "2026-11-29",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/oltre-800-mila-alunni-in-meno-come-ripensare-la-didattica-le-riflessioni-di-matteo-saudino/",
+   "titolo": "Oltre 800 mila alunni in meno: come ripensare la didattica. Le riflessioni di Matteo Saudino",
+   "abstract": "Il calo demografico in Italia sta ridisegnando la geografia delle aule: in dieci anni il sistema scolastico ha perso oltre 800.000 studenti e studentesse. Di fronte a questo dato, la questione non è soltanto amministrativa o legata alla tenuta degli organici, ma riguarda la…",
+   "data": "2026-11-29",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "26019be0a755",
+   "raccolto": "2026-11-29",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.tecnicadellascuola.it/maturita-e-riforma-buona-scuola-renzi-non-e-giusto-che-chi-fa-lo-splendido-allultimo-momento-prende-il-massimo",
    "titolo": "Maturità e riforma Buona Scuola, Renzi: “Non è giusto che chi fa lo splendido all’ultimo momento prende il massimo”",
@@ -51,6 +144,28 @@
     "esami",
     "riforme",
     "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/licei-tecnologici-e-professionali-come-chiamare-villa-con-piscina-una-casa-che-cade-a-pezzi-il-duro-commento-di-enrico-galiano-sul-decreto-scuola/",
+   "titolo": "Licei tecnologici e professionali, “Come chiamare villa con piscina una casa che cade a pezzi”: il duro commento di Galiano sul Decreto Scuola",
+   "abstract": "Il cambio di denominazione introdotto dal Decreto Scuola — in base al quale, pur restando ferma la specificità dei rispettivi ordinamenti, gli istituti tecnici assumono il nome di licei tecnologici e gli istituti professionali quello di licei professionali, continua ad…",
+   "data": "2026-11-29",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "01bfd0d8af72",
+   "raccolto": "2026-11-29",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale",
+    "innovazione"
    ],
    "superiori": true
   },
@@ -94,6 +209,25 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/effetto-pigmalione-il-bambino-diventa-cio-che-ladulto-vede-in-lui-una-responsabilita-quotidiana/",
+   "titolo": "Effetto Pigmalione, “Il bambino diventa ciò che l’adulto vede in lui”: una responsabilità quotidiana",
+   "abstract": "Le aspettative degli adulti hanno un impatto profondo e spesso silenzioso sul percorso di crescita e di apprendimento dei più piccoli. A richiamare l’attenzione su questo meccanismo psicologico e pedagogico è la logopedista Ludovica Isotta Turchetti, che riporta al centro del…",
+   "data": "2026-11-29",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori"
+   ],
+   "id": "ff7e3a466e32",
+   "raccolto": "2026-11-29",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.tecnicadellascuola.it/cooperative-learning-non-basta-dividere-la-classe-in-gruppi-come-trasformare-la-collaborazione-in-apprendimento",
    "titolo": "Cooperative Learning, non basta dividere la classe in gruppi: come trasformare la collaborazione in apprendimento",
    "abstract": "Lavorare in gruppo non significa necessariamente imparare insieme. Capita che gli studenti si dividano i compiti, che qualcuno finisca per fare tutto il lavoro e che il confronto tra pari rimanga in secondo piano. Per trasformare la collaborazione in una vera occasione di…",
@@ -110,6 +244,28 @@
    "sezioni": [
     "studenti",
     "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/conversione-in-legge-del-decreto-170-2026-cosa-cambia-per-le-scuole-con-lintroduzione-del-tetto-del-30-per-gli-alunni-stranieri-e-la-stretta-sul-volto-coperto",
+   "titolo": "Conversione in legge del decreto 170/2026: cosa cambia per le scuole con l’introduzione del tetto del 30% per gli alunni stranieri e la stretta sul volto coperto",
+   "abstract": "Con la conversione in legge del decreto 170/2026, avvenuta con voto di fiducia il 26 novembre 2026, entrano a regime le nuove disposizioni previste dagli articoli 12 e 13, che introducono obblighi precisi per dirigenti scolastici, docenti e segreterie sul fronte…",
+   "data": "2026-11-29",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Alunni stranieri",
+    "consiglio di classe",
+    "decreto legge scuola 2026"
+   ],
+   "id": "686b746a2f34",
+   "raccolto": "2026-11-29",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
    ],
    "superiori": false
   },
@@ -188,6 +344,24 @@
     "studenti"
    ],
    "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/-noisiamolescuole-in-umbria-interventi-di-edilizia-scolastica-e-scuola-4-0-trasformano-quattro-istituti-in-scuole-per-il-futuro",
+   "titolo": "#NoiSiamoLeScuole: in Umbria interventi di edilizia scolastica e Scuola 4.0 trasformano quattro istituti in scuole per il futuro",
+   "abstract": "Il video racconto del Ministero dell’Istruzione e del Merito questa settimana è dedicato all’ITTS “Alessandro Volta” di Perugia, all’Istituto Omnicomprensivo “Rosselli-Rasetti” di Castiglione del Lago, al Liceo Scientifico “Guglielmo Marconi” di Foligno e all’ITT “Leonardo da…",
+   "data": "2026-11-29",
+   "fonte": "mim",
+   "tipo": "notizia",
+   "categorie": [
+    "Comunicato"
+   ],
+   "id": "5850d4574128",
+   "raccolto": "2026-11-29",
+   "abstract_tentato": true,
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
   },
   {
    "url": "https://www.tecnicadellascuola.it/valutazione-di-sistema-a-scuola-dai-dati-alle-decisioni-come-trasformare-rav-e-pdm-in-strumenti-concreti-di-miglioramento",
