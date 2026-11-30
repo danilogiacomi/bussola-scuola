@@ -1,38 +1,650 @@
 {
- "aggiornato": "2026-11-29T21:50:18+00:00",
+ "aggiornato": "2026-11-30T16:57:07+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-11-29T21:50:18+00:00",
-   "ultimo_ok": "2026-11-29T21:50:18+00:00"
+   "controllato": "2026-11-30T16:57:07+00:00",
+   "ultimo_ok": "2026-11-30T16:57:07+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-11-29T21:50:18+00:00",
-   "ultimo_ok": "2026-11-29T21:50:18+00:00"
+   "controllato": "2026-11-30T16:57:07+00:00",
+   "ultimo_ok": "2026-11-30T16:57:07+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-11-29T21:50:18+00:00",
-   "ultimo_ok": "2026-11-29T21:50:18+00:00"
+   "controllato": "2026-11-30T16:57:07+00:00",
+   "ultimo_ok": "2026-11-30T16:57:07+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 30,
-   "controllato": "2026-11-29T21:50:18+00:00",
-   "ultimo_ok": "2026-11-29T21:50:18+00:00"
+   "voci": 20,
+   "controllato": "2026-11-30T16:57:07+00:00",
+   "ultimo_ok": "2026-11-30T16:57:07+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-11-29T21:50:18+00:00",
-   "ultimo_ok": "2026-11-29T21:50:18+00:00"
+   "controllato": "2026-11-30T16:57:07+00:00",
+   "ultimo_ok": "2026-11-30T16:57:07+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.tecnicadellascuola.it/violenza-e-bullismo-valditara-utilizzate-lapp-ascoltami-ho-inserito-come-obiettivo-di-apprendimento-leducazione-al-rispetto",
+   "titolo": "Violenza e bullismo, Valditara: “Utilizzate l’App AscoltaMI. Ho inserito come obiettivo di apprendimento l’educazione al rispetto”",
+   "abstract": "Oggi, lunedì 30 novembre, dalle 9.30 alle 13.00, nella Sala del Refettorio di Palazzo San Macuto a Roma, la Lega e Liberali Cristiano Democratici promuovono un convegno per analizzare le conseguenze spesso invisibili del bullismo e della violenza giovanile, inaugurando il…",
+   "data": "2026-11-30",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Giuseppe Valditara"
+   ],
+   "id": "d3bb97aa901d",
+   "raccolto": "2026-11-30",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/verifiche-personalizzate-per-gli-alunni-con-dsa-cosa-deve-garantire-la-scuola",
+   "titolo": "Verifiche personalizzate per gli alunni con DSA, cosa deve garantire la scuola",
+   "abstract": "L’adozione delle misure dispensative e degli strumenti compensativi previsti dal Piano Didattico Personalizzato (PDP) costituisce un presidio fondamentale dell’inclusione scolastica, ma la bocciatura resta legittima qualora l’istituto dimostri di aver garantito verifiche…",
+   "data": "2026-11-30",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "DSA",
+    "Tar"
+   ],
+   "id": "6c12a539ced9",
+   "raccolto": "2026-11-30",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/un-pino-si-abbatte-su-una-scuola-il-giorno-prima-della-festa-dellalbero-niente-danni-ma-evento-rimandato",
+   "titolo": "Un pino si abbatte su una scuola il giorno prima della Festa dell’Albero: niente danni, ma evento rimandato",
+   "abstract": "A Foggia una scuola primaria e dell’infanzia è stata costretta ad annullare la Festa dell’Albero a causa del crollo di un pino, che si è abbattuto sull’istituto. Quasi uno scherzo del destino, per fortuna senza conseguenze, visto che nessuno si è fatto male e nemmeno l’edificio…",
+   "data": "2026-11-30",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Studenti e genitori",
+    "Sicurezza a scuola"
+   ],
+   "id": "11803b39641a",
+   "raccolto": "2026-11-30",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.indire.it/2026/11/30/lerasmus-orchestra-a-roma-con-christmas-across-europe/",
+   "titolo": "L’Erasmus Orchestra a Roma con “Christmas across Europe”",
+   "abstract": "La musica come linguaggio universale, capace di unire popoli, culture e generazioni. Sarà questo il filo conduttore del concerto “Christmas across Europe” dell’Erasmus Orchestra, in programma mercoledì 16 dicembre alle ore 20 nella Sala Petrassi dell’Auditorium Parco della…",
+   "data": "2026-11-30",
+   "fonte": "indire",
+   "tipo": "notizia",
+   "categorie": [
+    "Europa",
+    "eventi",
+    "orchestra erasmus",
+    "slider"
+   ],
+   "id": "32736e928462",
+   "raccolto": "2026-11-30",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/investito-da-un-furgone-mentre-andava-a-scuola-dodicenne-portato-in-ospedale-con-lelisoccorso",
+   "titolo": "Investito da un furgone mentre andava a scuola, dodicenne portato in ospedale con l’elisoccorso",
+   "abstract": "Un ragazzo di dodici anni è stato investito da un furgone mentre andavava a scuola, in provincia di Spoleto, in Umbria. A dare la notizia è Perugia Today, secondo cui l’incidente si sarebbe verificato “questa mattina intorno alle 7.30 a San Martino in Trignano, frazione di…",
+   "data": "2026-11-30",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Studenti e genitori",
+    "Incidente",
+    "Sicurezza a scuola"
+   ],
+   "id": "b5f725c5b8ce",
+   "raccolto": "2026-11-30",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/insegnare-la-costituzione-si-potra-farlo-grazie-ad-un-emendamento-di-due-senatori-della-lega-finora-non-era-legittimo",
+   "titolo": "Insegnare la Costituzione: si potrà farlo grazie ad un emendamento di due senatori della Lega? Finora non era legittimo?",
+   "abstract": "E così grazie ai senatori della Lega Andrea Paganella e Massimiliano Romeo, a partire dall’anno scolastico 2026/27, come prevede un loro emendamento al decreto 170, le scuole di ogni ordine e grando, “nell’ambito della propria autonomia, possono promuovere iniziative, attività…",
+   "data": "2026-11-30",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Costituzione",
+    "Educazione civica"
+   ],
+   "id": "597fa70a2807",
+   "raccolto": "2026-11-30",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/il-valore-del-liceo-classico-secondo-valditara-e-il-luogo-per-eccellenza-dove-si-tramandano-i-valori-universali/",
+   "titolo": "Il valore del liceo classico secondo Valditara: “È il luogo per eccellenza dove si tramandano i valori universali”",
+   "abstract": "Un appello a riscoprire l'identità culturale europea senza rinunciare all'apertura verso le nuove tecnologie e al confronto dialettico. È questa la linea tracciata dal Ministro dell'Istruzione e del Merito, Giuseppe Valditara, durante l'iniziativa di chiusura dell'incontro con i…",
+   "data": "2026-11-30",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "5045d86017fc",
+   "raccolto": "2026-11-30",
+   "sezioni": [
+    "innovazione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/il-decreto-scuola-e-legge-libri-di-testo-tra-gratuita-agevolazioni-economiche-e-nuove-regole-per-le-adozioni",
+   "titolo": "Il Decreto Scuola è Legge: libri di testo tra gratuità, agevolazioni economiche e nuove regole per le adozioni",
+   "abstract": "Contenere la spesa sostenuta dalle famiglie per l’acquisto dei libri scolastici è uno degli obiettivi del D.L. 170/2026, convertito dalla Legge 219/2026. Gli artt. 4 e 4-ter intervengono su tre fronti: il finanziamento della fornitura gratuita dei testi, l’ampliamento delle…",
+   "data": "2026-11-30",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Decreto scuola",
+    "Libri di testo"
+   ],
+   "id": "e4fa6ea2dce7",
+   "raccolto": "2026-11-30",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.indire.it/2026/11/30/its-4-0-challenge-international-a-joborienta-37-prototipi-per-innovare-le-professioni-del-futuro/",
+   "titolo": "ITS 4.0 Challenge International: a Job&Orienta 37 prototipi per innovare le professioni del futuro",
+   "abstract": "Si è svolto mercoledì 25 novembre, nell’ambito di Job&Orienta a Verona, l’evento conclusivo dell’edizione 2026 di ITS 4.0 Challenge International, l’iniziativa promossa dal Ministero dell’Istruzione e del Merito, con il supporto operativo dell’Università Ca’ Foscari Venezia, che…",
+   "data": "2026-11-30",
+   "fonte": "indire",
+   "tipo": "notizia",
+   "categorie": [
+    "Indire",
+    "its academy"
+   ],
+   "id": "ae4df3794457",
+   "raccolto": "2026-11-30",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.indire.it/2026/11/30/indire-apre-le-porte-di-palazzo-gerini-visite-guidate-tra-materiali-storici-dedicati-a-carlo-collodi/",
+   "titolo": "INDIRE apre le porte di Palazzo Gerini: visite guidate tra materiali storici dedicati a Carlo Collodi",
+   "abstract": "Nell’ambito delle iniziative promosse in collaborazione con la Fondazione Nazionale Carlo Collodi per il programma “Carlo Lorenzini-Collodi 200: vita e opere di un intellettuale del Risorgimento”, INDIRE organizza un ciclo di visite guidate alla scoperta di Palazzo Gerini…",
+   "data": "2026-11-30",
+   "fonte": "indire",
+   "tipo": "notizia",
+   "categorie": [
+    "Indire",
+    "patrimonio"
+   ],
+   "id": "7b4c013b081c",
+   "raccolto": "2026-11-30",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.indire.it/2026/11/30/indire-al-convegno-ubiq2026-sulla-pedagogia-quantistica/",
+   "titolo": "INDIRE al Convegno UBIQ2026 sulla Pedagogia quantistica",
+   "abstract": "Venerdì 11 dicembre 2026 si terrà online UBIQ2026, convegno scientifico dell’Università degli Studi di Cassino e del Lazio Meridionale, dedicato alle trasformazioni epistemologiche, culturali, sociali ed educative che emergono dall’intreccio tra umano e intelligenza artificiale…",
+   "data": "2026-11-30",
+   "fonte": "indire",
+   "tipo": "notizia",
+   "categorie": [
+    "Ricerca",
+    "IA"
+   ],
+   "id": "8f0139e2fa95",
+   "raccolto": "2026-11-30",
+   "sezioni": [
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/fumo-in-una-scuola-a-roma-evacuati-260-studenti-corto-circuito-di-un-quadro-elettrico-cause-da-accertare",
+   "titolo": "Fumo in una scuola a Roma, evacuati 260 studenti. “Corto circuito di un quadro elettrico, cause da accertare”",
+   "abstract": "Il fumo che si diffonde, l’allarme tra gli studenti e il personale scolastico, l’evacuazione dell’istituto. Tanta paura ma, per fortuna, nessuna conseguenza. È accaduto stamattina in una scuola del quartiere Torpignattara, a Roma. Come riporta Roma Today, “inizialmente si…",
+   "data": "2026-11-30",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Studenti e genitori",
+    "Sicurezza a scuola"
+   ],
+   "id": "082d5e09c851",
+   "raccolto": "2026-11-30",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/filiera-tecnologico-professionale-42-parere-cspi-centralita-delle-scuole-raccordo-con-le-universita-e-valorizzazione-dei-talenti-degli-studenti/",
+   "titolo": "Filiera tecnologico-professionale 4+2, parere CSPI: centralità delle scuole, raccordo con le Università e valorizzazione dei talenti degli studenti",
+   "abstract": "Il Consiglio Superiore della Pubblica Istruzione, nella seduta plenaria n. 177 del 27 novembre, ha espresso il proprio parere sullo schema di decreto interministeriale relativo allo sviluppo della filiera formativa tecnologico-professionale 4+2. L'articolo Filiera…",
+   "data": "2026-11-30",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica",
+    "Riforme"
+   ],
+   "id": "6b09d795cbe7",
+   "raccolto": "2026-11-30",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/docenti-inseriti-in-gae-e-in-gps-con-piu-di-67-anni-e-meno-di-20-anni-di-contributi-devono-permanere-fino-a-71-anni-di-eta",
+   "titolo": "Docenti inseriti in GaE e in GPS con più di 67 anni e meno di 20 anni di contributi, devono permanere fino a 71 anni di età",
+   "abstract": "L’orientamento giurisprudenziale, ormai consolidato anche in diverse sentenze del 2026, stabilisce in modo inequivocabile che i docenti inseriti in GaE e in GPS che hanno superato i 67 anni ma non hanno raggiunto i 20 anni di contributi pensionistici non vanno esclusi…",
+   "data": "2026-11-30",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Contributi pensioni",
+    "gae e gps",
+    "sentenza"
+   ],
+   "id": "bcff7dc24ef3",
+   "raccolto": "2026-11-30",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/decreto-scuola-valditara-dimettiti-pensa-al-tetto-per-stranieri-ma-non-alle-scuole-che-cadono-a-pezzi-studenti-in-protesta-a-milano",
+   "titolo": "Decreto Scuola: “Valditara dimettiti”, studenti in protesta a Milano. Bruciate foto del ministro e di Meloni",
+   "abstract": "Oggi, 30 novembre, si tiene un corteo studentesco, partito alle ore dieci da largo Cairoli, a Milano, contro il Decreto Scuola, appena diventato legge, denominato “dl Valditara”. Come riporta Ansa, sono circa un centinaio i ragazzi che stanno sfilando con destinazione finale…",
+   "data": "2026-11-30",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "decreto legge scuola 2026",
+    "Giuseppe Valditara"
+   ],
+   "id": "cc08736d237d",
+   "raccolto": "2026-11-30",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/decreto-scuola-alunni-stranieri-tetto-del-30-corsi-di-italiano-per-i-genitori-e-divieto-di-volto-coperto-cosa-devono-fare-le-scuole",
+   "titolo": "Decreto Scuola, alunni stranieri: tetto del 30%, corsi di italiano per i genitori e divieto di volto coperto. Cosa devono fare le scuole",
+   "abstract": "La Legge 219 del 27/11/2026, di conversione del decreto Scuola (D.L. 170/2026), conferma le misure riguardanti l’integrazione degli studenti stranieri nel sistema nazionale di istruzione, introducendo alcuni correttivi rispetto al testo originario. Gli artt. 12 e 13 prevedono…",
+   "data": "2026-11-30",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Dirigenti",
+    "Alunni stranieri",
+    "Decreto scuola"
+   ],
+   "id": "7eab54b1163d",
+   "raccolto": "2026-11-30",
+   "sezioni": [
+    "studenti",
+    "innovazione",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/decreto-filiera-42-parere-favorevole-da-parte-del-cspi-ecco-le-richieste-su-campus-livelli-eqf-e-dl-170-2026",
+   "titolo": "Decreto Filiera 4+2, parere favorevole da parte del CSPI: ecco le richieste su Campus, livelli EQF e DL 170/2026",
+   "abstract": "Con l’approvazione a maggioranza del parere nella seduta plenaria n. 177 del 27 novembre 2026, il Consiglio Superiore della Pubblica Istruzione (CSPI) compie un passo decisivo verso la piena messa a sistema della filiera formativa tecnologico-professionale. L’organo collegiale…",
+   "data": "2026-11-30",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Politica scolastica",
+    "filiera tecnologico-professionale",
+    "Parere Cspi",
+    "Riforma 4+2"
+   ],
+   "id": "79640ddcbb89",
+   "raccolto": "2026-11-30",
+   "sezioni": [
+    "riforme",
+    "innovazione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dirigenziale-n-21949-del-25-novembre-2026",
+   "titolo": "Decreto Dirigenziale n. 21949 del 25 novembre 2026",
+   "abstract": "Determina di affidare, ai sensi dell'art. 50 comma 1, lett. a), d.lgs. n. 36/2023, i lavori di rifacimento della porzione di copertura relativa alla scala C, quarto piano, sostituzione delle porte dei locali tecnici e tinteggiatura di n. 14 stanze, presso la sede del Ministero…",
+   "data": "2026-11-30",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "72c0d61939d1",
+   "raccolto": "2026-11-30",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-875-del-23-novembre-2026",
+   "titolo": "Decreto Direttoriale n. 875 del 23 novembre 2026",
+   "abstract": "Decreto erogazione esami abilitazione professioni Ottico e Odontotecnico 2025/2026",
+   "data": "2026-11-30",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "46afa5c6eaae",
+   "raccolto": "2026-11-30",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-52-del-28-ottobre-2026",
+   "titolo": "Decreto Direttoriale n. 52 del 28 ottobre 2026",
+   "abstract": "",
+   "data": "2026-11-30",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "81421975d6a4",
+   "raccolto": "2026-11-30",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-44-del-12-ottobre-2026",
+   "titolo": "Decreto Direttoriale n. 44 del 12 ottobre 2026",
+   "abstract": "Avvio procedura di affidamento diretto articolo 50, comma 1, lettera b), del decreto legislativo 31 marzo 2023, n. 36, fornitura di n. 5 licenze Adobe Acrobat Pro for Enterprise CIG BD8D3B27DA Procedura di affidamento diretto, in favore dell operatore economico da individuare…",
+   "data": "2026-11-30",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "a3bcdd5eeab4",
+   "raccolto": "2026-11-30",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dipartimentale-n-179-del-30-novembre-2026",
+   "titolo": "Decreto Dipartimentale n. 179 del 30 novembre 2026",
+   "abstract": "",
+   "data": "2026-11-30",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "b585470b567b",
+   "raccolto": "2026-11-30",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dipartimentale-n-178-del-30-novembre-2026",
+   "titolo": "Decreto Dipartimentale n. 178 del 30 novembre 2026",
+   "abstract": "",
+   "data": "2026-11-30",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "308ede170789",
+   "raccolto": "2026-11-30",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dipartimentale-n-177-del-23-novembre-2026",
+   "titolo": "Decreto Dipartimentale n. 177 del 23 novembre 2026",
+   "abstract": "",
+   "data": "2026-11-30",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "ea83262e2bea",
+   "raccolto": "2026-11-30",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/cyberbullismo-premiate-le-classi-vincitrici-2025-2026-del-concorso-di-neoconnessi-il-programma-di-educazione-digitale-di-windtre",
+   "titolo": "Cyberbullismo, premiate le classi vincitrici 2025/2026 del concorso di NeoConnessi, il programma di educazione digitale di WINDTRE",
+   "abstract": "Nella cornice dell’Associazione Civita in Piazza Venezia a Roma, il 19 novembre si è tenuto il convegno “La consapevolezza digitale si costruisce insieme”, organizzato alla vigilia della Giornata internazionale per i diritti dell’infanzia e dell’adolescenza. In questa occasione…",
+   "data": "2026-11-30",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Cyberbullismo",
+    "Studenti"
+   ],
+   "id": "732391ac9936",
+   "raccolto": "2026-11-30",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/campionati-italiani-di-astronomia-2026-27-iscrizioni-entro-il-15-dicembre-per-gli-studenti-dalla-terza-media-alle-superiori-nota-mim/",
+   "titolo": "Campionati Italiani di Astronomia 2026/27: iscrizioni entro il 15 dicembre per gli studenti dalla terza media alle superiori. Nota MIM",
+   "abstract": "Le scuole secondarie di primo e secondo grado, statali e paritarie, possono iscrivere i propri studenti alla XXV edizione dei Campionati Italiani di Astronomia fino al 15 dicembre 2026. L'articolo Campionati Italiani di Astronomia 2026/27: iscrizioni entro il 15 dicembre per gli…",
+   "data": "2026-11-30",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "302a85f9c145",
+   "raccolto": "2026-11-30",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/bullismo-e-violenza-giovanile-valditara-agli-studenti-utilizzate-lapp-ascoltami-il-ministro-punta-sul-supporto-psicologico-alla-camera-nasce-un-laboratorio-sul-rispetto/",
+   "titolo": "Bullismo e violenza giovanile, Valditara agli studenti: “Utilizzate l’App AscoltaMI”. Il ministro punta sul supporto psicologico, alla Camera nasce un Laboratorio sul rispetto",
+   "abstract": "“Utilizzate l'App AscoltaMI”. È l'invito che il ministro dell'Istruzione e del Merito Giuseppe Valditara ha rivolto ai giovani oggi alla Camera, durante il convegno “La conseguenza di un gesto - Bullismo e violenza giovanile: il dopo che non si vede”. L'articolo Bullismo e…",
+   "data": "2026-11-30",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Studenti"
+   ],
+   "id": "094384834096",
+   "raccolto": "2026-11-30",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/bonus-affitto-genitori-separati-bonifici-in-arrivo-fino-a-500-euro-al-mese-per-7-402-madri-e-padri-con-pagamenti-entro-dicembre/",
+   "titolo": "Bonus affitto genitori separati, bonifici in arrivo: fino a 500 euro al mese per 7.402 madri e padri, con pagamenti entro dicembre",
+   "abstract": "Sono in arrivo i primi pagamenti del contributo affitto per i genitori separati o divorziati. La scorsa settimana il Ministero delle Infrastrutture e dei Trasporti ha inviato alla Ragioneria dello Stato tutti i 21 decreti di pagamento che riguardano i 7.402 ammessi. A darne…",
+   "data": "2026-11-30",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori"
+   ],
+   "id": "56ff17433410",
+   "raccolto": "2026-11-30",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/bocciatura-ed-espulsione-decise-a-distanza-il-tar-sospende-la-sanzione-il-voto-da-remoto-viola-la-segretezza",
+   "titolo": "Bocciatura ed espulsione decise a distanza? Il TAR sospende la sanzione: “Il voto da remoto viola la segretezza”",
+   "abstract": "Una recente pronuncia cautelare del Tribunale Amministrativo Regionale per il Piemonte (Sezione Seconda) riaccende i riflettori sulla regolarità delle procedure disciplinari negli istituti scolastici e sull’uso dei collegamenti a distanza nei collegi. Con l’ordinanza n…",
+   "data": "2026-11-30",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Bocciatura",
+    "Tar"
+   ],
+   "id": "d698f76e35cf",
+   "raccolto": "2026-11-30",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/anno-di-formazione-e-prova-dirigenti-scolastici-2026-27-almeno-75-ore-di-attivita-valutazione-finale-entro-il-31-agosto-tutte-le-scadenze-nota/",
+   "titolo": "Anno di formazione e prova Dirigenti scolastici 2026/27: almeno 75 ore di attività, valutazione finale entro il 31 agosto. Tutte le scadenze. NOTA",
+   "abstract": "Con la nota n. 12984 del 27 novembre 2026, il Ministero dell’Istruzione e del Merito fornisce le indicazioni operative relative alle attività di formazione, accompagnamento e valutazione dei dirigenti scolastici in periodo di formazione e prova per l’anno scolastico 2026/2027…",
+   "data": "2026-11-30",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Dirigenti scolastici",
+    "Scuole",
+    "neoimmessi in ruolo"
+   ],
+   "id": "a5160194beb2",
+   "raccolto": "2026-11-30",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/alla-docente-madre-di-una-figlia-con-disabilita-viene-ridotto-il-carico-di-lavoro-il-tribunale-9-classi-e-194-studenti-sono-troppi/",
+   "titolo": "Alla docente madre di una figlia con disabilità viene ridotto il carico di lavoro. Il Tribunale: 9 classi e 194 studenti sono troppi",
+   "abstract": "9 classi di filosofia e 194 studenti sono un carico incompatibile con l'assistenza a una figlia con disabilità grave, e la scuola avrebbe dovuto cercare un'alternativa. Con questa motivazione il Tribunale di Lecco, giudice del lavoro, ha ordinato a un liceo della città di…",
+   "data": "2026-11-30",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Sentenze"
+   ],
+   "id": "1fe054c3b16e",
+   "raccolto": "2026-11-30",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/ai-valditara-lancia-tavolo-con-le-imprese-per-le-competenze-di-domani",
+   "titolo": "AI, Valditara lancia tavolo con le imprese per le competenze di domani",
+   "abstract": "“Oggi lanciamo un tavolo di lavoro con Assolombarda e le associazioni di categoria per individuare i percorsi formativi necessari a preparare i giovani alle professioni del futuro, profondamente trasformate dall’intelligenza artificiale. L’intelligenza artificiale ha un ruolo…",
+   "data": "2026-11-30",
+   "fonte": "mim",
+   "tipo": "notizia",
+   "categorie": [
+    "Comunicato"
+   ],
+   "id": "fcdcd9dbfffc",
+   "raccolto": "2026-11-30",
+   "abstract_tentato": true,
+   "sezioni": [
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/a-5-anni-gia-a-lezione-di-fake-news-in-inghilterra-la-scuola-insegnera-ai-bambini-a-verificare-le-notizie-online-e-a-riconoscere-i-contenuti-manipolati/",
+   "titolo": "A 5 anni già a lezione di fake news: in Inghilterra la scuola insegnerà ai bambini a verificare le notizie online e a riconoscere i contenuti manipolati",
+   "abstract": "In Inghilterra l'educazione digitale entrerà in classe fin dal primo anno della primaria. Già a cinque anni i bambini impareranno a conoscere le diverse forme di media e le fonti delle notizie, oltre a creare semplici contenuti digitali. Più avanti arriveranno gli strumenti per…",
+   "data": "2026-11-30",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Studenti"
+   ],
+   "id": "71f76e7122fc",
+   "raccolto": "2026-11-30",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.orizzontescuola.it/perche-non-passi-su-posto-comune-la-risposta-di-una-maestra-dopo-17-anni-sul-sostegno/",
    "titolo": "“Perché non passi su posto comune?”: la risposta di una maestra dopo 17 anni sul sostegno",
