@@ -1,38 +1,210 @@
 {
- "aggiornato": "2026-11-30T16:57:07+00:00",
+ "aggiornato": "2026-12-01T07:44:06+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-11-30T16:57:07+00:00",
-   "ultimo_ok": "2026-11-30T16:57:07+00:00"
+   "controllato": "2026-12-01T07:44:06+00:00",
+   "ultimo_ok": "2026-12-01T07:44:06+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-11-30T16:57:07+00:00",
-   "ultimo_ok": "2026-11-30T16:57:07+00:00"
+   "controllato": "2026-12-01T07:44:06+00:00",
+   "ultimo_ok": "2026-12-01T07:44:06+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-11-30T16:57:07+00:00",
-   "ultimo_ok": "2026-11-30T16:57:07+00:00"
+   "controllato": "2026-12-01T07:44:06+00:00",
+   "ultimo_ok": "2026-12-01T07:44:06+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 20,
-   "controllato": "2026-11-30T16:57:07+00:00",
-   "ultimo_ok": "2026-11-30T16:57:07+00:00"
+   "voci": 21,
+   "controllato": "2026-12-01T07:44:06+00:00",
+   "ultimo_ok": "2026-12-01T07:44:06+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
-   "voci": 30,
-   "controllato": "2026-11-30T16:57:07+00:00",
-   "ultimo_ok": "2026-11-30T16:57:07+00:00"
+   "voci": 29,
+   "controllato": "2026-12-01T07:44:06+00:00",
+   "ultimo_ok": "2026-12-01T07:44:06+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.orizzontescuola.it/come-prepararsi-alla-visita-del-nev-in-una-scuola-compiti-procedure-responsabilita-e-aggiornamento-documenti-strategici-con-8-documenti-da-scaricare/",
+   "titolo": "Come prepararsi alla visita del NEV in una scuola: compiti, procedure, responsabilità e aggiornamento documenti strategici. Con 8 documenti da scaricare",
+   "abstract": "Quali documenti predisporre, quali sono le responsabilità del dirigente scolastico, del NIV e del DSGA e come utilizzare gli esiti della valutazione per migliorare l’offerta formativa? La guida approfondisce il procedimento di valutazione esterna delle istituzioni scolastiche…",
+   "data": "2026-12-01",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Gestire la scuola"
+   ],
+   "id": "d1d17606e09d",
+   "raccolto": "2026-12-01",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/asili-aperti-anche-la-sera-a-roma-viii-il-progetto-ispirato-a-parents-night-out-di-new-yourk-fa-il-pieno-di-iscrizioni/",
+   "titolo": "Asili aperti anche la sera a Roma VIII: il progetto ispirato a Parents’ Night Out di New York fa il pieno di iscrizioni",
+   "abstract": "Spazi dedicati ai più piccoli la sera per permettere a mamme e papà di ritagliarsi qualche ora di respiro, una cena, un film o semplicemente del tempo per sé. A Garbatella, nel Municipio Roma VIII, prende forma un’iniziativa pensata per alleggerire la quotidianità familiare e…",
+   "data": "2026-12-01",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori"
+   ],
+   "id": "875f71890ea7",
+   "raccolto": "2026-12-01",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/aboliamo-i-compiti-a-casa-non-limpegno-insegnare-a-imparare-e-un-dovere-della-scuola-non-delle-famiglie-oltre-il-confronto-tra-corrado-augias-e-maurizio-parodi/",
+   "titolo": "Aboliamo i compiti a casa, non l’impegno. Insegnare a imparare è un dovere della scuola, non delle famiglie: oltre il confronto tra Corrado Augias e Maurizio Parodi",
+   "abstract": "Ci sono consuetudini scolastiche che attraversano i decenni senza che ci si interroghi sufficientemente sulla loro effettiva legittimità pedagogica. Sopravvivono alle riforme, ai cambiamenti sociali, alle trasformazioni tecnologiche, alle nuove acquisizioni delle scienze…",
+   "data": "2026-12-01",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "632202368cf7",
+   "raccolto": "2026-12-01",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/valditara-rilancia-il-liceo-classico-e-avverte-gli-studenti-troppe-fake-news-anche-cio-che-dicono-i-docenti-non-e-sempre-vero-la-scuola-insegni-pensiero-critico-e-a-cercare-verita",
+   "titolo": "Valditara rilancia il liceo Classico e avvisa gli studenti: troppe fake news, anche ciò che dicono i docenti non è sempre vero, la scuola insegni pensiero critico e cercare verità",
+   "abstract": "“Il liceo classico, ma la scuola nel suo complesso, ma certamente il liceo classico deve essere anche la palestra del pensiero critico. Ragazzi, non fatevi indottrinare da nessuno, non fatevi manipolare da nessuno. Compito della scuola è quello di insegnarvi il pensiero critico…",
+   "data": "2026-11-30",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Studenti e genitori",
+    "fake news",
+    "Giuseppe Valditara",
+    "Liceo Classico"
+   ],
+   "id": "15d67b3c974d",
+   "raccolto": "2026-12-01",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/studenti-atleti-a-scuola-non-avvantaggiati-ma-capiti-tra-organizzazione-limiti-del-pfp-e-pregiudizi/",
+   "titolo": "Studenti-atleti a scuola: “Non avvantaggiati, ma capiti”, tra organizzazione, limiti del PFP e pregiudizi",
+   "abstract": "Conciliare lo studio con l’attività sportiva significa affrontare giornate maratona che spesso iniziano alle prime luci dell’alba e si chiudono a tarda sera. È il tema al centro di una riflessione condivisa su Instagram da Elena Melloni, giocatrice di basket e personal trainer…",
+   "data": "2026-11-30",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "3a7779952601",
+   "raccolto": "2026-12-01",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/fake-news-sul-web-in-crescita-le-tecniche-anti-inganno-diventano-materia-di-studio-gia-a-5-anni-accade-nel-regno-unito",
+   "titolo": "Fake news sul web in crescita, le tecniche anti-inganno diventano materia di studio già per gli alunni di 5 anni: accade nel Regno Unito",
+   "abstract": "Si anticipa sempre più la prevenzione per tutelare le nuove generazioni dalle minacce dal web, nel nostro Paese, ma anche oltre frontiera: mentre, infatti, in Italia si discute sull’ulteriore riduzione d’età per l’accesso dei minori ai social media e si introduce il tema…",
+   "data": "2026-11-30",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "fake news",
+    "Giovani",
+    "Regno Unito",
+    "WEB"
+   ],
+   "id": "885167cdacbe",
+   "raccolto": "2026-12-01",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/enrico-galiano-e-i-nuovi-licei-professionali-non-stiamo-forse-confermando-che-il-liceo-ha-piu-dignita-di-un-professionale-il-paradosso-del-cambio-di-nome/",
+   "titolo": "Enrico Galiano e i nuovi licei professionali: “Non stiamo forse confermando che il liceo ha più dignità di un professionale?”. Il paradosso del cambio di nome",
+   "abstract": "Un ragazzo esce dalle medie con 10 e lode e annuncia ai genitori che vuole iscriversi all'alberghiero. Come la prenderebbero? Da questa scena parte il nuovo video di Enrico Galiano pubblicato sui social. L'articolo Enrico Galiano e i nuovi licei professionali: “Non stiamo forse…",
+   "data": "2026-11-30",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "2032ec2b7abd",
+   "raccolto": "2026-12-01",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/docenti-fuori-sede-caro-affitti-e-bollette-cnddu-chiede-indennita-fino-a-700-euro-netti-al-mese-e-piano-straordinario-di-mobilita-dal-2027-28/",
+   "titolo": "Docenti fuori sede, caro affitti e bollette: CNDDU chiede indennità fino a 700 euro netti al mese e piano straordinario di mobilità dal 2027/28",
+   "abstract": "L’aumento del costo della vita rischia di aggravare ulteriormente le condizioni economiche dei docenti fuori sede. A lanciare l’allarme è il Coordinamento Nazionale Docenti della disciplina dei Diritti Umani (CNDDU), che, alla luce dei dati sull’inflazione registrati a Milano…",
+   "data": "2026-11-30",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "5c3367e11756",
+   "raccolto": "2026-12-01",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/dialetto-romagnolo-a-rischio-torna-tra-i-banchi-di-scuola",
+   "titolo": "Dialetto romagnolo a rischio? Torna tra i banchi di scuola",
+   "abstract": "A Rimini il dialetto romagnolo torna tra i banchi di scuola. Al liceo scientifico Einstein una serie di workshop dedicati alla variante santarcangiolese coinvolge 150 studenti, nel tentativo di dare nuova vita a una lingua locale che, secondo gli organizzatori, rischia di…",
+   "data": "2026-11-30",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Emilia Romagna"
+   ],
+   "id": "4bc63d24afd9",
+   "raccolto": "2026-12-01",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
   {
    "url": "https://www.tecnicadellascuola.it/violenza-e-bullismo-valditara-utilizzate-lapp-ascoltami-ho-inserito-come-obiettivo-di-apprendimento-leducazione-al-rispetto",
    "titolo": "Violenza e bullismo, Valditara: “Utilizzate l’App AscoltaMI. Ho inserito come obiettivo di apprendimento l’educazione al rispetto”",
