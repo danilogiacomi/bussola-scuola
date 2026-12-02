@@ -1,38 +1,660 @@
 {
- "aggiornato": "2026-12-01T07:44:06+00:00",
+ "aggiornato": "2026-12-02T05:48:30+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-01T07:44:06+00:00",
-   "ultimo_ok": "2026-12-01T07:44:06+00:00"
+   "controllato": "2026-12-02T05:48:30+00:00",
+   "ultimo_ok": "2026-12-02T05:48:30+00:00"
   },
   "gu": {
    "esito": "ok",
-   "voci": 0,
-   "controllato": "2026-12-01T07:44:06+00:00",
-   "ultimo_ok": "2026-12-01T07:44:06+00:00"
+   "voci": 3,
+   "controllato": "2026-12-02T05:48:30+00:00",
+   "ultimo_ok": "2026-12-02T05:48:30+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-01T07:44:06+00:00",
-   "ultimo_ok": "2026-12-01T07:44:06+00:00"
+   "controllato": "2026-12-02T05:48:30+00:00",
+   "ultimo_ok": "2026-12-02T05:48:30+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 21,
-   "controllato": "2026-12-01T07:44:06+00:00",
-   "ultimo_ok": "2026-12-01T07:44:06+00:00"
+   "voci": 29,
+   "controllato": "2026-12-02T05:48:30+00:00",
+   "ultimo_ok": "2026-12-02T05:48:30+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
-   "voci": 29,
-   "controllato": "2026-12-01T07:44:06+00:00",
-   "ultimo_ok": "2026-12-01T07:44:06+00:00"
+   "voci": 28,
+   "controllato": "2026-12-02T05:48:30+00:00",
+   "ultimo_ok": "2026-12-02T05:48:30+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.tecnicadellascuola.it/violenza-sulle-donne-alunne-protestano-a-scuola-e-vengono-prese-a-sassate-una-viene-portata-in-ospedale-e-caccia-agli-autori",
+   "titolo": "Violenza sulle donne, alunne protestano a scuola e vengono prese a sassate: una viene portata in ospedale, è caccia agli autori",
+   "abstract": "Brutto episodio in un liceo di Bologna. Il 25 novembre, la Giornata per l’eliminazione della violenza contro le donne, un gruppo di studentesse ha deciso di fare rumore in cortile per protestare. Le ragazze sono state però raggiunte da dei sassi. Lo denuncia il Collettivo Galvo…",
+   "data": "2026-12-01",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Violenza sulle donne"
+   ],
+   "id": "44cec1aea0c4",
+   "raccolto": "2026-12-02",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/viaggi-della-memoria-nuove-agevolazioni-per-le-visite-al-memoriale-della-shoah-di-milano-e-sconti-sui-treni-fino-al-70",
+   "titolo": "Viaggi della Memoria, nuove agevolazioni per le visite al Memoriale della Shoah di Milano e sconti sui treni fino al 70%",
+   "abstract": "Il Ministero dell’Istruzione e del Merito (MIM) ha diffuso indicazioni sulle nuove opportunità tariffarie destinate alle scuole di ogni ordine e grado per promuovere i percorsi didattici e la conoscenza storica della Shoah. La nota ministeriale sollecita le istituzioni…",
+   "data": "2026-12-01",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Memoria",
+    "Viaggi d'istruzione"
+   ],
+   "id": "b5461a74b255",
+   "raccolto": "2026-12-02",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/una-scuola-che-genera-coscienza-critica-nellepoca-delle-avanguardie-artificiali/",
+   "titolo": "Una scuola che genera coscienza critica nell’epoca delle avanguardie artificiali",
+   "abstract": "Inviato da Daniele Scarampi In un recente videomessaggio via Instagram, destinato all’allenatore e mentore Darren Cahill ormai al termine del suo incarico, con grande riconoscenza l’ex numero uno del mondo Jannick Sinner ha dichiarato: “…non mi hai dato tutte le risposte, ma mi…",
+   "data": "2026-12-01",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori"
+   ],
+   "id": "4aaf2485c328",
+   "raccolto": "2026-12-02",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/stop-alle-bocciature-a-scuola-corsini-idea-sensata-ma-servono-docenti-piu-formati-e-una-vera-riforma-dei-cicli-intervista",
+   "titolo": "Stop alle bocciature a scuola. Corsini: “Idea sensata, ma servono docenti più formati e una vera riforma dei cicli” [INTERVISTA]",
+   "abstract": "Una moratoria sulle bocciature a scuola, per arrivare in prospettiva alla loro eliminazione. A rilanciare la proposta, nei giorni scorsi, è stato Marco Rossi-Doria, docente, presidente dell’impresa sociale “Con i bambini”, già sottosegretario all’Istruzione dal 2011 al 2014…",
+   "data": "2026-12-01",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Studenti e genitori",
+    "Abilitazione",
+    "Bocciatura",
+    "Cristiano Corsini",
+    "Valutazione"
+   ],
+   "id": "db22b71738d6",
+   "raccolto": "2026-12-02",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/scuola-mim-online-edilizia-in-un-clic-la-piattaforma-per-consultare-i-finanziamenti-e-gli-interventi-scuola-per-scuola-valditara-cambio-di-marcia-per-",
+   "titolo": "Scuola, MIM: online Edilizia in un clic, la piattaforma per consultare i finanziamenti e gli interventi scuola per scuola. Valditara: “Cambio di marcia per l’edilizia scolastica”",
+   "abstract": "Da oggi cittadini, famiglie, dirigenti scolastici ed enti locali potranno consultare, con un semplice clic, tutti gli interventi di edilizia scolastica finanziati dal 2022 a oggi. Il Ministro dell’Istruzione e del Merito, Giuseppe Valditara, ha presentato questa mattina la nuova…",
+   "data": "2026-12-01",
+   "fonte": "mim",
+   "tipo": "notizia",
+   "categorie": [
+    "Comunicato"
+   ],
+   "id": "bb48e6ed1768",
+   "raccolto": "2026-12-02",
+   "abstract_tentato": true,
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/universita-quote-di-genere-per-gli-studenti-maschi-nei-corsi-a-maggioranza-femminile-entreranno-anche-se-le-ragazze-hanno-voti-migliori/",
+   "titolo": "Quote blu per aumentare i docenti universitari maschi. Dal 2027 saranno adottate in Norvegia",
+   "abstract": "In Norvegia la quota di ragazzi che si iscrivono all'università continua a scendere, soprattutto nei corsi legati alla salute, all'educazione e alla psicologia. Per correggere la rotta, dal prossimo anno gli atenei potranno introdurre per la prima volta le quote di genere…",
+   "data": "2026-12-01",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Studenti"
+   ],
+   "id": "f72f0e9340f1",
+   "raccolto": "2026-12-02",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/quando-lorientamento-diventa-marketing-dalle-fiere-dellorientamento-alla-didattica-orientativa-restituire-alla-scuola-il-compito-di-accompagnare-le-scelte-senza-sostituirsi-agli-studenti/",
+   "titolo": "Quando l’orientamento diventa marketing. Dalle fiere dell’orientamento alla didattica orientativa: restituire alla scuola il compito di accompagnare le scelte, senza sostituirsi agli studenti",
+   "abstract": "Ogni anno migliaia di studenti della scuola secondaria di primo grado attraversano fiere dell'orientamento, open day e manifestazioni nelle quali gli istituti secondari di secondo grado presentano la propria offerta formativa. Stand colorati, laboratori dimostrativi, video…",
+   "data": "2026-12-01",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Scuole"
+   ],
+   "id": "10a624493372",
+   "raccolto": "2026-12-02",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06277/SG",
+   "titolo": "Presidenza del consiglio dei ministri – Commissario straordinario per l'attuazione degli interventi pubblici nell'area dei campi flegrei – Ordinanza 16 novembre 2026",
+   "abstract": "Interventi urgenti di riqualificazione sismica degli edifici scolastici del Comune di Bacoli ricompresi nel secondo programma ex articolo 9-ter, comma 2, lettera a), numero 1, del decreto-legge 11 giugno 2024, n. 76. (Ordinanza n. 31/2026).",
+   "data": "2026-12-01",
+   "fonte": "gu",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "04e65077c6d0",
+   "raccolto": "2026-12-02",
+   "sezioni": [
+    "esami",
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/pn-scuola-e-competenze-2021-27",
+   "titolo": "Pn scuola e competenze 2021-27, come raccontare il progetto?",
+   "abstract": "I progetti finanziati nell’ambito del Programma Nazionale “Scuola e Competenze” 2021-2027 rappresentano un’importante opportunità per gli istituti scolastici. L’obiettivo è realizzare attività innovative, percorsi formativi e iniziative rivolte a studenti, docenti e comunità…",
+   "data": "2026-12-01",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "PON"
+   ],
+   "id": "30ddc5f76271",
+   "raccolto": "2026-12-02",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/occupazione-scuola-arrivano-le-sanzioni-educative-parla-un-dirigente-scolastico",
+   "titolo": "Occupazione scuola, arrivano le sanzioni educative: parla un dirigente scolastico",
+   "abstract": "Non una pausa forzata tra le mura di casa, ma un impegno concreto per gli altri. È questa la strada indicata per gli studenti di un liceo romano dopo i giorni di occupazione, nata per segnalare i problemi dell’edificio e un dialogo ritenuto insufficiente. A chiarire che cosa…",
+   "data": "2026-12-01",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Occupazione"
+   ],
+   "id": "6ec167ce0149",
+   "raccolto": "2026-12-02",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/minori-e-digitale-google-difende-gemini-non-prova-sentimento-e-non-si-spaccia-per-una-persona-novara-replica-lascia-il-cerino-in-mano-ai-genitori/",
+   "titolo": "Minori e digitale, Google difende Gemini: “non prova sentimento” e non si spaccia per una persona. Novara replica: “lascia il cerino in mano ai genitori”",
+   "abstract": "Schermi, scuola e intelligenza artificiale: Google Italia ha portato oggi, 1° dicembre, il suo punto di vista alla Commissione parlamentare per l'infanzia e l'adolescenza, riunita a Palazzo San Macuto per l'indagine conoscitiva sull'impatto di internet e delle nuove tecnologie…",
+   "data": "2026-12-01",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "dc9e53d67388",
+   "raccolto": "2026-12-02",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06275/SG",
+   "titolo": "Ministero dell'universita' e della ricerca – Decreto 19 novembre 2026",
+   "abstract": "Autorizzazione alla «Scuola di specializzazione in psicoterapia relazionale metafora» a trasferire la sede principale di Bari, mantenendo il medesimo numero di allievi.",
+   "data": "2026-12-01",
+   "fonte": "gu",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "5b7f372138c7",
+   "raccolto": "2026-12-02",
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06276/SG",
+   "titolo": "Ministero dell'universita' e della ricerca – Decreto 19 novembre 2026",
+   "abstract": "Autorizzazione all'«Istituto Miller - Scuola di psicologia e terapia cognitivo-comportamentale» a trasferire la sede principale di Genova, mantenendo il medesimo numero di allievi.",
+   "data": "2026-12-01",
+   "fonte": "gu",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "820ed16fcb8f",
+   "raccolto": "2026-12-02",
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.indire.it/2026/12/01/lorientamento-nel-triennio-della-scuola-secondaria-di-secondo-grado-innovazioni-pratiche-e-contributo-dellavviso-64310-2025/",
+   "titolo": "L’orientamento nel triennio della scuola secondaria di secondo grado: innovazioni, pratiche e contributo dell’Avviso 64310/2025",
+   "abstract": "L’orientamento ha assunto negli ultimi anni una crescente centralità nelle politiche educative, configurandosi come una leva strategica per promuovere il successo formativo degli studenti e supportarli nella costruzione consapevole dei propri percorsi di studio e di vita. In…",
+   "data": "2026-12-01",
+   "fonte": "indire",
+   "tipo": "notizia",
+   "categorie": [
+    "Indire",
+    "orientamenti"
+   ],
+   "id": "aeba2db494bb",
+   "raccolto": "2026-12-02",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/lettura-ad-alta-voce-un-ritiro-laico-di-quattro-giorni-per-insegnanti-educatori-e-dirigenti-iscrizioni-entro-il-31-gennaio/",
+   "titolo": "Lettura ad alta voce, un ritiro laico di quattro giorni per insegnanti, educatori e dirigenti: iscrizioni entro il 31 gennaio",
+   "abstract": "Quattro giorni lontano dalle aule per riflettere su storie, equità ed educazione. Dal 6 al 9 febbraio 2027 la Comunità monastica di Cellole, a San Gimignano, in provincia di Siena, ospiterà un ritiro laico intitolato \"Tra storie ed equità: la lettura ad alta voce condivisa\"…",
+   "data": "2026-12-01",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Dirigenti scolastici",
+    "Docenti",
+    "Personale educativo"
+   ],
+   "id": "959a642fc772",
+   "raccolto": "2026-12-02",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/in-sicilia-via-libera-alla-graduatoria-del-prestito-donore-fondi-agli-studenti-entro-lanno/",
+   "titolo": "In Sicilia, via libera alla graduatoria del Prestito d’onore: fondi agli studenti entro l’anno",
+   "abstract": "Saranno erogati entro la fine dell'anno i fondi del Prestito d’onore destinati agli studenti universitari in Sicilia. Il comitato del Fondo Sicilia ha approvato l’elenco definitivo dei beneficiari: sono 619 i giovani ammessi al finanziamento — selezionati tra le 1.547 istanze…",
+   "data": "2026-12-01",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "78b5e26a9065",
+   "raccolto": "2026-12-02",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/segui-la-diretta-dalle-ore-10-30-oggi-il-ministro-valditara-all-evento-scopri-come-cambia-la-scuola-territorio-per-territorio-edilizia-scolastica-e-in",
+   "titolo": "Il Ministro Valditara all’evento “Scopri come cambia la scuola, territorio per territorio. Edilizia scolastica e investimenti: tutti i finanziamenti in un clic”",
+   "abstract": "Oggi, martedì primo dicembre, alle ore 10.30, il Ministro dell’Istruzione e del Merito Giuseppe Valditara interverrà all’evento “Scopri come cambia la scuola, territorio per territorio. Edilizia scolastica e investimenti: tutti i finanziamenti in un clic”, presso il Salone dei…",
+   "data": "2026-12-01",
+   "fonte": "mim",
+   "tipo": "notizia",
+   "categorie": [
+    "Notizia"
+   ],
+   "id": "390c1a489341",
+   "raccolto": "2026-12-02",
+   "abstract_tentato": true,
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.indire.it/2026/12/01/indire-apre-le-porte-di-palazzo-gerini-visite-guidate-tra-materiali-storici-dedicati-a-carlo-collodi/",
+   "titolo": "INDIRE apre le porte di Palazzo Gerini: visite guidate tra materiali storici dedicati a Carlo Collodi",
+   "abstract": "Nell’ambito delle iniziative promosse in collaborazione con la Fondazione Nazionale Carlo Collodi per il programma “Carlo Lorenzini-Collodi 200: vita e opere di un intellettuale del Risorgimento”, INDIRE organizza un ciclo di visite guidate alla scoperta di Palazzo Gerini…",
+   "data": "2026-12-01",
+   "fonte": "indire",
+   "tipo": "notizia",
+   "categorie": [
+    "Indire",
+    "patrimonio"
+   ],
+   "id": "d3d2289cc933",
+   "raccolto": "2026-12-02",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/famiglia-nel-bosco-i-tre-bambini-a-scuola-per-i-docenti-linserimento-e-positivo-ma-i-genitori-insistono-con-lhomeschooling",
+   "titolo": "Famiglia nel bosco, i tre bambini a scuola: per i docenti l’inserimento è positivo, ma i genitori insistono con l’homeschooling",
+   "abstract": "Dopo due mesi e mezzo nella scuola primaria, i tre figli della coppia che viveva nel bosco starebbero vivendo un inserimento positivo, secondo le relazioni degli insegnanti. Resta però aperto il confronto con i genitori, che continuano a chiedere l’istruzione familiare, mentre…",
+   "data": "2026-12-01",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "famiglia nel bosco"
+   ],
+   "id": "b94ed8e9bd88",
+   "raccolto": "2026-12-02",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/edilizia-scolastica-online-la-nuova-piattaforma-mim-consultabili-14mila-interventi-finanziati-dal-2022-risorse-e-stato-dei-lavori-scuola-per-scuola/",
+   "titolo": "Edilizia scolastica, online la nuova piattaforma MIM: consultabili 14mila interventi finanziati dal 2022, risorse e stato dei lavori scuola per scuola",
+   "abstract": "Cittadini, famiglie, dirigenti scolastici ed enti locali potranno consultare gli interventi di edilizia scolastica finanziati dal 2022 a oggi attraverso la nuova piattaforma digitale del Ministero dell’Istruzione e del Merito L'articolo Edilizia scolastica, online la nuova…",
+   "data": "2026-12-01",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Scuole",
+    "edilizia scolastica"
+   ],
+   "id": "a390419af96a",
+   "raccolto": "2026-12-02",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/ebook-a-scuola-giuliani-tecnica-della-scuola-a-sestarete-dei-correttivi-ci-saranno-senzaltro",
+   "titolo": "Ebook a scuola, Giuliani (Tecnica della Scuola) a Sestarete: “Dei correttivi ci saranno senz’altro”",
+   "abstract": "Intervistato da Sestarete, Alessandro Giuliani, direttore della Tecnica della Scuola, ha commentato l’ipotesi di introdurre gli ebook nelle scuole italiane, tema che sta dividendo il Paese. Il Governo avrebbe trovato un’intesa: elementari escluse, valutazione di una commissione…",
+   "data": "2026-12-01",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Ebook"
+   ],
+   "id": "d06a285d31f9",
+   "raccolto": "2026-12-02",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/disabilita-oltre-380mila-ragazzi-certificati-il-408-fatica-con-emozioni-e-relazioni-e-il-396-delle-famiglie-ha-bisogno-di-piu-aiuti-i-dati-istat/",
+   "titolo": "Disabilità, oltre 380mila ragazzi certificati, il 40,8% fatica con emozioni e relazioni e il 39,6% delle famiglie ha bisogno di più aiuti. I dati Istat",
+   "abstract": "In Italia i bambini e i ragazzi tra i 3 e i 17 anni con una certificazione di disabilità sono più di 380mila, il 5% di tutti i coetanei. Il 48,3% ha tra i 3 e gli 11 anni, il 51,7% tra i 12 e i 17. I maschi sono il doppio delle femmine: 200 ogni 100. Per le loro famiglie…",
+   "data": "2026-12-01",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "6d9890566331",
+   "raccolto": "2026-12-02",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/disabilita-oltre-380mila-minori-con-certificazione-insegnanti-svolgono-un-ruolo-significativo-nellindividuazione-delle-difficolta",
+   "titolo": "Disabilità, oltre 380mila minori con certificazione: insegnanti svolgono un ruolo significativo nell’individuazione delle difficoltà",
+   "abstract": "In Italia sono oltre 380mila i bambini e i ragazzi di età compresa tra 3 e 17 anni con una certificazione di disabilità, pari al 5% della popolazione residente della stessa fascia di età. È quanto emerge dal rapporto Istat «Bambini e ragazzi con certificazione di disabilità…",
+   "data": "2026-12-01",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Alunni disabili",
+    "disabilità",
+    "Istat"
+   ],
+   "id": "52cf44388bef",
+   "raccolto": "2026-12-02",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/disabilita-i-primi-segnali-spesso-li-vede-linsegnante-prima-del-pediatra-i-dati-istat/",
+   "titolo": "Disabilità, i primi segnali? Spesso li vede l’insegnante prima del pediatra. I dati Istat",
+   "abstract": "Quando un bambino fatica a imparare, a concentrarsi o a stare con gli altri, spesso sono insegnanti ed educatori i primi ad accorgersene. L'articolo Disabilità, i primi segnali? Spesso li vede l’insegnante prima del pediatra. I dati Istat sembra essere il primo su Orizzonte…",
+   "data": "2026-12-01",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "c57545ffa3fa",
+   "raccolto": "2026-12-02",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-ministeriale-n-215-del-6-novembre-2026",
+   "titolo": "Decreto Ministeriale n. 215 del 6 novembre 2026",
+   "abstract": "",
+   "data": "2026-12-01",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "10bb1ffa3868",
+   "raccolto": "2026-12-02",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-1627-del-26-novembre-2026",
+   "titolo": "Decreto Direttoriale n. 1627 del 26 novembre 2026",
+   "abstract": "",
+   "data": "2026-12-01",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "10d4c4c4376f",
+   "raccolto": "2026-12-02",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-1315-del-15-ottobre-2026-1",
+   "titolo": "Decreto Direttoriale n. 1315 del 15 ottobre 2026",
+   "abstract": "Avvio della procedura ai sensi dell'art. 50, comma 1, lett. b) d.lgs. n. 36/2023, per la fornitura di nr. 35 sedute operative, nr. 15 sedute direzionali e nr. 30 sedute ospiti per le esigenze del Ministero dell'Istruzione del Merito mediante lo strumento della \"Trattativa…",
+   "data": "2026-12-01",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "05e753219e62",
+   "raccolto": "2026-12-02",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dipartimentale-n-177-del-23-novembre-2026-1",
+   "titolo": "Decreto Dipartimentale n. 177 del 23 novembre 2026",
+   "abstract": "",
+   "data": "2026-12-01",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "a3a8d2fc8840",
+   "raccolto": "2026-12-02",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/crollo-del-controsoffitto-in-una-scuola-di-roma-sfiorata-la-tragedia-prima-delle-lezioni/",
+   "titolo": "Crollo del controsoffitto in una scuola di Roma: sfiorata la tragedia prima delle lezioni",
+   "abstract": "Tragedia sfiorata nella mattinata di oggi all’Istituto Tecnico Industriale Statale \"Galileo Galilei\" di Roma. Poco prima del suono della campanella e dell'ingresso degli studenti, una vasta porzione di intonaco e controsoffitto si è improvvisamente staccata dal soffitto di uno…",
+   "data": "2026-12-01",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "6d7973a608c9",
+   "raccolto": "2026-12-02",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/crolla-controsoffitto-in-una-scuola-di-roma-prima-dellingresso-degli-studenti-se-fosse-avvenuto-poco-piu-tardi-staremo-parlando-di-tuttaltro",
+   "titolo": "Crolla controsoffitto in una scuola di Roma prima dell’ingresso degli studenti: “Se fosse avvenuto poco più tardi staremo parlando di tutt’altro”",
+   "abstract": "Ancora problemi di edilizia scolastica nelle scuole: oggi, 1° dicembre, è crollata una vasta porzione di intonaco dal controsoffitto del corridoio di un istituto superiore di Roma. Per fortuna non c’è stato nessun ferito. La nota Il fatto si è infatti verificato prima…",
+   "data": "2026-12-01",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "crolli",
+    "Edilizia scolastica"
+   ],
+   "id": "77e824c41b37",
+   "raccolto": "2026-12-02",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/avviso-n-45860-del-1-dicembre-2026",
+   "titolo": "Avviso n. 45860 del 1 dicembre 2026",
+   "abstract": "allegato2_modello manifestazione di interesse Uff X.docx",
+   "data": "2026-12-01",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "9e9b9b7e3ca9",
+   "raccolto": "2026-12-02",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/accademia-di-frascati-arrestati-cinque-docenti-studenti-segregati-e-violentati",
+   "titolo": "Accademia di Frascati, arrestati cinque docenti: studenti segregati e violentati",
+   "abstract": "Cinque persone, tra cui docenti dell’accademia di studi umanistici Vivarium Novum di Frascati, sono state raggiunte da un’ordinanza di custodia cautelare in carcere. Secondo l’accusa, dietro l’immagine di un centro di eccellenza si sarebbe nascosto un sistema di assoggettamento…",
+   "data": "2026-12-01",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "studenti aggrediti"
+   ],
+   "id": "13f3a062a3d8",
+   "raccolto": "2026-12-02",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/abilitazione-con-percorso-30-cfu-art-13-no-iscrizioni-con-riserva-per-titolo-estero-chiarimento-ufficiale-ministero/",
+   "titolo": "Abilitazione con percorso 30 CFU art. 13: NO iscrizioni con riserva per titolo estero. Chiarimento ufficiale Ministero",
+   "abstract": "Conseguimento di ulteriori abilitazioni: il DPCM 4 agosto 2023 autorizza le Università all'attivazione di percorsi da 30 CFU riservati ad aspiranti già in possesso di abilitazione per altra classe di concorso o grado di scuola o titolo di specializzazione. L'articolo…",
+   "data": "2026-12-01",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Diventare Insegnanti",
+    "reclutamento"
+   ],
+   "id": "4c25cf4cec2c",
+   "raccolto": "2026-12-02",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/a-roma-sanzioni-dopo-occupazioni-previste-il-dirigente-rossi-non-sospensioni-ma-servizi-socialmente-utili/",
+   "titolo": "A Roma sanzioni dopo occupazioni previste, il dirigente Rossi: “Non sospensioni ma servizi socialmente utili”",
+   "abstract": "Le proteste negli istituti superiori si intrecciano con il nuovo impianto normativo sul comportamento degli studenti e sulla gestione delle sanzioni disciplinari. L'articolo A Roma sanzioni dopo occupazioni previste, il dirigente Rossi: “Non sospensioni ma servizi socialmente…",
+   "data": "2026-12-01",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "b6d477b9f834",
+   "raccolto": "2026-12-02",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
   {
    "url": "https://www.orizzontescuola.it/come-prepararsi-alla-visita-del-nev-in-una-scuola-compiti-procedure-responsabilita-e-aggiornamento-documenti-strategici-con-8-documenti-da-scaricare/",
    "titolo": "Come prepararsi alla visita del NEV in una scuola: compiti, procedure, responsabilità e aggiornamento documenti strategici. Con 8 documenti da scaricare",
