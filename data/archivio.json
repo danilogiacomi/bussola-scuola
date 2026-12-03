@@ -1,38 +1,871 @@
 {
- "aggiornato": "2026-12-02T05:48:30+00:00",
+ "aggiornato": "2026-12-03T10:16:32+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-02T05:48:30+00:00",
-   "ultimo_ok": "2026-12-02T05:48:30+00:00"
+   "controllato": "2026-12-03T10:16:32+00:00",
+   "ultimo_ok": "2026-12-03T10:16:32+00:00"
   },
   "gu": {
    "esito": "ok",
-   "voci": 3,
-   "controllato": "2026-12-02T05:48:30+00:00",
-   "ultimo_ok": "2026-12-02T05:48:30+00:00"
+   "voci": 2,
+   "controllato": "2026-12-03T10:16:32+00:00",
+   "ultimo_ok": "2026-12-03T10:16:32+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-02T05:48:30+00:00",
-   "ultimo_ok": "2026-12-02T05:48:30+00:00"
+   "controllato": "2026-12-03T10:16:32+00:00",
+   "ultimo_ok": "2026-12-03T10:16:32+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 29,
-   "controllato": "2026-12-02T05:48:30+00:00",
-   "ultimo_ok": "2026-12-02T05:48:30+00:00"
+   "voci": 21,
+   "controllato": "2026-12-03T10:16:32+00:00",
+   "ultimo_ok": "2026-12-03T10:16:32+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
-   "voci": 28,
-   "controllato": "2026-12-02T05:48:30+00:00",
-   "ultimo_ok": "2026-12-02T05:48:30+00:00"
+   "voci": 30,
+   "controllato": "2026-12-03T10:16:32+00:00",
+   "ultimo_ok": "2026-12-03T10:16:32+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.orizzontescuola.it/studente-atleta-di-alto-livello-2026-2027-cosa-devono-fare-le-scuole-la-guida-e-12-documenti-pronti-alluso-da-scaricare/",
+   "titolo": "Studente-atleta di alto livello 2026/2027, cosa devono fare le scuole: la guida e 12 documenti pronti all’uso da scaricare",
+   "abstract": "Come conciliare gli impegni sportivi agonistici degli studenti con la frequenza scolastica, le verifiche e il raggiungimento degli obiettivi di apprendimento? Quali sono le responsabilità del dirigente scolastico, del Consiglio di classe e dei tutor? È ancora possibile aderire…",
+   "data": "2026-12-03",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Gestire la scuola"
+   ],
+   "id": "072d46ea50e0",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/pensione-a-64-anni-salvini",
+   "titolo": "Pensione a 64 anni, Salvini: “I soldi in Legge di Bilancio ci sono, sperimentazione dal 2027”",
+   "abstract": "Matteo Salvini torna a parlare di pensioni: lo ha fatto ieri, 2 dicembre, ospite di Cinque Minuti, trasmissione di Rai1 condotta da Bruno Vespa. Ecco le sue parole: “Siamo il Paese che manda in pensione i lavoratori più tardi. I soldi in Legge di Bilancio ci sono. Dall’anno…",
+   "data": "2026-12-03",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Matteo Salvini",
+    "Pensioni"
+   ],
+   "id": "94cd3aeff2e7",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/orientamento-nel-triennio-della-secondaria-di-secondo-grado-webinar-indire-l11-dicembre/",
+   "titolo": "Orientamento nel triennio della secondaria di secondo grado, webinar INDIRE l’11 dicembre",
+   "abstract": "L'INDIRE organizza un webinar sull'orientamento nel triennio della scuola secondaria di secondo grado. L'appuntamento è per l'11 dicembre, dalle 15 alle 16. L'articolo Orientamento nel triennio della secondaria di secondo grado, webinar INDIRE l’11 dicembre sembra essere il…",
+   "data": "2026-12-03",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "fbcba697cd3a",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/heather-parisi-e-la-scelta-di-non-mandare-i-figli-a-scuola-i-gemelli-di-16-anni-studiano-a-casa-dai-5-con-mamma-e-papa-come-insegnanti/",
+   "titolo": "Heather Parisi e la scelta di non mandare i figli a scuola: i gemelli di 16 anni studiano a casa dai 5, con mamma e papà come insegnanti",
+   "abstract": "I due figli gemelli di Heather Parisi hanno 16 anni e non hanno mai frequentato una scuola tradizionale. Studiano a casa fin dall'infanzia, e i loro insegnanti sono stati mamma e papà. L'articolo Heather Parisi e la scelta di non mandare i figli a scuola: i gemelli di 16 anni…",
+   "data": "2026-12-03",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Genitori"
+   ],
+   "id": "447cfea47106",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/giornata-internazionale-delle-persone-con-disabilita-mattarella-fragilita-non-e-incapacita-lappello-ad-abbattere-le-barriere-e-ad-aiutare-le-famiglie/",
+   "titolo": "Giornata internazionale delle persone con disabilità, Mattarella: “Fragilità non è incapacità”. L’appello ad abbattere le barriere e ad aiutare le famiglie",
+   "abstract": "Quattro parole bastano a Sergio Mattarella per riassumere il suo pensiero: “Fragilità non è incapacità”. Il Presidente della Repubblica le ha scelte per la dichiarazione diffusa in occasione della Giornata Internazionale delle persone con disabilità, che si celebra oggi, 3…",
+   "data": "2026-12-03",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Genitori"
+   ],
+   "id": "c126bb669582",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/giornata-disabilita-riforma-dal-1-gennaio-2027-cosa-cambiera-per-docenti-e-genitori",
+   "titolo": "Giornata disabilità, riforma dal 1° gennaio 2027: cosa cambierà per docenti e genitori?",
+   "abstract": "Non solo nuovo Pei: si parla da mesi della cosiddetta “riforma della disabilità” che dovrebbe partire dal 1° gennaio 2027. Ma di cosa si tratta? Cosa cambierà? Quali sono i punti interessanti per famiglie e docenti di sostegno? Cambia la modalità di accertamento della disabilità…",
+   "data": "2026-12-03",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "decreto legge scuola 2026",
+    "riforma disabilità 2027"
+   ],
+   "id": "0d0b1121577a",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/giornata-delle-persone-con-disabilita-valditara-per-gli-alunni-gia-seguiti-pei-entro-giugno-da-inizio-mandato-confermati-56mila-docenti-di-sostegno",
+   "titolo": "Giornata delle persone con disabilità, Valditara: “Per gli alunni già seguiti Pei entro giugno. Da inizio mandato confermati 56mila docenti di sostegno”",
+   "abstract": "“Grazie al Decreto Scuola appena convertito in legge abbiamo previsto che, per gli alunni già seguiti e iscritti nella stessa scuola, il Piano educativo individualizzato sia definito entro giugno”. Lo dichiara il Ministro dell’Istruzione e del Merito, Giuseppe Valditara, in…",
+   "data": "2026-12-03",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Studenti e genitori",
+    "disabilità",
+    "Sostegno"
+   ],
+   "id": "48f3d3246b39",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/famiglia-nel-bosco-uno-dei-bimbi-vittima-di-bullismo-a-scuola-i-genitori-vorrebbero-essere-piu-coinvolti",
+   "titolo": "Famiglia nel bosco, uno dei bimbi vittima di bullismo a scuola: “I genitori vorrebbero essere più coinvolti”",
+   "abstract": "Sembrava che, dopo due mesi e mezzo nella scuola primaria, i tre figli della coppia che viveva nel bosco stessero vivendo un inserimento positivo, secondo le relazioni degli insegnanti, nonostante il confronto con i genitori, che continuano a chiedere l’istruzione familiare…",
+   "data": "2026-12-03",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Bullismo",
+    "famiglia nel bosco"
+   ],
+   "id": "badbaf106b1f",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/fake-news-algoritmi-e-democrazia-studenti-a-scuola-di-pensiero-critico",
+   "titolo": "Fake news, algoritmi e democrazia: studenti a scuola di pensiero critico",
+   "abstract": "Una sala gremita di studenti ha inaugurato a Catania l’ottava edizione della Scuola di Formazione per il Bene Comune, promossa da FuturLab – Costruiamo il Futuro. L’incontro “Chi decide ciò che pensiamo? Informazione, social network e democrazia” si è svolto al Seminario…",
+   "data": "2026-12-03",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "fake news",
+    "Sicilia",
+    "Social",
+    "Studenti"
+   ],
+   "id": "b0553894db5e",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/erasmus-non-significa-scambio-la-scuola-che-ospita-docenti-e-studenti-non-e-obbligata-a-ricambiare-la-visita/",
+   "titolo": "Erasmus non significa scambio: la scuola che ospita docenti e studenti non è obbligata a ricambiare la visita",
+   "abstract": "Quando si parla di Erasmus+ si pensa spesso ai tradizionali scambi scolastici: un gruppo di studenti italiani viene ospitato all'estero e, successivamente, gli studenti stranieri arrivano in Italia. L'articolo Erasmus non significa scambio: la scuola che ospita docenti e…",
+   "data": "2026-12-03",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Scuole"
+   ],
+   "id": "84cd95d8b9da",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/eduscopio-2026-parla-la-dirigente-della-scuola-migliore-ditalia-ecco-qual-e-il-nostro-segreto-intervista",
+   "titolo": "Eduscopio 2026, parla la dirigente della scuola migliore d’Italia: “Ecco qual è il nostro segreto” – INTERVISTA",
+   "abstract": "Intesa tra istituzioni scolastiche e famiglie, attenzione all’offerta formativa e alle attività extracurriculari, continuità didattica e inclusione. Sono questi, secondo la professoressa Fabiola Fabbri, dirigente scolastico del liceo scientifico “Leonardo da Vinci” di Jesi, in…",
+   "data": "2026-12-03",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Eduscopio"
+   ],
+   "id": "407b84683f51",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/eduscopio-2026-online-la-guida-alle-superiori-la-scuola-migliore-ditalia-a-jesi/",
+   "titolo": "Eduscopio 2026, online la guida alle superiori: la scuola migliore d’Italia? A Jesi",
+   "abstract": "Torna il portale gratuito per scegliere la scuola dopo la terza media. Incrociati gli esiti universitari e lavorativi di 8.100 indirizzi di studio in tutta Italia. L'articolo Eduscopio 2026, online la guida alle superiori: la scuola migliore d’Italia? A Jesi sembra essere il…",
+   "data": "2026-12-03",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "40817214838a",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/eduscopio-2026-ecco-le-migliori-scuole-citta-per-citta",
+   "titolo": "Eduscopio 2026, ecco le migliori scuole città per città",
+   "abstract": "È online da oggi, 3 dicembre, la nuova edizione di Eduscopio, il portale gratuito della Fondazione Agnelli che dal 2014 confronta la qualità delle scuole superiori, comune perEduscopio 2026, parla la dirigente della scuola migliore d’Italia: “Ecco qual è il nostro segreto”…",
+   "data": "2026-12-03",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Eduscopio",
+    "scuola"
+   ],
+   "id": "01ca05885ad8",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/docente-registrata-in-classe-tabti-psi-messa-alla-gogna-sulla-privacy-il-centrodestra-tace",
+   "titolo": "Docente registrata in classe. Tabti (PSI): “Messa alla gogna, sulla privacy il centrodestra tace”",
+   "abstract": "Il caso della supplente di un Liceo di San Severo, finita al centro delle polemiche per un audio diffuso sui social mentre critica il governo attuale, si arricchisce di una nuova voce. Karim Tabti, esponente del PSI, interviene spostando l’attenzione su un aspetto finora…",
+   "data": "2026-12-03",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Docente"
+   ],
+   "id": "06e3a89c1d44",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/disabilita-valditara-nessun-alunno-ai-margini-della-propria-classe-grazie-al-decreto-scuola-",
+   "titolo": "Disabilità, Valditara: “Nessun alunno ai margini della propria classe grazie al Decreto Scuola”",
+   "abstract": "“Grazie al Decreto Scuola appena convertito in legge abbiamo previsto che, per gli alunni già seguiti e iscritti nella stessa scuola, il Piano educativo individualizzato sia definito entro giugno. Abbiamo inoltre previsto un confronto tra i docenti della scuola di provenienza e…",
+   "data": "2026-12-03",
+   "fonte": "mim",
+   "tipo": "notizia",
+   "categorie": [
+    "Comunicato"
+   ],
+   "id": "d9062238841a",
+   "raccolto": "2026-12-03",
+   "abstract_tentato": true,
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/bocciare-non-migliora-gli-studenti-alluniversita-brillano-di-piu-i-diplomati-delle-scuole-inclusive-lanalisi-di-eduscopio/",
+   "titolo": "Bocciare non migliora gli studenti: all’università brillano di più i diplomati delle scuole inclusive. L’analisi di Eduscopio",
+   "abstract": "Nell'immaginario di molte famiglie resiste una convinzione radicata: una scuola superiore \"severa\", che boccia molto e screma gli studenti lungo il quinquennio, garantirebbe una preparazione più solida e risultati migliori all'università. I dati raccolti da Eduscopio 2026…",
+   "data": "2026-12-03",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "a0812fa5e336",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/valutazione-dirigenti-scolastici-2025-2026-dal-mim-il-nuovo-calendario-notifiche-via-mail-l11-gennaio-2027",
+   "titolo": "Valutazione Dirigenti Scolastici 2025/2026, dal MIM il nuovo calendario: notifiche via mail l’11 gennaio 2027",
+   "abstract": "Con la nota n. 214178 del 2 dicembre 2026, il MIM ha fornito agli Uffici Scolastici Regionali e alle istituzioni scolastiche le indicazioni operative e la tempistica per la valutazione dei risultati conseguiti dai dirigenti scolastici nell’anno scolastico 2025/2026. Le ragioni…",
+   "data": "2026-12-02",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Dirigenti",
+    "Dirigenti scolastici",
+    "Scadenze 2026",
+    "valutazione dirigenti scolastici"
+   ],
+   "id": "21822deb5bea",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/svolta-nei-programmi-di-scuola-in-inghilterra-meno-esami-piu-pratica-non-mancano-le-critiche",
+   "titolo": "Svolta nei programmi di scuola in Inghilterra: meno esami, più pratica. Non mancano le critiche",
+   "abstract": "In Inghilterra il governo guidato da Andy Burnham ha presentato, per bocca della ministra dell’Istruzione Lucy Powell, una riforma della scuola definita una “svolta generazionale”. Meno esami, più materie tecniche e maggiore flessibilità. Meno ore di esame e più pratica La…",
+   "data": "2026-12-02",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Estero",
+    "esami",
+    "Inghilterra"
+   ],
+   "id": "2058ba833aca",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/studente-minorenne-precipita-dal-secondo-piano-della-scuola-e-grave",
+   "titolo": "Studente minorenne precipita dal secondo piano della scuola: è grave",
+   "abstract": "Momenti di apprensione oggi in un liceo del Livornese, dove un ragazzo minorenne è caduto da una finestra ed è ora ricoverato in condizioni gravi. I carabinieri stanno lavorando per chiarire cosa sia successo. L’episodio È accaduto intorno alle 12 di oggi, mercoledì 2 dicembre…",
+   "data": "2026-12-02",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Incidente",
+    "Studenti"
+   ],
+   "id": "294e76b4ce43",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.indire.it/2026/12/02/sport-arte-e-benessere-una-nuova-sfida-digitale-per-leducazione-degli-adulti/",
+   "titolo": "Sport, arte e benessere: una nuova sfida digitale per l’educazione degli adulti",
+   "abstract": "Si chiude oggi a Napoli la sesta edizione del “EPALE Edu Hack: AnimIAmo il Territorio! Sport, arte e benessere per la scuola degli adulti”, il social hackathon promosso dall’Unità Nazionale EPALE Italia in collaborazione con EGInA srl e la Rete di scopo nazionale ICT IdA della…",
+   "data": "2026-12-02",
+   "fonte": "indire",
+   "tipo": "notizia",
+   "categorie": [
+    "Europa",
+    "Istruzione degli Adulti",
+    "epale"
+   ],
+   "id": "d2d2d60e78a1",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/specializzazione-sul-sostegno-la-fish-contro-i-percorsi-abbreviati-resi-permanenti-chiede-almeno-60-crediti-e-la-convocazione-dellosservatorio-per-linclusione/",
+   "titolo": "Specializzazione sul sostegno, la FISH contro i percorsi abbreviati resi permanenti: chiede almeno 60 crediti e la convocazione dell’Osservatorio per l’inclusione",
+   "abstract": "La FISH ETS, la Federazione italiana per i diritti delle persone con disabilità e famiglie, dice no alla scelta di rendere permanenti i percorsi abbreviati di specializzazione sul sostegno. La posizione è contenuta in una mozione approvata dal Congresso nazionale della…",
+   "data": "2026-12-02",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Comunicati stampa",
+    "specializzazione sostegno"
+   ],
+   "id": "91c6d482a5da",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/sostegno-i-docenti-ci-sono-ma-non-restano-6-alunni-su-10-cambiano-insegnante-ogni-anno",
+   "titolo": "Sostegno, i docenti ci sono, ma non restano: 6 alunni su 10 cambiano insegnante ogni anno",
+   "abstract": "In occasione della Giornata internazionale delle persone con disabilità, il report Istat analizzato da Skuola.net mette al centro i docenti di sostegno. Sono oltre 261mila (+6%) per quasi 377mila alunni con disabilità, il 4,8% degli iscritti. Numeri in crescita, ma tra…",
+   "data": "2026-12-02",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "disabilità"
+   ],
+   "id": "4cf8adcc0219",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/scuola-futura-and-world-summit-of-nobel-peace-laureates-7-scuole-italiane-tra-cui-il-liceo-scientifico-scorza-di-cosenza",
+   "titolo": "Scuola Futura and World Summit of Nobel Peace Laureates, 7 scuole italiane tra cui il Liceo Scientifico Scorza di Cosenza",
+   "abstract": "Scuola Futura and World Summit of Nobel Peace Laureates è un’iniziativa internazionale di formazione e dialogo sulla pace e l’intelligenza artificiale, organizzata dal Ministero dell’Istruzione e del Merito (MIM) in collaborazione con il summit mondiale dei Premi Nobel per la…",
+   "data": "2026-12-02",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "educazione alla pace",
+    "Intelligenza artificiale"
+   ],
+   "id": "1418bce1a9c7",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "innovazione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/ragazze-piu-istruite-ma-lontane-dalle-stem-148-in-informatica-e-dopo-il-diploma-lavora-il-569-contro-il-665-dei-ragazzi-i-dati-istat/",
+   "titolo": "Ragazze più istruite ma lontane dalle Stem: 14,8% in Informatica e dopo il diploma lavora il 56,9%, contro il 66,5% dei ragazzi. I dati Istat",
+   "abstract": "Tra i 30 e i 34 anni è laureato il 37,3% delle donne e solo il 23,9% degli uomini. Fra le matricole di Informatica e tecnologie ICT, però, le ragazze sono appena il 14,8%. E a uno-tre anni dal diploma lavora il 56,9% delle neodiplomate, contro il 66,5% dei neodiplomati…",
+   "data": "2026-12-02",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti"
+   ],
+   "id": "07bde860b6d9",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.indire.it/2026/12/02/premi-nazionali-etwinning-2026-il-18-dicembre-da-roma-la-cerimonia-di-premiazione-dei-migliori-progetti/",
+   "titolo": "Premi nazionali eTwinning 2026: il 18 dicembre a Roma la cerimonia",
+   "abstract": "Si terrà il 18 dicembre 2026 a Roma, presso lo Spazio Europa Experience – David Sassoli, la cerimonia di consegna dei Premi nazionali eTwinning 2026, dedicata ai dieci migliori progetti realizzati nell’anno scolastico passato. L’evento, organizzato dall’Unità nazionale eTwinning…",
+   "data": "2026-12-02",
+   "fonte": "indire",
+   "tipo": "notizia",
+   "categorie": [
+    "Europa",
+    "etwinning"
+   ],
+   "id": "80be80c97da3",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/02/26A06281/SG",
+   "titolo": "Ministero dell'universita' e della ricerca – Decreto 19 novembre 2026",
+   "abstract": "Autorizzazione dell'«Istituto di terapia relazionale - Scuola di specializzazione in terapia familiare sistemico-relazionale» allo spostamento della sede periferica di Aversa, mantenendo il medesimo numero di allievi.",
+   "data": "2026-12-02",
+   "fonte": "gu",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "b05f3dc77ea4",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "norme",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/02/26A06282/SG",
+   "titolo": "Ministero dell'universita' e della ricerca – Decreto 19 novembre 2026",
+   "abstract": "Abilitazione della «Scuola cognitiva di Firenze» ad istituire e ad attivare, nella sede periferica di Parma, un corso di specializzazione in psicoterapia, per un numero massimo di 20 allievi ammissibili a ciascun anno di corso e di 80 allievi per l'intero corso.",
+   "data": "2026-12-02",
+   "fonte": "gu",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "23ef038e203b",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "norme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/minecraft-in-classe-per-capire-lai-al-via-il-contest-che-fa-progettare-il-futuro-agli-studenti",
+   "titolo": "Minecraft in classe per capire l’AI: al via il contest che fa progettare il futuro agli studenti",
+   "abstract": "Come spiegare ai ragazzi cosa può fare l’intelligenza artificiale e quali questioni pone? Parte da qui la quarta edizione di STEAM in Minecraft, il contest nazionale gratuito di Maker Faire Rome per le classi dalla quarta primaria alle superiori. Le iscrizioni sono aperte fino…",
+   "data": "2026-12-02",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Intelligenza artificiale"
+   ],
+   "id": "60423bdc56e8",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/istituti-tecnici-e-professionali-protocollo-tra-mim-e-fondazione-del-vecchio-valditara-il-42-e-un-percorso-fortemente-innovativo/",
+   "titolo": "Istituti tecnici e professionali, protocollo tra MIM e Fondazione Del Vecchio. Valditara: il 4+2 è un percorso “fortemente innovativo”",
+   "abstract": "Il Ministero dell'Istruzione e del Merito e la Fondazione Leonardo Del Vecchio hanno firmato un protocollo d'intesa dedicato agli istituti tecnici e professionali. L'articolo Istituti tecnici e professionali, protocollo tra MIM e Fondazione Del Vecchio. Valditara: il 4+2 è un…",
+   "data": "2026-12-02",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "d97df0281ac6",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/il-colloquio-insegnanti-genitori-oltre-i-voti-e-le-etichette-e-distratto-disturba-sempre-deve-impegnarsi-di-piu-il-micropatto-operativo/",
+   "titolo": "Il colloquio insegnanti – genitori, oltre i voti e le etichette “è distratto”, “disturba sempre”, “deve impegnarsi di più”. Il micropatto operativo",
+   "abstract": "I colloqui scuola-famiglia sono un passaggio delicato e prezioso per costruire un’alleanza educativa reale, ma possono generare a volte un pizzico d’ansia non solo nei genitori, ma anche negli insegnanti più esperti: vediamo insieme alcune indicazioni pratiche per rendere questi…",
+   "data": "2026-12-02",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori"
+   ],
+   "id": "3c005fd0fe34",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "esami",
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/i-docenti-sono-gia-dei-martiri-non-possono-stare-a-scuola-anche-il-pomeriggio-gli-studenti-facciano-arte-musica-sport-con-associazioni-e-cooperative-video",
+   "titolo": "I docenti sono già dei martiri, non possono stare a scuola anche il pomeriggio: gli studenti facciano arte, musica, sport con associazioni e cooperative – VIDEO",
+   "abstract": "Durante la 15ª edizione del Premio Romei, ‘La Tecnica della Scuola’ ha intervistato Mario Rusconi, presidente Anp Roma: la cerimonia si è svolta in una cornice tra l’altro veramente particolare, nella sala della Protomoteca del Campidoglio, uno dei luoghi più importanti della…",
+   "data": "2026-12-02",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Politica scolastica",
+    "Docenti",
+    "Mario Rusconi",
+    "Merito"
+   ],
+   "id": "c1e6ab3c8a70",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/epale-edu-hack-2026-a-napoli-premiati-i-progetti-che-uniscono-ia-sport-arte-e-benessere-per-la-scuola-degli-adulti",
+   "titolo": "EPALE Edu Hack 2026, a Napoli premiati i progetti che uniscono IA, sport, arte e benessere per la scuola degli adulti",
+   "abstract": "Si è chiusa oggi a Napoli la sesta edizione dell’EPALE Edu Hack, il social hackathon dedicato alla scuola degli adulti. Il tema di quest’anno, “AnimIAmo il Territorio!”, ha messo al centro sport, arte e benessere, con l’intelligenza artificiale come risorsa creativa. Sono stati…",
+   "data": "2026-12-02",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Indire"
+   ],
+   "id": "c1728fb6c61a",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dirigenziale-n-22542-del-02-dicembre-2026",
+   "titolo": "Decreto Dirigenziale n. 22542 del 02 dicembre 2026",
+   "abstract": "Determina di affidare, ai sensi dell'art. 50 comma 1, lett. b), d.lgs. n. 36/2023, il servizio di facchinaggio e smaltimento arredi, nonché il lavaggio di tendaggi e articoli di tappezzeria presso la sede centrale del Ministro dell'Istruzione e del Merito, sito in V.le…",
+   "data": "2026-12-02",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "03d88b0a9262",
+   "raccolto": "2026-12-03",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dirigenziale-n-22542-del-02-dicembre-2026-1",
+   "titolo": "Decreto Dirigenziale n. 22541 del 2 dicembre 2026",
+   "abstract": "Determina di affidare, ai sensi dell'art.. 50 comma 1, lett. b), d.lgs. n. 36/2023, il servizio di fornitura di acqua minerale in bottiglie da 50 cl per le esigenze degli Uffici di Gabinetto dell'On. Ministro presso la sede del Ministero dell'istruzione e del merito, sito in…",
+   "data": "2026-12-02",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "97f58e608359",
+   "raccolto": "2026-12-03",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dirigenziale-n-22514-del-2-dicembre-2026",
+   "titolo": "Decreto Dirigenziale n. 22514 del 2 dicembre 2026",
+   "abstract": "DGRUF - Decreto Dirigenziale n. 22514 del 2 dicembre 2026 - CORRIDI S.r.l. Determina di affidare, ai sensi dell'art. 50 comma 1, lett. b), d.lgs. n. 36/2023, il servizio di fornitura di nr. 32 sedute operative, nr. 10 sedute direzionali e nr. 20 sedute ospiti presso la sede del…",
+   "data": "2026-12-02",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "e727198ecbdd",
+   "raccolto": "2026-12-03",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-76-del-19-novembre-2026",
+   "titolo": "Decreto Direttoriale n. 76 del 19 novembre 2026",
+   "abstract": "",
+   "data": "2026-12-02",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "588e055ac8a8",
+   "raccolto": "2026-12-03",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-72-del-9-novembre-2026",
+   "titolo": "Decreto Direttoriale n. 72 del 9 novembre 2026",
+   "abstract": "Decisione di contrarre per affidamento servizio di locazione di una sala workshop dotata di tutti i servizi connessi ed accessori per la partecipazione del MIM alla 43esima Assemblea Annuale ANCI",
+   "data": "2026-12-02",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "b157bb77f8b2",
+   "raccolto": "2026-12-03",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-2756-del-25-novembre-2026",
+   "titolo": "Decreto Direttoriale n. 2756 del 25 novembre 2026",
+   "abstract": "Decreto di assegnazione fondi di bilancio in favore degli UU.SS.RR. di euro 1.600.000,00 sul Cap. 2331 p.g. 6 e euro 400.000,00 sul Cap. 2331 p.g. 12, E.F. 2026 per promuovere progetti e attività inerenti la solidarietà sociale, l'educazione alla salute, al benessere e alla…",
+   "data": "2026-12-02",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "36941efd14c8",
+   "raccolto": "2026-12-03",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme",
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-2561-del-10-novembre-2026",
+   "titolo": "Decreto Direttoriale n. 2561 del 10 novembre 2026",
+   "abstract": "Decreto di approvazione contratto e contestuale impegno 2026/2027 Decreto di approvazione contratto stipulato dal Ministero dell'istruzione e del merito - Direzione generale per l'istruzione tecnica e professionale e per la formazione tecnica superiore e dal Politecnico di…",
+   "data": "2026-12-02",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "77f9e60b934d",
+   "raccolto": "2026-12-03",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dipartimentale-n-2656-del-19-novembre-2026",
+   "titolo": "Decreto Dipartimentale n. 2656 del 19 novembre 2026",
+   "abstract": "Decreto di pagamento in favore delle vittime del terrorismo. Decreto di impegno 19 novembre 2026, n. 2656, Cap. 1498/1_E.F. 2026, Bando di concorso, assegnazione di borse di studio in favore delle vittime del terrorismo e della criminalità organizzata, A.S. 2024/2025",
+   "data": "2026-12-02",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "9a238f8c7177",
+   "raccolto": "2026-12-03",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme",
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/crollo-al-galilei-valditara-le-risorse-cerano-ma-non-sono-state-utilizzate-faremo-chiarezza",
+   "titolo": "Crollo al Galilei, Valditara: “Le risorse c’erano, ma non sono state utilizzate. Faremo chiarezza”",
+   "abstract": "Dopo il cedimento di una porzione di controsoffitto al liceo Galilei di Roma, il ministro dell’Istruzione e del Merito Giuseppe Valditara ha voluto “fare chiarezza” con i tecnici ministeriali. Il crollo è avvenuto il 1° dicembre nel corridoio dell’istituto, prima dell’ingresso…",
+   "data": "2026-12-02",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Edilizia scolastica",
+    "Giuseppe Valditara",
+    "Roma",
+    "Soffitto"
+   ],
+   "id": "db8f48ce6d5e",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/avviso-n-23496-del-1-dicembre-2026",
+   "titolo": "Avviso n. 23496 del 1 dicembre 2026",
+   "abstract": "Procedura per il conferimento di incarico dirigenziale non generale dell'Ufficio V (Ambito territoriale di Imperia) dell'Ufficio Scolastico Regionale per la Liguria Scadenza presentazione domande: entro le ore 12:00 del 10 dicembre 2026",
+   "data": "2026-12-02",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "f69b77a69aa2",
+   "raccolto": "2026-12-03",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/avviso-n-23494-del-1-dicembre-2026",
+   "titolo": "Avviso n. 23494 del 1 dicembre 2026",
+   "abstract": "Procedura per il conferimento di incarico dirigenziale non generale dell'Ufficio IV (Ambito territoriale di La Spezia) dell'Ufficio Scolastico Regionale per la Liguria",
+   "data": "2026-12-02",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "615b1fb8d13a",
+   "raccolto": "2026-12-03",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/audio-di-una-supplente-in-classe-contro-la-meloni-la-preside-avvia-verifiche-non-esclude-procedimenti-disciplinari",
+   "titolo": "Audio di una supplente in classe contro la Meloni: la preside avvia verifiche, non esclude procedimenti disciplinari",
+   "abstract": "Una registrazione audio diffusa sui social provoca una verifica da parte di una dirigente scolastica. Secondo quanto emergerebbe, riportato dal Corriere, durante una lezione in un liceo della provincia di Foggia, una docente supplente avrebbe espresso giudizi molto critici sul…",
+   "data": "2026-12-02",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Giorgia Meloni",
+    "Procedimento disciplinare"
+   ],
+   "id": "8dbc7ad56324",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/accademia-di-frascati-piccolotti-avs-come-ha-fatto-lo-stato-a-finanziare-quella-che-sembra-una-setta-pericolosa",
+   "titolo": "Accademia di Frascati, Piccolotti (Avs): “Come ha fatto lo Stato a finanziare quella che sembra una setta pericolosa?”",
+   "abstract": "Dopo l’inchiesta sull’accademia di studi umanistici Vivarium Novum, con cinque persone raggiunte da custodia cautelare in carcere, la deputata di Avs Elisabetta Piccolotti, della Commissione Cultura della Camera, chiede conto dei fondi pubblici all’ente. L’annuncio è di oggi, 2…",
+   "data": "2026-12-02",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Roma",
+    "studenti aggrediti"
+   ],
+   "id": "9fad4a6ab5e6",
+   "raccolto": "2026-12-03",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.tecnicadellascuola.it/violenza-sulle-donne-alunne-protestano-a-scuola-e-vengono-prese-a-sassate-una-viene-portata-in-ospedale-e-caccia-agli-autori",
    "titolo": "Violenza sulle donne, alunne protestano a scuola e vengono prese a sassate: una viene portata in ospedale, è caccia agli autori",
