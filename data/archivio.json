@@ -1,38 +1,383 @@
 {
- "aggiornato": "2026-12-04T07:19:39+00:00",
+ "aggiornato": "2026-12-04T17:01:25+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-04T07:19:39+00:00",
-   "ultimo_ok": "2026-12-04T07:19:39+00:00"
+   "controllato": "2026-12-04T17:01:25+00:00",
+   "ultimo_ok": "2026-12-04T17:01:25+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 2,
-   "controllato": "2026-12-04T07:19:39+00:00",
-   "ultimo_ok": "2026-12-04T07:19:39+00:00"
+   "controllato": "2026-12-04T17:01:25+00:00",
+   "ultimo_ok": "2026-12-04T17:01:25+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-04T07:19:39+00:00",
-   "ultimo_ok": "2026-12-04T07:19:39+00:00"
+   "controllato": "2026-12-04T17:01:25+00:00",
+   "ultimo_ok": "2026-12-04T17:01:25+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 28,
-   "controllato": "2026-12-04T07:19:39+00:00",
-   "ultimo_ok": "2026-12-04T07:19:39+00:00"
+   "voci": 27,
+   "controllato": "2026-12-04T17:01:25+00:00",
+   "ultimo_ok": "2026-12-04T17:01:25+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
-   "voci": 30,
-   "controllato": "2026-12-04T07:19:39+00:00",
-   "ultimo_ok": "2026-12-04T07:19:39+00:00"
+   "voci": 29,
+   "controllato": "2026-12-04T17:01:25+00:00",
+   "ultimo_ok": "2026-12-04T17:01:25+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.orizzontescuola.it/studente-precipita-dalla-finestra-della-scuola-e-grave-lipotesi-sorpreso-col-cellulare-durante-la-verifica-aveva-avuto-una-nota/",
+   "titolo": "Studente precipita dalla finestra della scuola, è grave. L’ipotesi: sorpreso col cellulare durante la verifica, aveva avuto una nota",
+   "abstract": "È ricoverato in pericolo di vita all'ospedale Cisanello di Pisa lo studente minorenne caduto dalla finestra dei bagni al secondo piano del suo liceo in provincia di Livorno. L'articolo Studente precipita dalla finestra della scuola, è grave. L’ipotesi: sorpreso col cellulare…",
+   "data": "2026-12-04",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "dd6c3ea3ec1c",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/social-e-smartphone-agli-under-15-i-genitori-italiani-osservano-in-silenzio-e-un-terzo-dei-ragazzi-fa-i-compiti-con-lia-i-dati-censis/",
+   "titolo": "Social e smartphone agli under 15, i genitori italiani osservano in silenzio e un terzo dei ragazzi fa i compiti con l’IA. I dati CENSIS",
+   "abstract": "Quasi un genitore su due concede l'uso dei social network ai figli con meno di 15 anni e nove su dieci consegnano loro il primo smartphone entro i 12 anni. L'articolo Social e smartphone agli under 15, i genitori italiani osservano in silenzio e un terzo dei ragazzi fa i compiti…",
+   "data": "2026-12-04",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "9f4953c7b3db",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "riforme",
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/si-puo-inserire-nome-e-cognome-di-uno-studente-in-chatgpt-per-chiedere-consigli-didattici-cosa-ci-ha-detto-lavvocato-de-martino/",
+   "titolo": "Si può inserire nome e cognome di uno studente in ChatGPT per chiedere consigli didattici? Cosa ci ha detto l’avvocato De Martino",
+   "abstract": "Un docente vuole aiutare uno studente che incontra difficoltà nello studio. Decide quindi di rivolgersi a un'applicazione di intelligenza artificiale, inserendo nome, cognome, caratteristiche personali e informazioni sul percorso scolastico per ottenere suggerimenti più mirati…",
+   "data": "2026-12-04",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "29c9df04a27d",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/scuola-per-il-221-dei-ragazzi-e-solo-una-perdita-di-tempo-ma-l800-delle-ragazze-ne-riconosce-lutilita-lindagine-censis/",
+   "titolo": "Scuola, per il 22,1% dei ragazzi è solo una perdita di tempo, ma l’80,0% delle ragazze ne riconosce l’utilità: l’indagine Censis",
+   "abstract": "Quasi 3 studenti delle superiori su 10, potendo tornare indietro, sceglierebbero un'altra scuola. La quota, pari al 28,4%, sale al 30,4% tra le ragazze, che sono anche le più esposte ad ansia e stress: ne soffre l'80,7% delle studentesse, contro il 62,1% dei compagni. L'articolo…",
+   "data": "2026-12-04",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti"
+   ],
+   "id": "b2fa2e9fdc70",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/scuola-e-memoria-gli-studenti-siciliani-riscoprono-i-partigiani-nel-documentario-attorno-al-monumento",
+   "titolo": "Scuola e memoria, gli studenti siciliani riscoprono i partigiani nel documentario “Attorno al monumento”",
+   "abstract": "Riscoprire il passato, recuperare il valore della memoria e farne strumento per formare le nuove generazioni. È il senso del documentario “Attorno al monumento”, diretto da Chiara Ottaviano e ideato dallo storico Rosario Mangiameli, che è stato anche consulente della produzione…",
+   "data": "2026-12-04",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Studenti e genitori",
+    "Partigiani",
+    "Sicilia"
+   ],
+   "id": "abf957b61f23",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/roberto-vecchioni-torna-in-pubblico-non-e-vero-che-i-voti-sono-uguali-per-tutti-un-docente-non-lavora-per-trenta-ragazzi-ma-per-111",
+   "titolo": "Roberto Vecchioni torna in pubblico: “Non è vero che i voti sono uguali per tutti. Un docente non lavora per trenta ragazzi, ma per 1+1+1”",
+   "abstract": "Roberto Vecchioni è tornato in pubblico dopo un anno difficile segnato da problemi di salute molto gravi. Lo ha fatto a Corriere Tv, in una puntata uscita oggi, 4 dicembre, condotta da Maria Serena Di Natale. Il cantautore ed ex docente ha parlato di eroi insieme al conduttore e…",
+   "data": "2026-12-04",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Roberto Vecchioni"
+   ],
+   "id": "65f5345f521d",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/raffica-di-multe-ai-genitori-davanti-a-scuola-monta-la-protesta",
+   "titolo": "Raffica di multe ai genitori davanti a scuola: monta la protesta",
+   "abstract": "Decine di verbali in pochi giorni ai genitori che accompagnano i figli in classe. Accade nel centro storico di Lecce, davanti a un istituto comprensivo, dove la Polizia locale sta sanzionando chi lascia l’auto in sosta con le quattro frecce accese il tempo necessario per vedere…",
+   "data": "2026-12-04",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Genitori",
+    "multe"
+   ],
+   "id": "4b1027a18acc",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/preside-costretta-a-dormire-a-scuola-durante-loccupazione-due-notti-di-tensione-e-vandalismi/",
+   "titolo": "Preside costretta a dormire a scuola durante l’occupazione: due notti di tensione e vandalismi",
+   "abstract": "È quanto accaduto a Susanna Musumeci, dirigente scolastica dell’istituto Verri di Milano, occupato da martedì dagli studenti e teatro di due incursioni notturne. L'articolo Preside costretta a dormire a scuola durante l’occupazione: due notti di tensione e vandalismi sembra…",
+   "data": "2026-12-04",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "d66d3aac99d4",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/premio-strega-ragazze-e-ragazzi-vincono-imai-messina-frolander-ulf-e-carmona-riconoscimento-anche-alle-scuole",
+   "titolo": "Premio Strega Ragazze e Ragazzi, vincono Imai Messina, Frölander-Ulf e Carmona: riconoscimento anche alle scuole",
+   "abstract": "Sono Laura Imai Messina, Lena Frölander-Ulf e Antonio Carmona i vincitori dell’undicesima edizione del Premio Strega Ragazze e Ragazzi. La cerimonia si è svolta oggi, 4 dicembre, alla Nuvola dell’Eur di Roma, nell’ambito della Fiera della piccola e media editoria Più libri più…",
+   "data": "2026-12-04",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cultura ed eventi",
+    "premio strega",
+    "Studenti"
+   ],
+   "id": "96368b7dab0c",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/ponte-dellimmacolata-fino-a-cinque-giorni-senza-lezioni-in-molte-regioni-si-torna-in-classe-il-9-dicembre-il-calendario-scolastico/",
+   "titolo": "Ponte dell’Immacolata, fino a cinque giorni senza lezioni. In molte regioni si torna in classe il 9 dicembre. Il calendario scolastico",
+   "abstract": "Per molti studenti il ponte dell’Immacolata inizia già oggi, venerdì 4 dicembre. A contribuire alla pausa più lunga dalle attività didattiche ci sono: lo sciopero generale della giornata odierna, la settimana corta adottata da numerose scuole e la sospensione delle lezioni…",
+   "data": "2026-12-04",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "calendario scolastico"
+   ],
+   "id": "c6054be5196c",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/nuove-indicazioni-nazionali-per-lirc-al-via-la-consultazione-dei-docenti-scadenza-21-dicembre",
+   "titolo": "Nuove Indicazioni nazionali per l’IRC, al via la consultazione dei docenti: scadenza 21 dicembre",
+   "abstract": "Con la nota n. 214160 del 2 dicembre 2026, il Ministero dell’Istruzione e del Merito ha illustrato le modalità di partecipazione alla consultazione sulla bozza delle nuove Indicazioni nazionali per l’insegnamento della religione cattolica (IRC) nelle scuole dell’infanzia e del…",
+   "data": "2026-12-04",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Insegnante religione cattolica"
+   ],
+   "id": "e5fabdd3f4b9",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/minacce-foto-rubate-in-camera-e-bagni-forzati-per-perseguitare-la-compagna-il-consiglio-di-stato-conferma-lammonimento-del-questore-per-lo-studente-stalker",
+   "titolo": "Minacce, foto rubate in camera e bagni forzati per perseguitare la compagna: il Consiglio di Stato conferma l’ammonimento del Questore per lo studente stalker",
+   "abstract": "Una recente sentenza del Consiglio di Stato (Sezione Terza, n. 08557/2026) fissa punti fermi in materia di sicurezza scolastica, tutela degli studenti ed efficacia delle misure preventive contro gli atti persecutori nei convitti e negli istituti scolastici. I giudici…",
+   "data": "2026-12-04",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Bullismo",
+    "Consiglio di Stato",
+    "Sanzioni disciplinari"
+   ],
+   "id": "3fcd8f1d442e",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/manuale-operativo-per-laggiornamento-del-rav-infanzia-2026-2027-con-20-documenti-da-scaricare/",
+   "titolo": "Manuale operativo per l’aggiornamento del RAV Infanzia 2026/2027. Con 20 documenti da scaricare",
+   "abstract": "Come aggiornare il RAV della scuola dell’infanzia per l’anno scolastico 2026/2027? Quali evidenze raccogliere, come formulare i giudizi di autovalutazione e come individuare priorità, traguardi e obiettivi di miglioramento? La guida propone un percorso operativo per il Nucleo…",
+   "data": "2026-12-04",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Gestire la scuola"
+   ],
+   "id": "cf59fd0f7e67",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/malore-a-scuola-57enne-sviene-mentre-e-in-coda-per-parlare-con-gli-insegnanti-non-ce-lha-fatta",
+   "titolo": "Malore a scuola, 57enne sviene mentre è in coda per parlare con gli insegnanti: non ce l’ha fatta",
+   "abstract": "Si era sentita male mentre si trovava a scuola per un colloquio sul figlio. Subito erano scattati i soccorsi, ma per la donna, una cinquasettenne di Piacenza, non c’è stato nulla da fare. A riportare la notizia è Il Piacenza, secondo cui la donna “aveva accusato un malore ed era…",
+   "data": "2026-12-04",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "malore",
+    "Sicurezza a scuola"
+   ],
+   "id": "7e69fb1b7dab",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "esami",
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/libri-di-testo-digitali-a-meta-prezzo-lanp-serve-un-quadro-normativo-chiaro-e-coerente",
+   "titolo": "Libri di testo digitali a metà prezzo, l’ANP: “Serve un quadro normativo chiaro e coerente”",
+   "abstract": "Contenere la spesa delle famiglie senza penalizzare la qualità della didattica. È la linea dell’ANP, l’associazione dei dirigenti scolastici, che interviene sulle novità introdotte dal decreto scuola (D.L. n. 170/2026, convertito dalla legge n. 219/2026) in materia di libri di…",
+   "data": "2026-12-04",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Anp",
+    "Libri di testo",
+    "Libri digitali"
+   ],
+   "id": "e4f49757b65b",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/la-scrittrice-fiume-si-cimenta-con-una-versione-pop-di-medea-ma-per-davvero-uccise-i-figli",
+   "titolo": "La scrittrice Fiume si cimenta con una versione “pop” di Medea: ma per davvero uccise i figli?",
+   "abstract": "Chi ha detto che Medea era una assassina, una figlicida, una donna afferrata dallo spasimo della feroce e primordiale gelosia, al punto da uccide i suoi bimbi, avuti dall’amante fedifrago e bugiardo? Una sorta di crudele vendetta trasversale condotta lucidamente e freddamente…",
+   "data": "2026-12-04",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Cultura",
+    "Teatro"
+   ],
+   "id": "624643213d72",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/intelligenza-artificiale-a-scuola-13-controlli-per-il-dirigente-scolastico-prima-di-autorizzarne-lutilizzo-la-checklist-del-ministero/",
+   "titolo": "Intelligenza artificiale a scuola, 13 controlli per il Dirigente scolastico prima di autorizzarne l’utilizzo: la checklist del Ministero",
+   "abstract": "La piattaforma di intelligenza artificiale acquistata dalla scuola rispetta le misure di sicurezza previste? Gli account degli studenti sono correttamente pseudonimizzati? I fornitori hanno rilasciato le dichiarazioni di conformità? I docenti sono stati formati? È stata…",
+   "data": "2026-12-04",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Dirigenti scolastici",
+    "Scuole",
+    "Intelligenza artificiale"
+   ],
+   "id": "216d024154e8",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/inglese-quasi-un-giovane-su-due-rinuncia-a-opportunita-professionali-per-insicurezza-linguistica/",
+   "titolo": "Inglese, quasi un giovane su due rinuncia a opportunità professionali per insicurezza linguistica",
+   "abstract": "Tra i lavoratori e le persone in cerca di occupazione di età compresa tra i 25 e i 34 anni, il 48% dichiara di aver rinunciato ad almeno un’opportunità professionale o a una promozione per il timore di non possedere competenze linguistiche adeguate. La percentuale scende al 32%…",
+   "data": "2026-12-04",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "c8b569d87fbd",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.orizzontescuola.it/il-diritto-della-vigilanza-scolastica-guida-e-20-modelli-da-scaricare/",
    "titolo": "Il diritto della vigilanza scolastica: guida e 20 modelli da scaricare",
@@ -71,6 +416,100 @@
    "superiori": false
   },
   {
+   "url": "https://www.tecnicadellascuola.it/educazione-alimentare-e-dieta-mediterranea-il-laboratorio-interattivo-con-giochi-ed-esperienze-concrete-lofferta-di-etna-today",
+   "titolo": "Educazione alimentare e dieta mediterranea, il laboratorio interattivo con giochi ed esperienze concrete: l’offerta di Etna Today",
+   "abstract": "Una gita scolastica non dovrebbe essere soltanto un momento di svago o un’occasione per uscire dalle aule, ma anche un’esperienza capace di lasciare qualcosa agli studenti. Scegliere attività che uniscano divertimento e apprendimento significa dare valore al tempo trascorso…",
+   "data": "2026-12-04",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "educazione alimentare",
+    "Sicilia"
+   ],
+   "id": "01548795ac2e",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-916-del-30-novembre-2026",
+   "titolo": "Decreto Direttoriale n. 916 del 30 novembre 2026",
+   "abstract": "Decreto di approvazione delle graduatorie definitive e contestuale impegno delle risorse finanziarie relative al riparto dei fondi dell'Otto per mille a gestione statale, di cui al D.M. n. 173 del 21 agosto 2026.",
+   "data": "2026-12-04",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "11da736734aa",
+   "raccolto": "2026-12-04",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/climatizzatori-in-634-scuole-della-sicilia-dalla-regione-20-milioni-di-euro-contro-il-caldo-in-classe-ecco-lelenco-provvisorio-delle-istanze/",
+   "titolo": "Climatizzatori in 634 scuole della Sicilia: dalla Regione 20 milioni di euro contro il caldo in classe. Ecco l’elenco provvisorio delle istanze",
+   "abstract": "Aule più fresche e vivibili per oltre 134 mila studenti siciliani. La Regione Siciliana ha sbloccato un piano straordinario da 20 milioni di euro per l’installazione di impianti di climatizzazione in 634 edifici scolastici dell’Isola. L'articolo Climatizzatori in 634 scuole…",
+   "data": "2026-12-04",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "323b2993446e",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/bocciato-alla-maturita-con-56-100-ma-aveva-la-media-del-78-il-tar-ordina-il-riesame-e-lo-studente-viene-promosso",
+   "titolo": "Bocciato alla Maturità con 56/100 ma aveva la media del 7,8: il TAR ordina il riesame e lo studente viene promosso",
+   "abstract": "Un giudizio d’esame in aperta contraddizione con l’eccellente percorso scolastico dell’ultimo anno scolastico non è legittimo. È quanto stabilito dal TAR Marche (Sezione Seconda) con la sentenza n. 01126/2026, che ha ribaltato la bocciatura di uno studente all’Esame di Stato del…",
+   "data": "2026-12-04",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Maturità",
+    "Tar"
+   ],
+   "id": "17348a8df6ea",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "esami",
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/alunno-caduto-dalla-finestra-della-scuola-la-prof-lo-aveva-beccato-a-copiare-da-un-telefono-e-gli-aveva-messo-una-nota",
+   "titolo": "Alunno caduto dalla finestra della scuola: la prof lo aveva beccato a copiare da un telefono e gli aveva messo una nota",
+   "abstract": "Ci sono aggiornamenti sul caso avvenuto in un liceo del Livornese, dove un ragazzo minorenne è caduto da una finestra ed è finito in ospedale in condizioni gravi. Secondo una prima ricostruzione, poco prima della caduta, il giovane stava svolgendo una verifica di Matematica…",
+   "data": "2026-12-04",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Incidente",
+    "note disciplinari"
+   ],
+   "id": "bf7b546a2035",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
+  },
+  {
    "url": "https://www.tecnicadellascuola.it/alunni-con-disabilita-valditara-esalta-il-nuovo-pei-e-la-conferma-del-docente-di-sostegno-precario-con-lavallo-delle-famiglie-instaurato-un-rapporto-di-fiducia",
    "titolo": "Alunni con disabilità, Valditara esalta il nuovo Pei e la conferma del docente di sostegno precario con l’avallo delle famiglie: instaurato un rapporto di fiducia",
    "abstract": "Questo Governo e questa amministrazione prestano attenzione massima per gli alunni con disabilità: lo sostiene il ministro dell’Istruzione e del Merito, Giuseppe Valditara, in occasione della Giornata internazionale delle persone con disabilità, l’evento che quest’anno tocca da…",
@@ -90,6 +529,23 @@
    "sezioni": [
     "studenti",
     "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/alberto-pellai-e-la-regola-del-30-per-i-genitori-accogliere-la-fatica-dei-figli-davanti-a-un-torto-e-ricordare-che-nella-vita-capita-anche-questo/",
+   "titolo": "Alberto Pellai e la regola del 30% per i genitori: accogliere la fatica dei figli davanti a un torto e ricordare che nella vita capita anche questo",
+   "abstract": "Gli adulti che i ragazzi incontrano fuori casa dovrebbero funzionare bene al 70%; il resto, quel 30% che non va come dovrebbe, fa parte della vita. L'articolo Alberto Pellai e la regola del 30% per i genitori: accogliere la fatica dei figli davanti a un torto e ricordare che…",
+   "data": "2026-12-04",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori"
+   ],
+   "id": "c40b021dabc0",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti"
    ],
    "superiori": false
   },
