@@ -1,38 +1,563 @@
 {
- "aggiornato": "2026-12-03T10:16:32+00:00",
+ "aggiornato": "2026-12-04T07:19:39+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-03T10:16:32+00:00",
-   "ultimo_ok": "2026-12-03T10:16:32+00:00"
+   "controllato": "2026-12-04T07:19:39+00:00",
+   "ultimo_ok": "2026-12-04T07:19:39+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 2,
-   "controllato": "2026-12-03T10:16:32+00:00",
-   "ultimo_ok": "2026-12-03T10:16:32+00:00"
+   "controllato": "2026-12-04T07:19:39+00:00",
+   "ultimo_ok": "2026-12-04T07:19:39+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-03T10:16:32+00:00",
-   "ultimo_ok": "2026-12-03T10:16:32+00:00"
+   "controllato": "2026-12-04T07:19:39+00:00",
+   "ultimo_ok": "2026-12-04T07:19:39+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 21,
-   "controllato": "2026-12-03T10:16:32+00:00",
-   "ultimo_ok": "2026-12-03T10:16:32+00:00"
+   "voci": 28,
+   "controllato": "2026-12-04T07:19:39+00:00",
+   "ultimo_ok": "2026-12-04T07:19:39+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-12-03T10:16:32+00:00",
-   "ultimo_ok": "2026-12-03T10:16:32+00:00"
+   "controllato": "2026-12-04T07:19:39+00:00",
+   "ultimo_ok": "2026-12-04T07:19:39+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.orizzontescuola.it/il-diritto-della-vigilanza-scolastica-guida-e-20-modelli-da-scaricare/",
+   "titolo": "Il diritto della vigilanza scolastica: guida e 20 modelli da scaricare",
+   "abstract": "Quando inizia e quando termina l’obbligo di vigilanza sugli alunni? Chi risponde in caso di infortunio, mancata sorveglianza o danno provocato da uno studente? Quali sono le responsabilità del dirigente scolastico, del DSGA, dei docenti e dei collaboratori scolastici? Come…",
+   "data": "2026-12-04",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Gestire la scuola"
+   ],
+   "id": "9601bd60ea00",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/figli-con-tutti-sette-e-otto-in-pagella-genitori-soddisfatti-ma-leggono-meno-scrivono-meno-e-faticano-in-matematica-studio-sempre-piu-superficiale-intervista/",
+   "titolo": "Figli con tutti sette e otto in pagella, genitori soddisfatti. Ma leggono meno, scrivono meno e faticano in matematica. “Studio sempre più superficiale”. INTERVISTA",
+   "abstract": "Difficoltà nella comprensione del testo e in matematica, intelligenza artificiale utilizzata per svolgere i compiti e problemi di concentrazione. Giovanni Lo Giudice, docente di matematica e tutor GoStudent, commenta i risultati dell'Education Report 2026 nella rubrica I…",
+   "data": "2026-12-04",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "0e1c9e36ca39",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/alunni-con-disabilita-valditara-esalta-il-nuovo-pei-e-la-conferma-del-docente-di-sostegno-precario-con-lavallo-delle-famiglie-instaurato-un-rapporto-di-fiducia",
+   "titolo": "Alunni con disabilità, Valditara esalta il nuovo Pei e la conferma del docente di sostegno precario con l’avallo delle famiglie: instaurato un rapporto di fiducia",
+   "abstract": "Questo Governo e questa amministrazione prestano attenzione massima per gli alunni con disabilità: lo sostiene il ministro dell’Istruzione e del Merito, Giuseppe Valditara, in occasione della Giornata internazionale delle persone con disabilità, l’evento che quest’anno tocca da…",
+   "data": "2026-12-04",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Politica scolastica",
+    "Alunni disabili",
+    "conferma sostegno",
+    "Giuseppe Valditara",
+    "nuovo PEI"
+   ],
+   "id": "390d2910de57",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/valditara-un-professore-di-storia-non-deve-fare-proselitismo-ma-nemmeno-puo-cancellare-il-natale",
+   "titolo": "Valditara: “Un professore di storia non deve fare proselitismo, ma nemmeno può cancellare il Natale”",
+   "abstract": "Il ministro dell’Istruzione e del Merito, Giuseppe Valditara, chiede più attenzione al Natale, anche in classe. In un’intervista a Il Sussidiario lo definisce un fondamento dell’identità culturale e costituzionale del Paese. Prima sono arrivate la riforma delle Indicazioni…",
+   "data": "2026-12-03",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Giuseppe Valditara",
+    "Natale"
+   ],
+   "id": "8f0c2f91332a",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/social-vietati-ai-minori-di-13-anni-ok-allemendamento-stefani-non-possiamo-considerare-normale-che-linfanzia-venga-trascorsa-davanti-a-uno-schermo/",
+   "titolo": "Social vietati ai minori di 13 anni, ok all’emendamento. Stefani: “Non possiamo considerare normale che l’infanzia venga trascorsa davanti a uno schermo”",
+   "abstract": "Regole sull'età, ma anche accordi educativi che coinvolgano la scuola. È la richiesta che arriva dal presidente della Regione del Veneto, Alberto Stefani, nel commento al primo via libera parlamentare alla stretta sui social network per i minori. L'articolo Social vietati ai…",
+   "data": "2026-12-03",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Genitori"
+   ],
+   "id": "7f2d67c5dad9",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/sciopero-scuola-domani-venerdi-4-dicembre-stop-per-lintera-giornata-lezioni-non-garantite/",
+   "titolo": "Sciopero scuola domani, venerdì 4 dicembre: stop per l’intera giornata, lezioni non garantite",
+   "abstract": "Ricordiamo che per domani, venerdì 4 dicembre 2026, è stato proclamato uno sciopero generale per l’intera giornata, che interessa anche il personale docente, ATA e dirigente scolastico del Comparto e dell’Area Istruzione e Ricerca, settore Scuola, oltre al settore dei trasporti…",
+   "data": "2026-12-03",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "ATA",
+    "Docenti",
+    "Genitori",
+    "Studenti",
+    "sciopero"
+   ],
+   "id": "38405e4206a4",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/sassate-contro-studentesse-intervengono-i-genitori-con-un-sit-in-a-scuola-qui-dentro-mai",
+   "titolo": "Sassate contro studentesse, intervengono i genitori con un sit-in a scuola: “Qui dentro, mai”",
+   "abstract": "Dopo le sassate contro le studentesse del 25 novembre, le famiglie del liceo di Bologna prendono posizione. Sabato 5 dicembre alle 13, al termine delle lezioni, un gruppo informale di genitori si ritroverà nel cortile dell’istituto, con il via libera del dirigente, per lanciare…",
+   "data": "2026-12-03",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Genitori",
+    "giornata contro la violenza sulle donne"
+   ],
+   "id": "ce6467612ebd",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.indire.it/2026/12/03/piccolo-festival-la-scuola-allo-schermo-ad-ancarano-cinema-e-scuola-si-incontrano/",
+   "titolo": "Piccolo Festival “La Scuola allo Schermo”, ad Ancarano cinema e scuola si incontrano",
+   "abstract": "Sabato 12 dicembre alle ore 15,30, presso il Circolo ACLI di Ancarano (TE), si svolgerà la giornata conclusiva della seconda edizione del Piccolo Festival “La Scuola allo Schermo”, promosso da INDIRE. L’evento, dedicato all’incontro tra cinema, educazione e territori delle…",
+   "data": "2026-12-03",
+   "fonte": "indire",
+   "tipo": "notizia",
+   "categorie": [
+    "Indire",
+    "La Scuola allo Schermo",
+    "patrimonio",
+    "piccole scuole"
+   ],
+   "id": "b9fac624a942",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06295/SG",
+   "titolo": "Ministero dell'universita' e della ricerca – Decreto 19 novembre 2026",
+   "abstract": "Autorizzazione alla «Scuola di specializzazione in psicoterapia a indirizzo analitico transazionale \"Performat\"», per la sede periferica di Catania, ad aumentare il numero degli allievi per ciascun anno di corso da 15 a 20 unita' e, per l'intero corso, da 60 a 80 unita'.",
+   "data": "2026-12-03",
+   "fonte": "gu",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "6de86121e40e",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06296/SG",
+   "titolo": "Ministero dell'universita' e della ricerca – Decreto 19 novembre 2026",
+   "abstract": "Autorizzazione alla «Scuola di specializzazione in psicoterapia a indirizzo analitico transazionale \"Performat\"», per la sede principale di Cascina, ad aumentare il numero degli allievi per ciascun anno di corso da 15 a 20 unita' e, per l'intero corso, da 60 a 80 unita'.",
+   "data": "2026-12-03",
+   "fonte": "gu",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "21ab6d79452b",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/media-digitali-lo-strabismo-della-scuola-italiana",
+   "titolo": "Media digitali, lo strabismo della scuola italiana",
+   "abstract": "Diciamolo a voce alta: la politica scolastica italiana, rispetto all’uso dei media digitali nella scuola, è affetta da un insanabile strabismo. Vale la pena di rileggere un passo della circolare del ministro Giuseppe Valditara che, nel 2025, vietava l’uso del cellulare agli…",
+   "data": "2026-12-03",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Ebook",
+    "Giuseppe Valditara",
+    "media digitali",
+    "smartphone a scuola"
+   ],
+   "id": "46e8ce928397",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "riforme",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/lavoratrici-madri-a-scuola-valutazione-dei-rischi-e-stralcio-di-dvr-con-7-schede-per-integrare-il-dvr/",
+   "titolo": "Lavoratrici-madri a scuola: valutazione dei rischi e stralcio di DVR. Con 7 schede per integrare il DVR",
+   "abstract": "Come tutelare le lavoratrici della scuola durante la gravidanza, il puerperio e l’allattamento? Quali rischi deve valutare il dirigente scolastico, quali documenti predisporre e quando ricorrono le condizioni per l’interdizione anticipata dal lavoro? La guida approfondisce gli…",
+   "data": "2026-12-03",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Gestire la scuola"
+   ],
+   "id": "578f2f5fc6c9",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.indire.it/2026/12/03/indire-apre-le-porte-di-palazzo-gerini-visite-guidate-tra-materiali-storici-dedicati-a-carlo-collodi/",
+   "titolo": "INDIRE apre le porte di Palazzo Gerini: visite guidate tra materiali storici dedicati a Carlo Collodi",
+   "abstract": "Nell’ambito delle iniziative promosse in collaborazione con la Fondazione Nazionale Carlo Collodi e con il Comitato Nazionale per le celebrazioni del bicentenario della nascita di Carlo Collodi per il programma “Carlo Lorenzini-Collodi 200: vita e opere di un intellettuale del…",
+   "data": "2026-12-03",
+   "fonte": "indire",
+   "tipo": "notizia",
+   "categorie": [
+    "Indire",
+    "patrimonio"
+   ],
+   "id": "b571be1c223d",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/filiera-tecnologico-professionale-42-disponibili-i-materiali-operativi-per-le-scuole-vademecum-modelli-organizzativi-ed-esempi/",
+   "titolo": "Filiera tecnologico-professionale 4+2, disponibili i materiali operativi per le scuole: vademecum, modelli organizzativi ed esempi",
+   "abstract": "Sono disponibili i materiali elaborati da INDIRE, in collaborazione con le Direzioni generali competenti del Ministero dell’Istruzione e del Merito, per accompagnare le istituzioni scolastiche nella progettazione, nell’organizzazione e nella gestione dei percorsi quadriennali…",
+   "data": "2026-12-03",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Scuole",
+    "Riforme"
+   ],
+   "id": "f59bf662c98b",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "riforme",
+    "innovazione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/filiera-formativa-tecnologico-professionale-42-disponibili-i-materiali-di-accompagnamento-di-indire",
+   "titolo": "Filiera formativa tecnologico-professionale 4+2, disponibili i materiali di accompagnamento di INDIRE",
+   "abstract": "INDIRE, in collaborazione con le Direzioni generali competenti del Ministero dell’Istruzione e del Merito, ha pubblicato una raccolta di materiali di accompagnamento per l’attuazione della filiera formativa tecnologico-professionale 4+2. La documentazione offre alle istituzioni…",
+   "data": "2026-12-03",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Dirigenti",
+    "filiera tecnologico-professionale"
+   ],
+   "id": "81f79ef9f7e0",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "riforme",
+    "innovazione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/educare-non-e-sinonimo-di-controllare",
+   "titolo": "Educare non è sinonimo di controllare",
+   "abstract": "In questi giorni, mentre tra banchi di scuola, chat di classe e colloqui con le famiglie si parla sempre più spesso di educazione digitale, fragilità giovanile e autonomia, torna con forza una questione che tocca da vicino il nostro lavoro quotidiano. Controllare per “affetto”?…",
+   "data": "2026-12-03",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità"
+   ],
+   "id": "7970d88c75c2",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti",
+    "innovazione",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/dirigente-scolastica-contro-eduscopio-i-nostri-ragazzi-non-sono-numeri-su-una-tabella",
+   "titolo": "Dirigente scolastica contro Eduscopio: “I nostri ragazzi non sono numeri su una tabella”",
+   "abstract": "È uscita la nuova edizione di Eduscopio, la classifica della Fondazione Agnelli sulle scuole superiori. A Milano c’è una preside che festeggia proprio perché il suo istituto non è tra i primi. Dirige un liceo scientifico cittadino con circa mille studenti, quest’anno al 23°…",
+   "data": "2026-12-03",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Dirigenti",
+    "Studenti e genitori",
+    "Eduscopio"
+   ],
+   "id": "64d8828156e3",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-ministeriale-n-185-del-15-settembre-2026",
+   "titolo": "Decreto ministeriale n. 185 del 15 settembre 2026",
+   "abstract": "Decreto di riparto delle risorse di cui all’articolo 18, commi 4 e 6, del decreto-legge 19 febbraio 2026, n. 19, convertito, con modificazioni, dalla legge 20 aprile 2026, n. 50, al fine di sostenere il processo di dimensionamento della rete scolastica previsto dalla riforma 1.3…",
+   "data": "2026-12-03",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "d9ba4b9bb0eb",
+   "raccolto": "2026-12-04",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme",
+    "riforme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-86-del-29-ottobre-2026",
+   "titolo": "Decreto dirigenziale n. 86 del 29 ottobre 2026",
+   "abstract": "Affidamento diretto di un servizio di supporto specialistico in materia di protezione dei dati personali Link alla Banca dati ANAC",
+   "data": "2026-12-03",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "b7bdf861de9d",
+   "raccolto": "2026-12-04",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-2627-del-13-novembre-2026",
+   "titolo": "Decreto direttoriale n. 2627 del 13 novembre 2026",
+   "abstract": "",
+   "data": "2026-12-03",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "917113566c70",
+   "raccolto": "2026-12-04",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-101-del-18-novembre-2026",
+   "titolo": "Decreto direttoriale n. 101 del 18 novembre 2026",
+   "abstract": "Approvazione del contratto (C.I.G.: BD95E1E292) avente ad oggetto l'affidamento di un servizio di supporto specialistico in materia di protezione dei dati personali Link alla Banca dati ANAC",
+   "data": "2026-12-03",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "ae40d594a7d5",
+   "raccolto": "2026-12-04",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dirigenziale-n-22692-del-03-dicembre-2026",
+   "titolo": "Decreto Dirigenziale n. 22692 del 03 dicembre 2026",
+   "abstract": "Determina di affidare, ai sensi dell'art. 50 comma 1, lett. b), d.lgs. n. 36/2023, l'acquisizione delle seguenti prestazioni in favore del Ministero dell'istruzione e del merito: adeguamento tecnologico delle centrali telefoniche delle sedi ministeriali di V.le Trastevere 76/A e…",
+   "data": "2026-12-03",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "b691964e357c",
+   "raccolto": "2026-12-04",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dirigenziale-n-22607-del-2-dicembre-2026",
+   "titolo": "Decreto Dirigenziale n. 22607 del 2 dicembre 2026",
+   "abstract": "DGRUF - Decreto Dirigenziale n. 22607 del 02 dicembre 2026 - società I.T.I. S.r.l. Determina di affidare, ai sensi dell'art. 50 comma 1, lett. b), d.lgs. n. 36/2023, il servizio di manutenzione ordinaria degli impianti idraulici delle sedi di V.le Trastevere 76/A, e di Via…",
+   "data": "2026-12-03",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "d7e6d92a95e8",
+   "raccolto": "2026-12-04",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dirigenziale-n-22595-del-02-dicembre-2026",
+   "titolo": "Decreto Dirigenziale n. 22595 del 02 dicembre 2026",
+   "abstract": "Determina di affidare, ai sensi dell'art. 50 comma 1, lett. b), d.lgs. n. 36/2023, il servizio di facchinaggio e smaltimento arredi, nonché il lavaggio di tendaggi e articoli di tappezzeria presso la sede centrale del Ministro dell'Istruzione e del Merito, sito in V.le…",
+   "data": "2026-12-03",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "55bebfce18a9",
+   "raccolto": "2026-12-04",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-81-del-6-ottobre-2026",
+   "titolo": "Decreto Direttoriale n. 81 del 6 ottobre 2026",
+   "abstract": "Indizione procedura a trattativa diretta per l’affidamento di un servizio di supporto specialistico in materia di protezione dei dati personali. Link alla Banca dati ANAC",
+   "data": "2026-12-03",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "6dc34e9a4249",
+   "raccolto": "2026-12-04",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/crollo-al-galilei-la-citta-metropolitana-di-roma-a-valditara-attendiamo-fondi-da-mesi-i-650mila-euro-di-cui-parla-non-riguardano-gli-intonaci",
+   "titolo": "Crollo al Galilei, la città metropolitana di Roma a Valditara: attendiamo fondi da mesi, i 650mila euro di cui parla non riguardano gli intonaci",
+   "abstract": "Dopo il cedimento di una porzione di controsoffitto al liceo Galilei di Roma, il ministro dell’Istruzione e del Merito Giuseppe Valditara ha voluto “fare chiarezza” con i tecnici ministeriali. Il crollo è avvenuto il 1° dicembre nel corridoio dell’istituto, prima dell’ingresso…",
+   "data": "2026-12-03",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Edilizia scolastica",
+    "Giuseppe Valditara"
+   ],
+   "id": "742921fc5068",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/bullizzato-dopo-la-scabbia-smette-di-andare-a-scuola-la-procura-chiede-di-sospendere-la-potesta-alla-madre",
+   "titolo": "Bullizzato dopo la scabbia, smette di andare a scuola: la procura chiede di sospendere la potestà alla madre",
+   "abstract": "Da oltre un mese un bambino di 11 anni non entra più in classe. Frequenta un istituto comprensivo di un paese del Salento e, secondo la famiglia, è stato preso di mira dai compagni dopo aver contratto la scabbia. Ora la vicenda è finita in tribunale: la scuola ha segnalato…",
+   "data": "2026-12-03",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Bullismo"
+   ],
+   "id": "87e848c9b877",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/audio-contro-il-governo-in-un-liceo-frassinetti-la-liberta-di-insegnamento-comporta-una-responsabilita-precisa-verso-gli-studenti/",
+   "titolo": "Audio contro il governo in un liceo, Frassinetti: “La libertà di insegnamento comporta una responsabilità precisa verso gli studenti”",
+   "abstract": "Verifiche il prima possibile sul caso del liceo in provincia di Foggia. Le annuncia Paola Frassinetti, sottosegretario all'Istruzione e al Merito, in una nota: \"Su quanto accaduto faremo piena luce al più presto\". L'articolo Audio contro il governo in un liceo, Frassinetti: “La…",
+   "data": "2026-12-03",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "0c9ed6ea0be6",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/alunno-scivola-nel-cortile-bagnato-a-scuola-chiede-22mila-euro-di-danni-ma-perde-la-causa-e-paga-oltre-3mila-euro-di-spese/",
+   "titolo": "Alunno scivola nel cortile bagnato a scuola: chiede 22mila euro di danni, ma perde la causa e paga oltre 3mila euro di spese",
+   "abstract": "Durante una lezione di educazione fisica all'aperto, una banale scivolata sui sanpietrini può trasformarsi in una lunga battaglia nelle aule di tribunale. Alla fine di marzo del 2023, un ragazzo frequentante la quarta classe di un liceo di Milano è caduto nel cortile scolastico…",
+   "data": "2026-12-03",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Sentenze"
+   ],
+   "id": "cf11364ae887",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
+  },
   {
    "url": "https://www.orizzontescuola.it/studente-atleta-di-alto-livello-2026-2027-cosa-devono-fare-le-scuole-la-guida-e-12-documenti-pronti-alluso-da-scaricare/",
    "titolo": "Studente-atleta di alto livello 2026/2027, cosa devono fare le scuole: la guida e 12 documenti pronti all’uso da scaricare",
@@ -340,6 +865,24 @@
     "studenti"
    ],
    "superiori": true
+  },
+  {
+   "url": "https://www.indire.it/2026/12/02/insegnare-la-resistenza-oggi-ricerca-storica-memoria-e-progettazione-didattica-per-la-scuola/",
+   "titolo": "“Insegnare la Resistenza oggi: ricerca storica, memoria e progettazione didattica per la scuola”",
+   "abstract": "A partire dall’11 dicembre alle ore 17 prende avvio il ciclo di webinar rivolto ai docenti e alle comunità educanti promosso nell’ambito del portale “Resistenza e guerra di Liberazione. Partigiani, militari, civili: la scelta della libertà”, realizzato grazie alla collaborazione…",
+   "data": "2026-12-02",
+   "fonte": "indire",
+   "tipo": "notizia",
+   "categorie": [
+    "Indire",
+    "patrimonio"
+   ],
+   "id": "2575d7cbb54e",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "personale"
+   ],
+   "superiori": false
   },
   {
    "url": "https://www.tecnicadellascuola.it/valutazione-dirigenti-scolastici-2025-2026-dal-mim-il-nuovo-calendario-notifiche-via-mail-l11-gennaio-2027",
@@ -27329,24 +27872,6 @@
    "raccolto": "2026-11-05",
    "sezioni": [
     "altro"
-   ],
-   "superiori": false,
-   "abstract_tentato": true
-  },
-  {
-   "url": "https://www.mim.gov.it/web/guest/-/comparto-e-area-istruzione-e-ricerca-settore-scuola-sciopero-per-l-intera-giornata-del-4-novembre-2025",
-   "titolo": "Comparto e Area Istruzione e Ricerca - Settore Scuola: sciopero per l'intera giornata del 4 novembre 2025",
-   "abstract": "AVVISO DI SCIOPERO 4 novembre 2025_per pubblicazione MIM.docx",
-   "data": "2025-10-29",
-   "fonte": "mim",
-   "tipo": "notizia",
-   "categorie": [
-    "Ministero"
-   ],
-   "id": "47ec82c02345",
-   "raccolto": "2026-11-05",
-   "sezioni": [
-    "personale"
    ],
    "superiori": false,
    "abstract_tentato": true
