@@ -1,38 +1,79 @@
 {
- "aggiornato": "2026-12-04T17:01:25+00:00",
+ "aggiornato": "2026-12-04T23:55:43+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-04T17:01:25+00:00",
-   "ultimo_ok": "2026-12-04T17:01:25+00:00"
+   "controllato": "2026-12-04T23:55:43+00:00",
+   "ultimo_ok": "2026-12-04T23:55:43+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 2,
-   "controllato": "2026-12-04T17:01:25+00:00",
-   "ultimo_ok": "2026-12-04T17:01:25+00:00"
+   "controllato": "2026-12-04T23:55:43+00:00",
+   "ultimo_ok": "2026-12-04T23:55:43+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-04T17:01:25+00:00",
-   "ultimo_ok": "2026-12-04T17:01:25+00:00"
+   "controllato": "2026-12-04T23:55:43+00:00",
+   "ultimo_ok": "2026-12-04T23:55:43+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 27,
-   "controllato": "2026-12-04T17:01:25+00:00",
-   "ultimo_ok": "2026-12-04T17:01:25+00:00"
+   "voci": 29,
+   "controllato": "2026-12-04T23:55:43+00:00",
+   "ultimo_ok": "2026-12-04T23:55:43+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
-   "voci": 29,
-   "controllato": "2026-12-04T17:01:25+00:00",
-   "ultimo_ok": "2026-12-04T17:01:25+00:00"
+   "voci": 30,
+   "controllato": "2026-12-04T23:55:43+00:00",
+   "ultimo_ok": "2026-12-04T23:55:43+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.tecnicadellascuola.it/valditara-in-india-diffondiamo-litaliano-e-portiamo-a-nuova-delhi-il-modello-42",
+   "titolo": "Valditara in India: “Diffondiamo l’italiano e portiamo a Nuova Delhi il modello 4+2”",
+   "abstract": "La filiera tecnico-professionale italiana sbarca in India. Il Ministro dell’Istruzione e del Merito, Giuseppe Valditara, in missione a Nuova Delhi, ha incontrato il Ministro per lo Sviluppo delle Competenze e l’Imprenditorialità, Jayant Chaudhary, e il Ministro dell’Istruzione…",
+   "data": "2026-12-04",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Giuseppe Valditara",
+    "India",
+    "Istituti tecnici e professionali",
+    "modello 4+2"
+   ],
+   "id": "e55c2a2a7b2c",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/studenti-in-ritardo-lasciati-fuori-dai-cancelli-della-scuola-cnddu-garantire-accoglienza-e-vigilanza-chiesta-una-circolare-al-ministero/",
+   "titolo": "Studenti in ritardo lasciati fuori dai cancelli della scuola, CNDDU: garantire accoglienza e vigilanza. Chiesta una circolare al Ministero",
+   "abstract": "Gli studenti che arrivano in ritardo a scuola non dovrebbero essere lasciati sulla strada in attesa dell’autorizzazione all’ingresso, soprattutto se minorenni. A sollevare la questione è il Coordinamento nazionale docenti della disciplina dei diritti umani (CNDDU), che chiede un…",
+   "data": "2026-12-04",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "ATA",
+    "Docenti"
+   ],
+   "id": "abb6d2596017",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.orizzontescuola.it/studente-precipita-dalla-finestra-della-scuola-e-grave-lipotesi-sorpreso-col-cellulare-durante-la-verifica-aveva-avuto-una-nota/",
    "titolo": "Studente precipita dalla finestra della scuola, è grave. L’ipotesi: sorpreso col cellulare durante la verifica, aveva avuto una nota",
@@ -107,6 +148,24 @@
    "superiori": true
   },
   {
+   "url": "https://www.mim.gov.it/web/guest/-/scuola-valditara-in-india-diffondiamo-l-italiano-e-portiamo-a-nuova-delhi-il-modello-4-2-",
+   "titolo": "Scuola, Valditara in India: “Diffondiamo l’italiano e portiamo a Nuova Delhi il modello 4+2”",
+   "abstract": "“Vogliamo diffondere la conoscenza della lingua italiana in India per rafforzare i rapporti tra i nostri Paesi. Con il 4+2 proponiamo di aprire qui percorsi di formazione sul modello delle nostre ITS Academy”. Così il Ministro dell’Istruzione e del Merito, Giuseppe Valditara, in…",
+   "data": "2026-12-04",
+   "fonte": "mim",
+   "tipo": "notizia",
+   "categorie": [
+    "Comunicato"
+   ],
+   "id": "42e2be8351e6",
+   "raccolto": "2026-12-04",
+   "abstract_tentato": true,
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": true
+  },
+  {
    "url": "https://www.tecnicadellascuola.it/scuola-e-memoria-gli-studenti-siciliani-riscoprono-i-partigiani-nel-documentario-attorno-al-monumento",
    "titolo": "Scuola e memoria, gli studenti siciliani riscoprono i partigiani nel documentario “Attorno al monumento”",
    "abstract": "Riscoprire il passato, recuperare il valore della memoria e farne strumento per formare le nuove generazioni. È il senso del documentario “Attorno al monumento”, diretto da Chiara Ottaviano e ideato dallo storico Rosario Mangiameli, che è stato anche consulente della produzione…",
@@ -120,6 +179,29 @@
     "Sicilia"
    ],
    "id": "abf957b61f23",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/scuola-a-coriandoli-pochi-studenti-eccellenti-troppi-abbandoni-deriva-demografica-lo-stato-che-non-investe-censis-agli-studenti-ribellatevi-studiando-video",
+   "titolo": "Scuola a coriandoli: pochi studenti eccellenti, troppi abbandoni, deriva demografica, lo Stato che non investe. Il Censis ai giovani “ribellatevi studiando” – VIDEO",
+   "abstract": "In occasione del 60° Rapporto Censis sulla situazione sociale del Paese, presentato al Cnel il 4 dicembre alla presenza del Presidente della Repubblica Sergio Mattarella, ‘La Tecnica della Scuola’ ha intervistato Massimiliano Valerii, consigliere delegato Censis. “Oggi la scuola…",
+   "data": "2026-12-04",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Politica scolastica",
+    "Studenti e genitori",
+    "Abbandono scolastico",
+    "Censis",
+    "denatalità",
+    "Studenti"
+   ],
+   "id": "33829e65c3e7",
    "raccolto": "2026-12-04",
    "sezioni": [
     "studenti"
@@ -181,6 +263,26 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/premio-nazionale-sullinnovazione-digitale-2026-27-2-500-euro-per-ciascun-progetto-vincitore-e-premio-speciale-al-docente-piu-innovativo-iscrizioni-entro-il-22-gennaio-nota/",
+   "titolo": "Premio nazionale sull’innovazione digitale 2026/27, 2.500 euro per ciascun progetto vincitore e premio speciale al docente più innovativo. Iscrizioni entro il 22 gennaio. Nota",
+   "abstract": "Con nota del 3 dicembre, il Ministero dell’Istruzione e del Merito comunica l’avvio della settima edizione del Premio nazionale sull’innovazione digitale, promosso da Anitec-Assinform in collaborazione con il MIM e con il sostegno di enti, associazioni e organizzazioni…",
+   "data": "2026-12-04",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "afed6fcf2f64",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.tecnicadellascuola.it/premio-strega-ragazze-e-ragazzi-vincono-imai-messina-frolander-ulf-e-carmona-riconoscimento-anche-alle-scuole",
    "titolo": "Premio Strega Ragazze e Ragazzi, vincono Imai Messina, Frölander-Ulf e Carmona: riconoscimento anche alle scuole",
    "abstract": "Sono Laura Imai Messina, Lena Frölander-Ulf e Antonio Carmona i vincitori dell’undicesima edizione del Premio Strega Ragazze e Ragazzi. La cerimonia si è svolta oggi, 4 dicembre, alla Nuvola dell’Eur di Roma, nell’ambito della Fiera della piccola e media editoria Più libri più…",
@@ -234,6 +336,38 @@
    "raccolto": "2026-12-04",
    "sezioni": [
     "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06312/SG",
+   "titolo": "Ministero dell'universita' e della ricerca – Decreto 19 novembre 2026",
+   "abstract": "Autorizzazione della «Scuola di specializzazione in psicoterapia ad indirizzo analitico transazionale ad orientamento psicodinamico» ad aumentare, per la sede principale di Casapulla, il numero massimo di allievi per ciascun anno di corso da 12 a 13 unita' e, per l'intero corso…",
+   "data": "2026-12-04",
+   "fonte": "gu",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "645ed4c2920f",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "norme",
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06313/SG",
+   "titolo": "Ministero dell'universita' e della ricerca – Decreto 19 novembre 2026",
+   "abstract": "Abilitazione della «IGB Scuola di psicoterapia cognitiva» ad istituire e ad attivare, nella sede periferica di Padova, un corso di specializzazione in psicoterapia, per un numero massimo allievi ammissibili pari a 20 unita' e, per l'intero corso, a 80 unita'.",
+   "data": "2026-12-04",
+   "fonte": "gu",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "70ff66bad968",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "norme",
     "personale"
    ],
    "superiori": false
@@ -297,6 +431,69 @@
    "superiori": false
   },
   {
+   "url": "https://www.tecnicadellascuola.it/liceo-occupato-a-milano-due-notti-di-assalti-gli-studenti-accusano-i-fascisti",
+   "titolo": "Liceo occupato a Milano, due notti di assalti. Gli studenti accusano i fascisti",
+   "abstract": "Due notti di fila di tensione in un liceo di Milano, occupato dagli studenti da martedì. In entrambe le occasioni sono dovute intervenire le forze dell’ordine, chiamate dalla dirigente scolastica, che ha scelto di dormire all’interno dell’istituto per tutta la durata della…",
+   "data": "2026-12-04",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Fascismo",
+    "Occupazione"
+   ],
+   "id": "d65430c3a031",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/libri-digitali-le-scuole-hanno-i-supporti-per-gli-studenti-il-docente-e-scrittore-le-famiglie-rischiano-di-spendere-di-piu",
+   "titolo": "Libri digitali, le scuole hanno i supporti per gli studenti? Il docente e scrittore: le famiglie rischiano di spendere di più",
+   "abstract": "I libri digitali sono davvero il futuro della scuola italiana? Gli istituti sono dotati dei supporti informatici per permettere agli studenti di utilizzarli? E guardando ai contenuti – dopo le recenti polemiche tra il Ministro dell’Istruzione e del Merito Giuseppe Valditara e…",
+   "data": "2026-12-04",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Docenti",
+    "Studenti e genitori"
+   ],
+   "id": "ba725d9cf130",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/libri-di-testo-costarelli-anp-lazio-il-cartaceo-resta-insostituibile-si-alla-versione-mista-no-al-passaggio-totale-al-digitale",
+   "titolo": "Libri di testo, Costarelli (Anp Lazio): “Il cartaceo resta insostituibile: sì alla versione mista, no al passaggio totale al digitale”",
+   "abstract": "Bene il risparmio per le famiglie e giusto alleggerire il peso degli zaini, ma un passaggio totale all’ebook sarebbe sbagliato, il libro cartaceo resta insostituibile. A dirlo la presidente dell’ANP Lazio Cristina Costarelli, in un’intervista a ItaliaOggi. “La formula di studio…",
+   "data": "2026-12-04",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Anp",
+    "Cristina Costarelli",
+    "Ebook",
+    "Libri di testo",
+    "Libri digitali"
+   ],
+   "id": "3d8ab9316e62",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.tecnicadellascuola.it/libri-di-testo-digitali-a-meta-prezzo-lanp-serve-un-quadro-normativo-chiaro-e-coerente",
    "titolo": "Libri di testo digitali a metà prezzo, l’ANP: “Serve un quadro normativo chiaro e coerente”",
    "abstract": "Contenere la spesa delle famiglie senza penalizzare la qualità della didattica. È la linea dell’ANP, l’associazione dei dirigenti scolastici, che interviene sulle novità introdotte dal decreto scuola (D.L. n. 170/2026, convertito dalla legge n. 219/2026) in materia di libri di…",
@@ -310,6 +507,25 @@
     "Libri digitali"
    ],
    "id": "e4f49757b65b",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/libri-di-testo-digitali-a-meta-prezzo-le-famiglie-potranno-sceglierli-anche-se-i-docenti-adottano-il-cartaceo-anp-servono-contenuti-identici/",
+   "titolo": "Libri di testo digitali a metà prezzo, le famiglie potranno sceglierli anche se i docenti adottano il cartaceo? ANP: “Servono contenuti identici”",
+   "abstract": "La riduzione del costo dei libri di testo digitali introdotta dal decreto Scuola pone alcuni interrogativi sulle modalità di adozione e sulla libertà di scelta delle famiglie. A sollevare la questione sono i presidi ANP. L'articolo Libri di testo digitali a metà prezzo, le…",
+   "data": "2026-12-04",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Dirigenti scolastici"
+   ],
+   "id": "50749afe3172",
    "raccolto": "2026-12-04",
    "sezioni": [
     "studenti",
@@ -334,6 +550,26 @@
    "raccolto": "2026-12-04",
    "sezioni": [
     "riforme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/intelligenza-artificiale-a-scuola-tutelare-i-dati-degli-studenti-e-promuovere-un-uso-consapevole-la-risoluzione-della-global-privacy-assembly/",
+   "titolo": "Intelligenza artificiale a scuola, tutelare i dati degli studenti e promuovere un uso consapevole: la risoluzione della Global Privacy Assembly",
+   "abstract": "La protezione dei dati personali degli studenti e l’utilizzo responsabile dell’intelligenza artificiale nell’istruzione sono tra i temi al centro delle quattro risoluzioni adottate dalla Global Privacy Assembly (GPA), l’organismo internazionale che riunisce le Autorità per la…",
+   "data": "2026-12-04",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Scuole",
+    "Intelligenza artificiale",
+    "privacy"
+   ],
+   "id": "d33337caf07b",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti",
+    "innovazione"
    ],
    "superiori": false
   },
@@ -398,6 +634,24 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/giorno-della-memoria-2027-proiezione-gratuita-per-le-scuole-del-documentario-the-commandants-shadow-su-auschwitz-adesioni-dei-docenti-entro-il-14-gennaio/",
+   "titolo": "Giorno della Memoria 2027, proiezione gratuita per le scuole del documentario “The Commandant’s Shadow” su Auschwitz. Adesioni dei docenti entro il 14 gennaio",
+   "abstract": "In occasione del Giorno della Memoria del 27 gennaio 2027, l’Ambasciata della Repubblica Federale di Germania a Roma offre gratuitamente a tutte le scuole secondarie di secondo grado italiane la possibilità di proiettare il documentario The Commandant’s Shadow, diretto da…",
+   "data": "2026-12-04",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Giorno della memoria"
+   ],
+   "id": "a1b998f836e1",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
    "url": "https://www.orizzontescuola.it/figli-con-tutti-sette-e-otto-in-pagella-genitori-soddisfatti-ma-leggono-meno-scrivono-meno-e-faticano-in-matematica-studio-sempre-piu-superficiale-intervista/",
    "titolo": "Figli con tutti sette e otto in pagella, genitori soddisfatti. Ma leggono meno, scrivono meno e faticano in matematica. “Studio sempre più superficiale”. INTERVISTA",
    "abstract": "Difficoltà nella comprensione del testo e in matematica, intelligenza artificiale utilizzata per svolgere i compiti e problemi di concentrazione. Giovanni Lo Giudice, docente di matematica e tutor GoStudent, commenta i risultati dell'Education Report 2026 nella rubrica I…",
@@ -437,6 +691,42 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/docente-di-sostegno-e-colloqui-scuola-famiglia-bisogna-partecipare-solo-per-il-proprio-alunno-o-per-tutta-la-classe/",
+   "titolo": "Docente di sostegno e colloqui scuola-famiglia: bisogna partecipare solo per il proprio alunno o per tutta la classe?",
+   "abstract": "I colloqui tra scuola e famiglia rappresentano un passaggio centrale della vita scolastica e uno strumento indispensabile per costruire un dialogo costruttivo intorno al percorso degli alunni. Eppure, quando ci si avvicina ai ricevimenti pomeridiani, emergono spesso dubbi…",
+   "data": "2026-12-04",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori"
+   ],
+   "id": "1c31333ad9ec",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-1706-del-4-dicembre-2026",
+   "titolo": "Decreto direttoriale n. 1706 del 4 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-04",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "0859af09bfb4",
+   "raccolto": "2026-12-04",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-916-del-30-novembre-2026",
    "titolo": "Decreto Direttoriale n. 916 del 30 novembre 2026",
    "abstract": "Decreto di approvazione delle graduatorie definitive e contestuale impegno delle risorse finanziarie relative al riparto dei fondi dell'Otto per mille a gestione statale, di cui al D.M. n. 173 del 21 agosto 2026.",
@@ -467,6 +757,25 @@
    "raccolto": "2026-12-04",
    "sezioni": [
     "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/bullismo-cyberbullismo-e-violenza-di-genere-2-milioni-di-euro-per-il-progetto-chi-rispettavince-nelle-scuole-medie-attivita-sportive-gratuite-nota/",
+   "titolo": "Bullismo, cyberbullismo e violenza di genere: 2 milioni di euro per il progetto “Chi rispetta…vince” nelle scuole medie. Attività sportive gratuite. Nota",
+   "abstract": "Il Ministero dell’Istruzione e del Merito promuove, nell’ambito dell’anno scolastico 2026/2027 dedicato alla cultura del rispetto, il progetto “Chi rispetta…vince”, rivolto agli studenti delle scuole secondarie di primo grado. L'articolo Bullismo, cyberbullismo e violenza di…",
+   "data": "2026-12-04",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "bullismo"
+   ],
+   "id": "868627208125",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti",
+    "personale"
    ],
    "superiori": false
   },
@@ -506,6 +815,24 @@
    "raccolto": "2026-12-04",
    "sezioni": [
     "altro"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/alunno-bocciato-dopo-denunce-di-bullismo-ma-promosso-al-terzo-anno-in-unaltra-scuola-il-tar-chiude-il-caso-ecco-perche/",
+   "titolo": "Alunno bocciato dopo denunce di bullismo, ma promosso al terzo anno in un’altra scuola. Il TAR chiude il caso, ecco perché",
+   "abstract": "Il TAR Puglia ha dichiarato improcedibile, con la sentenza n. 1609/2026, pubblicata lo scorso 3 dicembre, il ricorso contro la bocciatura presentato dai genitori di uno studente di un istituto tecnico tecnologico contro il Ministero dell'Istruzione e del Merito. L'articolo…",
+   "data": "2026-12-04",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "fe0bcb0200e6",
+   "raccolto": "2026-12-04",
+   "sezioni": [
+    "studenti",
+    "innovazione"
    ],
    "superiori": true
   },
