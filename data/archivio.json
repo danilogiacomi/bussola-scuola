@@ -1,38 +1,425 @@
 {
- "aggiornato": "2026-12-04T23:55:43+00:00",
+ "aggiornato": "2026-12-05T14:23:51+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-04T23:55:43+00:00",
-   "ultimo_ok": "2026-12-04T23:55:43+00:00"
+   "controllato": "2026-12-05T14:23:51+00:00",
+   "ultimo_ok": "2026-12-05T14:23:51+00:00"
   },
   "gu": {
    "esito": "ok",
-   "voci": 2,
-   "controllato": "2026-12-04T23:55:43+00:00",
-   "ultimo_ok": "2026-12-04T23:55:43+00:00"
+   "voci": 3,
+   "controllato": "2026-12-05T14:23:51+00:00",
+   "ultimo_ok": "2026-12-05T14:23:51+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-04T23:55:43+00:00",
-   "ultimo_ok": "2026-12-04T23:55:43+00:00"
+   "controllato": "2026-12-05T14:23:51+00:00",
+   "ultimo_ok": "2026-12-05T14:23:51+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
    "voci": 29,
-   "controllato": "2026-12-04T23:55:43+00:00",
-   "ultimo_ok": "2026-12-04T23:55:43+00:00"
+   "controllato": "2026-12-05T14:23:51+00:00",
+   "ultimo_ok": "2026-12-05T14:23:51+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-12-04T23:55:43+00:00",
-   "ultimo_ok": "2026-12-04T23:55:43+00:00"
+   "controllato": "2026-12-05T14:23:51+00:00",
+   "ultimo_ok": "2026-12-05T14:23:51+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.orizzontescuola.it/piu-biciclette-e-meno-smartphone-pellai-e-la-sfida-di-crescere-figli-forti-nellera-digitale-lasciate-che-i-figli-sperimentino-lattrito-della-vita/",
+   "titolo": "“Più biciclette e meno smartphone”, Pellai e la sfida di crescere figli forti nell’era digitale: “Lasciate che i figli sperimentino l’attrito della vita”",
+   "abstract": "Educare oggi significa navigare in un paradosso: siamo la generazione di adulti che più si è impegnata per crescere figli felici, eppure ci ritroviamo di fronte agli adolescenti più fragili degli ultimi decenni. L'articolo “Più biciclette e meno smartphone”, Pellai e la sfida di…",
+   "data": "2026-12-05",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori"
+   ],
+   "id": "b92e00bab604",
+   "raccolto": "2026-12-05",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/i-genitori-sono-solo-interessati-alla-promozione-dei-figli-galimberti-servizio-sociale-obbligatorio-e-retribuito-a-18-anni-lontano-2mila-km-da-casa-e-senza-cellulare/",
+   "titolo": "“I genitori? Sono solo interessati alla promozione dei figli”, Galimberti: “Servizio sociale obbligatorio e retribuito a 18 anni, lontano 2mila km da casa e senza cellulare”",
+   "abstract": "Abolire il posto di ruolo per licenziare i docenti inadeguati, introdurre test di personalità per selezionare chi sale in cattedra, vietare l’ingresso ai genitori nelle scuole superiori e sostituire i computer con la letteratura per insegnare i sentimenti agli adolescenti…",
+   "data": "2026-12-05",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "e6d9dea8d41b",
+   "raccolto": "2026-12-05",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/valutazione-scolastica-il-cnddu-propone-a-valditara-la-metacognizione-corresponsabilita-educativa-e-recupero-degli-apprendimenti",
+   "titolo": "Valutazione scolastica, il Cnddu propone a Valditara la metacognizione: “Corresponsabilità educativa e recupero degli apprendimenti”",
+   "abstract": "“Rafforzare il rapporto tra l’accertamento delle difficoltà di apprendimento e l’efficacia degli interventi didattici finalizzati al loro superamento”. È la presa di posizione del Coordinamento Nazionale Docenti della disciplina dei Diritti Umani (CNDDU), nell’ambito del…",
+   "data": "2026-12-05",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Studenti e genitori",
+    "Didattica metacognitiva",
+    "esami",
+    "Giuseppe Valditara",
+    "Valutazione alunni"
+   ],
+   "id": "c43e25c08c3c",
+   "raccolto": "2026-12-05",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/tra-crisi-educative-e-sovraccarico-di-ruoli-il-papa-incoraggia-i-docenti-oggi-vi-chiedono-di-essere-anche-genitori-e-assistenti-sociali/",
+   "titolo": "Tra crisi educative e sovraccarico di ruoli, il Papa incoraggia i docenti: “Oggi vi chiedono di essere anche genitori e assistenti sociali”",
+   "abstract": "Non più soltanto trasmettitori di nozioni e saperi, ma figure chiamate ogni giorno a colmare vuoti sociali e familiari, costrette a destreggiarsi tra emergenze emotive, burocrazia e fragilità giovanili. È un’analisi lucida e profondamente empatica quella che Papa Leone XIV ha…",
+   "data": "2026-12-05",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "daf6882ba494",
+   "raccolto": "2026-12-05",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/studentati-universitari-la-spinta-del-pnrr-non-basta-per-raggiungere-la-media-europea-servono-altri-236mila-posti-letto-e-47-miliardi/",
+   "titolo": "Studentati universitari, la spinta del Pnrr non basta: per raggiungere la media europea servono altri 236mila posti letto e 4,7 miliardi",
+   "abstract": "Il Piano Nazionale di Ripresa e Resilienza ha impresso una svolta significativa al diritto allo studio in Italia, stanziando 1,2 miliardi di euro per la creazione di circa 60mila nuovi posti letto destinati agli studenti universitari entro il 2026. L'articolo Studentati…",
+   "data": "2026-12-05",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "a7f46e860e5a",
+   "raccolto": "2026-12-05",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/stop-ai-compiti-per-le-vacanze-di-natale-lidea-del-cnddu-meglio-letture-e-approfondimenti-culturali-senza-vincoli",
+   "titolo": "Stop ai compiti per le vacanze di Natale, l’idea del Cnddu: “Meglio letture e approfondimenti culturali senza vincoli”",
+   "abstract": "“Valutare la possibilità di non assegnare compiti obbligatori durante la sospensione delle lezioni”. A poche settimane dalle festività natalizie, il Coordinamento Nazionale Docenti della disciplina dei Diritti lancia una proposta alle istituzioni scolastiche, “sottoponendo a una…",
+   "data": "2026-12-05",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Docenti",
+    "Studenti e genitori",
+    "compiti per le vacanze",
+    "Giuseppe Valditara",
+    "Vacanze di Natale"
+   ],
+   "id": "092e60dbe61d",
+   "raccolto": "2026-12-05",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/ppn-scuola-e-competenze-2021-27-come-diffondere-al-pubblico-i-progetti-del-proprio-istituto",
+   "titolo": "Ppn scuola e competenze 2021-27, come diffondere al pubblico i progetti del proprio istituto?",
+   "abstract": "I progetti finanziati nell’ambito del Programma Nazionale “Scuola e Competenze” 2021-2027 rappresentano un’importante opportunità per gli istituti scolastici. L’obiettivo è realizzare attività innovative, percorsi formativi e iniziative rivolte a studenti, docenti e comunità…",
+   "data": "2026-12-05",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "PON"
+   ],
+   "id": "9d03129c11c2",
+   "raccolto": "2026-12-05",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/niente-compiti-a-natale-e-stop-alle-verifiche-al-rientro-la-proposta-del-cnddu-troppo-peso-sulle-famiglie-e-lintelligenza-artificiale-falsa-i-risultati-solo-letture-libere-e-ripasso/",
+   "titolo": "Niente compiti a Natale e stop alle verifiche al rientro, la proposta del CNDDU: “Troppo peso sulle famiglie e l’intelligenza artificiale falsa i risultati, solo letture libere e ripasso”",
+   "abstract": "Meno quantità, più qualità didattica. È questo il cuore dell'appello lanciato dal Coordinamento Nazionale Docenti della disciplina dei Diritti Umani in vista della pausa natalizia. L'articolo Niente compiti a Natale e stop alle verifiche al rientro, la proposta del CNDDU…",
+   "data": "2026-12-05",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "b64db132b259",
+   "raccolto": "2026-12-05",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06337/SG",
+   "titolo": "Ministero dell'universita' e della ricerca – Decreto 19 novembre 2026",
+   "abstract": "Abilitazione della «S.A.P.P. - Scuola dell'accademia di psicoterapia psicoanalitica» ad istituire e ad attivare, nella sede periferica di Ancona, un corso di specializzazione in psicoterapia, per un numero massimo di 20 allievi ammissibili a ciascun anno di corso e di 80 allievi…",
+   "data": "2026-12-05",
+   "fonte": "gu",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "ca2b0baed84d",
+   "raccolto": "2026-12-05",
+   "sezioni": [
+    "norme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06338/SG",
+   "titolo": "Ministero dell'universita' e della ricerca – Decreto 19 novembre 2026",
+   "abstract": "Abilitazione della «Scuola di terapia cognitiva e comportamentale» ad istituire e ad attivare, nella sede periferica di Roma, un corso di specializzazione in psicoterapia, per un numero massimo di 20 allievi ammissibili a ciascun anno di corso e di 80 allievi per l'intero corso.",
+   "data": "2026-12-05",
+   "fonte": "gu",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "f4911dbbbd18",
+   "raccolto": "2026-12-05",
+   "sezioni": [
+    "norme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06339/SG",
+   "titolo": "Ministero dell'universita' e della ricerca – Decreto 19 novembre 2026",
+   "abstract": "Abilitazione della «Scuola di terapia cognitiva e comportamentale» ad istituire e ad attivare, nella sede periferica di Padova, un corso di specializzazione in psicoterapia, per un numero massimo di 20 allievi ammissibili a ciascun anno di corso e di 80 allievi per l'intero…",
+   "data": "2026-12-05",
+   "fonte": "gu",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "e20c1c7652de",
+   "raccolto": "2026-12-05",
+   "sezioni": [
+    "norme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/la-sostenibilita-si-impara-a-scuola-la-lezione-spettacolo-di-beve-vio-che-sottolinea-il-ruolo-degli-insegnanti",
+   "titolo": "La sostenibilità si impara a scuola: la lezione-spettacolo di Beve Vio che sottolinea il ruolo degli insegnanti",
+   "abstract": "“La sostenibilità è qualcosa che ti viene insegnato, non si nasce sapendo già di che si tratta. Genitori, fratelli più grandi, insegnanti: è lì che veramente bisogna fare squadra e riuscire a passare la cultura della sostenibilità”. Sono le parole di Bebe Vio, atleta…",
+   "data": "2026-12-05",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Docenti",
+    "Studenti e genitori",
+    "sostenibilità"
+   ],
+   "id": "48b7c155d8f5",
+   "raccolto": "2026-12-05",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/intelligenza-artificiale-alla-camera-via-libera-alle-linee-guida-per-i-deputati-ecco-cosa-e-previsto/",
+   "titolo": "Intelligenza Artificiale alla Camera: via libera alle linee guida per i deputati, ecco cosa è previsto",
+   "abstract": "Controllo umano, tutela dei dati riservati e capacità di rinunciare alla tecnologia quando non serve. Sono questi i pilastri delle nuove Linee guida sull’utilizzo dell’intelligenza artificiale adottate dal Comitato di vigilanza sull’attività di documentazione della Camera dei…",
+   "data": "2026-12-05",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "7b2ce11c81d8",
+   "raccolto": "2026-12-05",
+   "sezioni": [
+    "riforme",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/grammatica-valenziale-esercizi-ed-esempi-quali-obiettivi-e-perche-usare-questo-approccio",
+   "titolo": "Grammatica valenziale, esercizi ed esempi: quali obiettivi e perché usare questo approccio?",
+   "abstract": "Imparare la grammatica non significa soltanto riconoscere soggetti, predicati e complementi, ma soprattutto capire come funziona una frase. La grammatica valenziale parte proprio da questa idea: mette il verbo al centro e guida gli alunni alla scoperta degli elementi necessari…",
+   "data": "2026-12-05",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Didattica",
+    "Grammatica valenziale"
+   ],
+   "id": "0a0678e46727",
+   "raccolto": "2026-12-05",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/dislessia-e-lettura-perche-non-basta-dire-a-un-bambino-leggi-di-piu/",
+   "titolo": "Dislessia e lettura: perché non basta dire a un bambino “leggi di più”",
+   "abstract": "Leggere una parola senza sforzo apparente è il risultato di un lavoro cognitivo complesso che, per molti bambini, richiede tempo, esercizio e un supporto mirato. A chiarire che cosa accade nella mente di chi impara a leggere — e perché nella dislessia l’invito generico ad…",
+   "data": "2026-12-05",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "DSA"
+   ],
+   "id": "dd5a70870354",
+   "raccolto": "2026-12-05",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/consiglio-distituto-perche-si-vota-cosi-poco",
+   "titolo": "Consiglio d’istituto: perché si vota così poco?",
+   "abstract": "Quanti genitori, studenti e insegnanti sono andati a votare? E chi è rimasto a casa, perché lo ha fatto? Domande legittime che fanno seguito alle due giornate di votazioni, Domenica 29 e lunedì 30 novembre, quando molte scuole italiane hanno rinnovato il proprio Consiglio…",
+   "data": "2026-12-05",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Consiglio d'Istituto",
+    "Organi collegiali"
+   ],
+   "id": "c91edd95dd47",
+   "raccolto": "2026-12-05",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/che-cosa-si-intende-per-cooperative-learning",
+   "titolo": "Che cosa si intende per cooperative learning? Ecco perché non significa solo svolgere un’attività in gruppo",
+   "abstract": "Organizzare un lavoro di gruppo non significa automaticamente favorire la collaborazione. Spesso, infatti, gli studenti si limitano a spartirsi le attività, senza confrontarsi davvero e senza che tutti siano coinvolti nel processo di apprendimento. La vera sfida per i docenti è…",
+   "data": "2026-12-05",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Apprendimento cooperativo",
+    "Cooperative Learning"
+   ],
+   "id": "a45637ad8d59",
+   "raccolto": "2026-12-05",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/caricare-le-verifiche-degli-studenti-su-chatgpt-per-farle-correggere-il-consiglio-di-de-martino/",
+   "titolo": "Caricare le verifiche degli studenti su ChatGPT per farle correggere? Il consiglio di De Martino",
+   "abstract": "Un insegnante fotografa una verifica, carica un elaborato su una piattaforma di intelligenza artificiale e chiede all'applicazione di individuare errori, suggerire correzioni o formulare un giudizio. Si tratta di un utilizzo consentito? L'articolo Caricare le verifiche degli…",
+   "data": "2026-12-05",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "cf6eaf00ac20",
+   "raccolto": "2026-12-05",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/-noisiamolescuole-ad-anzio-e-nettuno-il-pnrr-investe-in-innovazione-e-formazione",
+   "titolo": "#NoiSiamoLeScuole: ad Anzio e Nettuno il PNRR investe in innovazione e formazione",
+   "abstract": "l video racconto del Ministero dell’Istruzione e del Merito questa settimana è dedicato all’ITET “Emanuela Loi” di Nettuno e all’IIS “Apicio Colonna Gatti” di Anzio, in provincia di Roma, che hanno realizzato laboratori e campus per ampliare le opportunità formative e rafforzare…",
+   "data": "2026-12-05",
+   "fonte": "mim",
+   "tipo": "notizia",
+   "categorie": [
+    "Comunicato"
+   ],
+   "id": "cdb55929d266",
+   "raccolto": "2026-12-05",
+   "abstract_tentato": true,
+   "sezioni": [
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.indire.it/2026/12/04/indire-apre-le-porte-di-palazzo-gerini-visite-guidate-tra-materiali-storici-dedicati-a-carlo-collodi/",
+   "titolo": "INDIRE apre le porte di Palazzo Gerini: a Firenze visite guidate tra materiali storici dedicati a Carlo Collodi",
+   "abstract": "Nell’ambito delle iniziative promosse in collaborazione con la Fondazione Nazionale Carlo Collodi e con il Comitato Nazionale per le celebrazioni del bicentenario della nascita di Carlo Collodi per il programma “Carlo Lorenzini-Collodi 200: vita e opere di un intellettuale del…",
+   "data": "2026-12-04",
+   "fonte": "indire",
+   "tipo": "notizia",
+   "categorie": [
+    "Indire",
+    "patrimonio"
+   ],
+   "id": "f1566cab59a0",
+   "raccolto": "2026-12-05",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.tecnicadellascuola.it/valditara-in-india-diffondiamo-litaliano-e-portiamo-a-nuova-delhi-il-modello-42",
    "titolo": "Valditara in India: “Diffondiamo l’italiano e portiamo a Nuova Delhi il modello 4+2”",
@@ -28637,24 +29024,6 @@
    "sezioni": [
     "studenti",
     "personale"
-   ],
-   "superiori": false,
-   "abstract_tentato": true
-  },
-  {
-   "url": "https://www.mim.gov.it/web/guest/-/segui-la-diretta-dalle-ore-10-00-il-ministro-valditara-alla-giornata-di-chiusura-la-scuola-e-vita-del-giubileo-del-mondo-educativo",
-   "titolo": "Il Ministro Valditara alla giornata di chiusura \"La Scuola è Vita” del Giubileo del mondo educativo",
-   "abstract": "Oggi, giovedì 30 ottobre 2025, si è tenuta la giornata conclusiva dell’iniziativa “La Scuola è Vita”, promossa nell’ambito del Giubileo del mondo educativo, presso l’Aula Paolo VI dello Stato del Vaticano. L’evento ha visto la partecipazione del Ministro Giuseppe Valditara e di…",
-   "data": "2025-10-30",
-   "fonte": "mim",
-   "tipo": "notizia",
-   "categorie": [
-    "Scuola"
-   ],
-   "id": "b42e46c50767",
-   "raccolto": "2026-11-05",
-   "sezioni": [
-    "altro"
    ],
    "superiori": false,
    "abstract_tentato": true
