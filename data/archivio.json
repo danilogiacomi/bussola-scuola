@@ -1,35 +1,35 @@
 {
- "aggiornato": "2026-12-05T14:23:51+00:00",
+ "aggiornato": "2026-12-05T23:15:39+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-05T14:23:51+00:00",
-   "ultimo_ok": "2026-12-05T14:23:51+00:00"
+   "controllato": "2026-12-05T23:15:39+00:00",
+   "ultimo_ok": "2026-12-05T23:15:39+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 3,
-   "controllato": "2026-12-05T14:23:51+00:00",
-   "ultimo_ok": "2026-12-05T14:23:51+00:00"
+   "controllato": "2026-12-05T23:15:39+00:00",
+   "ultimo_ok": "2026-12-05T23:15:39+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-05T14:23:51+00:00",
-   "ultimo_ok": "2026-12-05T14:23:51+00:00"
+   "controllato": "2026-12-05T23:15:39+00:00",
+   "ultimo_ok": "2026-12-05T23:15:39+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
    "voci": 29,
-   "controllato": "2026-12-05T14:23:51+00:00",
-   "ultimo_ok": "2026-12-05T14:23:51+00:00"
+   "controllato": "2026-12-05T23:15:39+00:00",
+   "ultimo_ok": "2026-12-05T23:15:39+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-12-05T14:23:51+00:00",
-   "ultimo_ok": "2026-12-05T14:23:51+00:00"
+   "controllato": "2026-12-05T23:15:39+00:00",
+   "ultimo_ok": "2026-12-05T23:15:39+00:00"
   }
  },
  "notizie": [
@@ -51,6 +51,26 @@
     "innovazione"
    ],
    "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/la-cattedra-non-e-un-pulpito-ronzulli-fi-laudio-della-docente-contro-meloni-conferma-larroganza-della-sinistra-che-usa-la-scuola-in-modo-meschino",
+   "titolo": "“La cattedra non è un pulpito”, Ronzulli (Fi): l’audio della docente contro Meloni conferma l’arroganza della sinistra che usa la scuola in modo meschino",
+   "abstract": "“Meloni è salita al governo perché il popolo è ignorante. Il popolo italiano si può difendere solo votando il centrosinistra”: lo avrebbe detto alcuni giorni fa una docente di un liceo pugliese, con tanto di audio registrato e poi reso pubblico. Secondo la senatrice di Forza…",
+   "data": "2026-12-05",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica",
+    "Giorgia Meloni",
+    "Licia Ronzulli",
+    "Sinistra"
+   ],
+   "id": "22a1578a6297",
+   "raccolto": "2026-12-05",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
   },
   {
    "url": "https://www.orizzontescuola.it/i-genitori-sono-solo-interessati-alla-promozione-dei-figli-galimberti-servizio-sociale-obbligatorio-e-retribuito-a-18-anni-lontano-2mila-km-da-casa-e-senza-cellulare/",
@@ -94,6 +114,27 @@
     "personale"
    ],
    "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/una-web-radio-per-unire-caserta-a-tutta-leuropa-il-liceo-manzoni-vince-il-premio-per-i-migliori-progetti-erasmus",
+   "titolo": "Una web radio per unire Caserta a tutta l’Europa: il liceo “Manzoni” vince il premio per i migliori progetti Erasmus+",
+   "abstract": "Utilizzare la radio online come strumento di formazione, informazione e dialogo pluritematico e plurilinguistico con coetanei di Spagna, Ungheria e Malta. È il cuore del progetto “Becoming European Citizens through an Erasmus+ Web Radio”, realizzato dal Liceo “Manzoni” di…",
+   "data": "2026-12-05",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Studenti e genitori",
+    "erasmus +",
+    "Progetti didattici"
+   ],
+   "id": "188cdf326b3f",
+   "raccolto": "2026-12-05",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": true
   },
   {
    "url": "https://www.orizzontescuola.it/tra-crisi-educative-e-sovraccarico-di-ruoli-il-papa-incoraggia-i-docenti-oggi-vi-chiedono-di-essere-anche-genitori-e-assistenti-sociali/",
@@ -155,6 +196,44 @@
     "personale"
    ],
    "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/social-e-salute-mentale-degli-adolescenti-perche-vietarli-non-basta-e-qual-e-il-vero-ruolo-degli-adulti/",
+   "titolo": "Social e salute mentale degli adolescenti: perché vietarli non basta e qual è il vero ruolo degli adulti",
+   "abstract": "I social network sono davvero la causa principale del malessere psicologico degli adolescenti? Possono generare dipendenza come alcol e droghe? E la strada intrapresa da Paesi come l’Australia — vietarli per legge ai minori di 16 anni — è una soluzione efficace o un semplice…",
+   "data": "2026-12-05",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "b0edca8e0042",
+   "raccolto": "2026-12-05",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/scuola-chiusa-il-7-dicembre-per-il-ponte-dellimmacolata-ma-il-dirigente-scolastico-impone-il-recupero-per-lopen-day",
+   "titolo": "Scuola chiusa il 7 dicembre per il ponte dell’Immacolata, ma il dirigente scolastico impone il recupero per l’Open Day",
+   "abstract": "Una docente di matematica di un Liceo ci scrive per capire se è lecita la circolare emanata dal proprio dirigente scolastico: “Le lezioni sono sospese dal 5 all’8 dicembre 2026, riprenderanno regolarmente a partire dal giorno mercoledì 9 dicembre. La giornata di chiusura della…",
+   "data": "2026-12-05",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "calendario scolastico",
+    "Open Day",
+    "ponte dell'Immacolata"
+   ],
+   "id": "58716bf489a7",
+   "raccolto": "2026-12-05",
+   "sezioni": [
+    "personale"
+   ],
+   "superiori": true
   },
   {
    "url": "https://www.tecnicadellascuola.it/ppn-scuola-e-competenze-2021-27-come-diffondere-al-pubblico-i-progetti-del-proprio-istituto",
@@ -244,6 +323,24 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/meloni-rilancia-su-giovani-e-famiglie-dalla-parte-di-chi-lavora-fa-figli-e-costruisce-il-futuro/",
+   "titolo": "Meloni rilancia su giovani e famiglie: “Dalla parte di chi lavora, fa figli e costruisce il futuro”",
+   "abstract": "Dal palco di Atreju 2026 a Roma, la presidente del Consiglio Giorgia Meloni ha posto il sostegno alle famiglie, alla natalità e alle nuove generazioni al centro del suo intervento. L'articolo Meloni rilancia su giovani e famiglie: “Dalla parte di chi lavora, fa figli e…",
+   "data": "2026-12-05",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "ad11a0276083",
+   "raccolto": "2026-12-05",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.tecnicadellascuola.it/la-sostenibilita-si-impara-a-scuola-la-lezione-spettacolo-di-beve-vio-che-sottolinea-il-ruolo-degli-insegnanti",
    "titolo": "La sostenibilità si impara a scuola: la lezione-spettacolo di Beve Vio che sottolinea il ruolo degli insegnanti",
    "abstract": "“La sostenibilità è qualcosa che ti viene insegnato, non si nasce sapendo già di che si tratta. Genitori, fratelli più grandi, insegnanti: è lì che veramente bisogna fare squadra e riuscire a passare la cultura della sostenibilità”. Sono le parole di Bebe Vio, atleta…",
@@ -283,6 +380,27 @@
    "superiori": false
   },
   {
+   "url": "https://www.tecnicadellascuola.it/i-genitori-lasciano-i-figli-a-scuola-perche-si-fidano-i-docenti-non-se-ne-rendono-conto-de-rita-censis-frattura-da-superare-intervista-video",
+   "titolo": "I genitori lasciano i figli a scuola perché si fidano, i docenti non se ne rendono conto. De Rita (Censis): frattura da superare – Intervista VIDEO",
+   "abstract": "A margine del 60° Rapporto Censis sulla situazione sociale del Paese, presentato al Cnel il 4 dicembre alla presenza del Presidente della Repubblica Sergio Mattarella, ‘La Tecnica della Scuola’ ha intervistato Giorgio De Rita, segretario generale Censis, il Centro Studi…",
+   "data": "2026-12-05",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Studenti e genitori",
+    "Censis",
+    "Genitori e figli"
+   ],
+   "id": "9ce9abe19162",
+   "raccolto": "2026-12-05",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.tecnicadellascuola.it/grammatica-valenziale-esercizi-ed-esempi-quali-obiettivi-e-perche-usare-questo-approccio",
    "titolo": "Grammatica valenziale, esercizi ed esempi: quali obiettivi e perché usare questo approccio?",
    "abstract": "Imparare la grammatica non significa soltanto riconoscere soggetti, predicati e complementi, ma soprattutto capire come funziona una frase. La grammatica valenziale parte proprio da questa idea: mette il verbo al centro e guida gli alunni alla scoperta degli elementi necessari…",
@@ -301,6 +419,44 @@
     "personale"
    ],
    "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/fobia-scolare-isolamento-e-vergogna-come-riconoscere-i-segnali-del-bullismo-nei-bambini/",
+   "titolo": "Fobia scolare, isolamento e vergogna: come riconoscere i segnali del bullismo nei bambini",
+   "abstract": "Gli episodi di bullismo rappresentano purtroppo una realtà ancora troppo quotidiana all’interno delle scuole, capace di segnare profondamente il percorso emotivo e relazionale di bambini e ragazzi. Spesso, dietro il rifiuto improvviso di entrare in classe, il ritiro sociale o un…",
+   "data": "2026-12-05",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori"
+   ],
+   "id": "61c7e02c7b3e",
+   "raccolto": "2026-12-05",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/esame-di-maturita-o-di-stato-a-partire-dal-1969-si-e-tentato-di-valutare-la-maturita-poi-con-berlinguer-proprio-30-anni-fa-inizio-un-nuovo-percorso",
+   "titolo": "Esame di maturità o di Stato? A partire dal 1969 si è tentato di valutare la maturità, poi con Berlinguer, proprio 30 anni fa, iniziò un nuovo percorso",
+   "abstract": "Il 5 dicembre del 1996, esattamente 30 anni fa, prendeva avvio l’iter parlamentare di una delle riforme più importanti della scuola italiana degli anni Novanta.In quella data, infatti, il ministro dell’Istruzione Luigi Berlinguer depositò presso gli uffici di presidenza del…",
+   "data": "2026-12-05",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "esame di maturità",
+    "esame di Stato"
+   ],
+   "id": "f8a921595fd8",
+   "raccolto": "2026-12-05",
+   "sezioni": [
+    "esami"
+   ],
+   "superiori": true
   },
   {
    "url": "https://www.orizzontescuola.it/dislessia-e-lettura-perche-non-basta-dire-a-un-bambino-leggi-di-piu/",
@@ -381,6 +537,27 @@
     "studenti",
     "personale",
     "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/audio-contro-meloni-difende-la-docente-e-viene-insultato-sui-social-leducazione-civica-non-si-fa-solo-in-aula-ma-anche-sotto-i-post",
+   "titolo": "Audio contro Meloni, difende la docente e viene insultato sui social: “L’educazione civica non si fa solo in aula, ma anche sotto i post”",
+   "abstract": "“Ho scritto che le verifiche dell’istituto vanno fatte fino in fondo, che la scuola deve garantire il pluralismo, ma che una docente ha diritto alla tutela della propria privacy. Mi sembrava una posizione di buon senso. La risposta è arrivata in poche ore. Non nel merito, ma sul…",
+   "data": "2026-12-05",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Docenti",
+    "Governo Meloni",
+    "procedimenti disciplinari"
+   ],
+   "id": "a230bd3fca60",
+   "raccolto": "2026-12-05",
+   "sezioni": [
+    "riforme",
+    "personale"
    ],
    "superiori": false
   },
