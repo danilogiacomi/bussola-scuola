@@ -1,35 +1,35 @@
 {
- "aggiornato": "2026-12-06T14:26:17+00:00",
+ "aggiornato": "2026-12-06T23:23:57+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-06T14:26:17+00:00",
-   "ultimo_ok": "2026-12-06T14:26:17+00:00"
+   "controllato": "2026-12-06T23:23:57+00:00",
+   "ultimo_ok": "2026-12-06T23:23:57+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 3,
-   "controllato": "2026-12-06T14:26:17+00:00",
-   "ultimo_ok": "2026-12-06T14:26:17+00:00"
+   "controllato": "2026-12-06T23:23:57+00:00",
+   "ultimo_ok": "2026-12-06T23:23:57+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-06T14:26:17+00:00",
-   "ultimo_ok": "2026-12-06T14:26:17+00:00"
+   "controllato": "2026-12-06T23:23:57+00:00",
+   "ultimo_ok": "2026-12-06T23:23:57+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-12-06T14:26:17+00:00",
-   "ultimo_ok": "2026-12-06T14:26:17+00:00"
+   "controllato": "2026-12-06T23:23:57+00:00",
+   "ultimo_ok": "2026-12-06T23:23:57+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-12-06T14:26:17+00:00",
-   "ultimo_ok": "2026-12-06T14:26:17+00:00"
+   "controllato": "2026-12-06T23:23:57+00:00",
+   "ultimo_ok": "2026-12-06T23:23:57+00:00"
   }
  },
  "notizie": [
@@ -82,6 +82,67 @@
     "Studenti"
    ],
    "id": "86e34516f2c4",
+   "raccolto": "2026-12-06",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/le-scuole-cadono-a-pezzi-non-e-una-metafora-presidio-a-montecitorio-di-cgil-legambiente-e-rete-studenti-medi",
+   "titolo": "Le scuole cadono a pezzi: non è una metafora. Presidio a Montecitorio di Legambiente, Cgil, Rete studenti medi",
+   "abstract": "È di pochi giorni fa la presentazione, da parte del ministro Giuseppe Valditara, della nuova piattaforma digitale che consentirà di consultare, in modo semplice e trasparente, la mappa degli investimenti destinati all’edilizia scolastica, con il dettaglio delle risorse stanziate…",
+   "data": "2026-12-06",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Cgil",
+    "Edilizia scolastica",
+    "legambiente",
+    "Proteste",
+    "Rete degli studenti medi"
+   ],
+   "id": "ac22b1f42105",
+   "raccolto": "2026-12-06",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/la-pedagogia-dellattenzione-educare-alla-concentrazione-nellepoca-della-distrazione-permanente/",
+   "titolo": "La pedagogia dell’attenzione: educare alla concentrazione nell’epoca della distrazione permanente",
+   "abstract": "Nelle aule scolastiche si osserva sempre più spesso una difficoltà che attraversa età, discipline e contesti educativi differenti. Gli studenti faticano a mantenere la concentrazione, chiedono di cambiare attività, interrompono frequentemente il lavoro e sembrano talvolta…",
+   "data": "2026-12-06",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "891b3dd8db42",
+   "raccolto": "2026-12-06",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/intelligenza-artificiale-a-scuola-non-basta-acquistare-le-piattaforme-il-dirigente-scolastico-deve-promuovere-la-formazione-di-docenti-e-studenti-cosa-prevede-il-ministero/",
+   "titolo": "Intelligenza artificiale a scuola, non basta acquistare le piattaforme: il Dirigente scolastico deve promuovere la formazione di docenti e studenti. Cosa prevede il Ministero",
+   "abstract": "A individuare le responsabilità delle istituzioni scolastiche è il Ministero dell'Istruzione e del Merito attraverso l'Allegato tecnico al Decreto ministeriale n. 215 del 6 novembre 2026, dedicato all'utilizzo consapevole dell'intelligenza artificiale nelle scuole. L'articolo…",
+   "data": "2026-12-06",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Dirigenti scolastici",
+    "Scuole"
+   ],
+   "id": "0ce3e1d64596",
    "raccolto": "2026-12-06",
    "sezioni": [
     "studenti",
@@ -167,6 +228,28 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/docenti-di-sostegno-caricare-il-pei-su-chatgpt-per-preparare-attivita-personalizzate-de-martino-e-il-tema-piu-serio-e-vi-dico-cosa-si-puo-e-non-si-puo-fare/",
+   "titolo": "Docenti di sostegno, caricare il PEI su ChatGPT per preparare attività personalizzate? De Martino: “È il tema più serio e vi dico cosa si può e non si può fare”",
+   "abstract": "Utilizzare l'intelligenza artificiale per predisporre materiali personalizzati, semplificare un testo, costruire esercizi differenziati o individuare strategie educative per un alunno con disabilità può rappresentare un importante supporto per il docente di sostegno. Ma cosa…",
+   "data": "2026-12-06",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "60eeeebae34f",
+   "raccolto": "2026-12-06",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.tecnicadellascuola.it/dirigenti-scolastici-il-piano-guida-per-tutto-lanno-scolastico-ecco-come-gestire-la-scuola",
    "titolo": "Dirigenti scolastici, il Piano “guida” per tutto l’anno scolastico: ecco come gestire la scuola",
    "abstract": "Gestire una scuola significa prendere decisioni ogni giorno, spesso in tempi rapidi, muovendosi tra norme in continua evoluzione, scadenze, responsabilità organizzative e relazioni con personale, studenti e famiglie. Per i dirigenti scolastici, ma anche per chi fa parte dello…",
@@ -183,6 +266,28 @@
     "personale"
    ],
    "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/come-diventare-insegnante-tecnico-pratico-itp-requisiti-proroga-al-2027-gps-e-concorsi",
+   "titolo": "Come diventare insegnante tecnico-pratico (ITP): requisiti, proroga al 2027, GPS e concorsi",
+   "abstract": "La funzione e il ruolo dell’ITP (Insegnante Tecnico-Pratico) rappresentano un elemento centrale per la didattica negli istituti tecnici e professionali, dove questo docente opera in compresenza nelle attività laboratoriali e partecipa a pieno titolo alla valutazione degli…",
+   "data": "2026-12-06",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Concorso",
+    "Diplomati ITP",
+    "graduatorie gps"
+   ],
+   "id": "1c026907f80f",
+   "raccolto": "2026-12-06",
+   "sezioni": [
+    "riforme",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": true
   },
   {
    "url": "https://www.tecnicadellascuola.it/alunni-stranieri-un-passo-indietro-rispetto-alla-circolare-mattarella-del-1990-servono-insegnanti-piu-formati-non-tetti-parla-giuditta-matucci-docente-di-diritto-costituzionale-intervista",
