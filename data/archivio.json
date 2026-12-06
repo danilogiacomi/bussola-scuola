@@ -1,38 +1,210 @@
 {
- "aggiornato": "2026-12-05T23:15:39+00:00",
+ "aggiornato": "2026-12-06T14:26:17+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-05T23:15:39+00:00",
-   "ultimo_ok": "2026-12-05T23:15:39+00:00"
+   "controllato": "2026-12-06T14:26:17+00:00",
+   "ultimo_ok": "2026-12-06T14:26:17+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 3,
-   "controllato": "2026-12-05T23:15:39+00:00",
-   "ultimo_ok": "2026-12-05T23:15:39+00:00"
+   "controllato": "2026-12-06T14:26:17+00:00",
+   "ultimo_ok": "2026-12-06T14:26:17+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-05T23:15:39+00:00",
-   "ultimo_ok": "2026-12-05T23:15:39+00:00"
+   "controllato": "2026-12-06T14:26:17+00:00",
+   "ultimo_ok": "2026-12-06T14:26:17+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 29,
-   "controllato": "2026-12-05T23:15:39+00:00",
-   "ultimo_ok": "2026-12-05T23:15:39+00:00"
+   "voci": 30,
+   "controllato": "2026-12-06T14:26:17+00:00",
+   "ultimo_ok": "2026-12-06T14:26:17+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-12-05T23:15:39+00:00",
-   "ultimo_ok": "2026-12-05T23:15:39+00:00"
+   "controllato": "2026-12-06T14:26:17+00:00",
+   "ultimo_ok": "2026-12-06T14:26:17+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.orizzontescuola.it/premio-giacomo-leopardi-2026-27-per-gli-studenti-delle-superiori-iscrizioni-entro-il-31-gennaio-premi-fino-a-1-500-euro-bando/",
+   "titolo": "Premio Giacomo Leopardi 2026/27 per gli studenti delle superiori: iscrizioni entro il 31 gennaio, premi fino a 1.500 euro. Bando",
+   "abstract": "Il Centro Nazionale di Studi Leopardiani di Recanati (CNSL) indice, per l’anno scolastico 2026/2027, la decima edizione del Premio \"Giacomo Leopardi\", accreditato presso il Ministero dell’Istruzione e del Merito nell’ambito del programma di valorizzazione delle eccellenze per il…",
+   "data": "2026-12-06",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "cfc9420a0844",
+   "raccolto": "2026-12-06",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/orientamento-universitario-e-lavoro-quali-saranno-i-titoli-di-studio-piu-cercati-nei-prossimi-anni-secondo-unioncamere/",
+   "titolo": "Orientamento universitario e lavoro: quali saranno i titoli di studio più cercati nei prossimi anni secondo Unioncamere",
+   "abstract": "Scegliere l’università significa interrogarsi non solo sulle proprie inclinazioni, ma anche sulle prospettive concrete del mondo del lavoro: a tracciare una mappa dettagliata dei profili accademici più ricercati in Italia fino al 2029 sono le previsioni sui fabbisogni…",
+   "data": "2026-12-06",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "ad2769c5b08f",
+   "raccolto": "2026-12-06",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/nellera-dellintelligenza-artificiale-hanno-ancora-senso-i-compiti-a-casa-per-gli-studenti-si-se-lai-e-una-alleata-e-non-un-sostituto-parola-di-docente-di-filosofia/",
+   "titolo": "Nell’era dell’intelligenza artificiale hanno ancora senso i compiti a casa per gli studenti? Sì, se l’AI è una alleata e non un sostituto. Parola di docente di Filosofia",
+   "abstract": "Ha ancora senso assegnare i compiti a casa in un’epoca in cui gli studenti possono ottenere in pochi secondi riassunti, esercizi svolti e testi completi grazie all’intelligenza artificiale? A interrogarsi su questo nodo centrale della didattica contemporanea è Luca Ferrari…",
+   "data": "2026-12-06",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "86e34516f2c4",
+   "raccolto": "2026-12-06",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/intelligenza-artificiale-a-scuola-le-autorita-per-la-privacy-chiedono-regole-comuni-e-tutela-dei-dati-degli-studenti/",
+   "titolo": "Intelligenza artificiale a scuola, le Autorità per la privacy chiedono regole comuni e tutela dei dati degli studenti",
+   "abstract": "Un quadro giuridico internazionale per disciplinare l'impiego dell'intelligenza artificiale nei contesti educativi, maggiori garanzie per il trattamento dei dati degli studenti e percorsi di alfabetizzazione all'IA. Sono le indicazioni contenute in una delle quattro risoluzioni…",
+   "data": "2026-12-06",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "584d69cea13d",
+   "raccolto": "2026-12-06",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/gruppi-classe-come-fanno-i-docenti-a-saper-leggere-cio-che-accade-tra-i-banchi-il-metodo-lego-serious-play",
+   "titolo": "Gruppi classe: come fanno i docenti a saper leggere ciò che accade tra i banchi? Il metodo LEGO® Serious Play®",
+   "abstract": "Chi sono i punti di riferimento del gruppo? Ci sono studenti che restano ai margini, alleanze consolidate o tensioni che condizionano la vita quotidiana? Sono domande che ogni docente dovrebbe porsi, perché conoscere una classe significa anche saper leggere ciò che accade tra i…",
+   "data": "2026-12-06",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Classe"
+   ],
+   "id": "695f56581244",
+   "raccolto": "2026-12-06",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/gramellini-i-docenti-sono-degli-eroi-la-forza-vera-cio-che-ci-rimane-e-la-passione-non-le-cose-che-si-insegnano",
+   "titolo": "Gramellini: “I docenti sono degli eroi. La forza vera, ciò che ci rimane, è la passione, non le cose che si insegnano”",
+   "abstract": "Roberto Vecchioni è tornato in pubblico dopo un anno difficile segnato da problemi di salute molto gravi. Lo ha fatto a Corriere Tv, in una puntata uscita il 4 dicembre, condotta da Maria Serena Di Natale. Il cantautore ed ex docente ha parlato di eroi insieme al conduttore e…",
+   "data": "2026-12-06",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Massimo Gramellini",
+    "Roberto Vecchioni"
+   ],
+   "id": "5bf24aff5fa9",
+   "raccolto": "2026-12-06",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/erasmus-anche-un-progetto-con-un-punteggio-molto-alto-puo-non-essere-finanziato-perche-accade/",
+   "titolo": "Erasmus+, anche un progetto con un punteggio molto alto può non essere finanziato: perché accade",
+   "abstract": "Ottenere una valutazione positiva per un progetto Erasmus+ non significa necessariamente riuscire ad accedere al finanziamento. Le risorse disponibili possono infatti non essere sufficienti per finanziare tutte le candidature ritenute valide. L'articolo Erasmus+, anche un…",
+   "data": "2026-12-06",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Scuole"
+   ],
+   "id": "955f9b7e35cf",
+   "raccolto": "2026-12-06",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/dirigenti-scolastici-il-piano-guida-per-tutto-lanno-scolastico-ecco-come-gestire-la-scuola",
+   "titolo": "Dirigenti scolastici, il Piano “guida” per tutto l’anno scolastico: ecco come gestire la scuola",
+   "abstract": "Gestire una scuola significa prendere decisioni ogni giorno, spesso in tempi rapidi, muovendosi tra norme in continua evoluzione, scadenze, responsabilità organizzative e relazioni con personale, studenti e famiglie. Per i dirigenti scolastici, ma anche per chi fa parte dello…",
+   "data": "2026-12-06",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Dirigenti"
+   ],
+   "id": "842ed5eb01ab",
+   "raccolto": "2026-12-06",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/alunni-stranieri-un-passo-indietro-rispetto-alla-circolare-mattarella-del-1990-servono-insegnanti-piu-formati-non-tetti-parla-giuditta-matucci-docente-di-diritto-costituzionale-intervista",
+   "titolo": "Alunni stranieri, un passo indietro rispetto alla circolare Mattarella del 1990. Servono insegnanti più formati, non “tetti”. Parla Giuditta Matucci, docente di diritto costituzionale [INTERVISTA]",
+   "abstract": "Il decreto 170, convertito in legge dal Parlamento pochi giorni fa, sta animando il dibattito politico e pedagogico fra gli esperti. I problemi che il provvedimento solleva sono anche di natura istituzionale e noi ne abbiamo parlato con la professoressa Giuditta Matucci…",
+   "data": "2026-12-06",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Alunni stranieri",
+    "Costituzione italiana"
+   ],
+   "id": "98d2159e4f51",
+   "raccolto": "2026-12-06",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.orizzontescuola.it/piu-biciclette-e-meno-smartphone-pellai-e-la-sfida-di-crescere-figli-forti-nellera-digitale-lasciate-che-i-figli-sperimentino-lattrito-della-vita/",
    "titolo": "“Più biciclette e meno smartphone”, Pellai e la sfida di crescere figli forti nell’era digitale: “Lasciate che i figli sperimentino l’attrito della vita”",
