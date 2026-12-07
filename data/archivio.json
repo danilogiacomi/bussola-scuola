@@ -1,38 +1,455 @@
 {
- "aggiornato": "2026-12-06T23:23:57+00:00",
+ "aggiornato": "2026-12-07T17:02:01+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-06T23:23:57+00:00",
-   "ultimo_ok": "2026-12-06T23:23:57+00:00"
+   "controllato": "2026-12-07T17:02:01+00:00",
+   "ultimo_ok": "2026-12-07T17:02:01+00:00"
   },
   "gu": {
    "esito": "ok",
-   "voci": 3,
-   "controllato": "2026-12-06T23:23:57+00:00",
-   "ultimo_ok": "2026-12-06T23:23:57+00:00"
+   "voci": 0,
+   "controllato": "2026-12-07T17:02:01+00:00",
+   "ultimo_ok": "2026-12-07T17:02:01+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-06T23:23:57+00:00",
-   "ultimo_ok": "2026-12-06T23:23:57+00:00"
+   "controllato": "2026-12-07T17:02:01+00:00",
+   "ultimo_ok": "2026-12-07T17:02:01+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 30,
-   "controllato": "2026-12-06T23:23:57+00:00",
-   "ultimo_ok": "2026-12-06T23:23:57+00:00"
+   "voci": 28,
+   "controllato": "2026-12-07T17:02:01+00:00",
+   "ultimo_ok": "2026-12-07T17:02:01+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
-   "voci": 30,
-   "controllato": "2026-12-06T23:23:57+00:00",
-   "ultimo_ok": "2026-12-06T23:23:57+00:00"
+   "voci": 28,
+   "controllato": "2026-12-07T17:02:01+00:00",
+   "ultimo_ok": "2026-12-07T17:02:01+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.orizzontescuola.it/voti-scolastici-e-e-futuro-dei-ragazzi-un-4-oggi-non-vuol-dire-un-fallito-domani/",
+   "titolo": "Voti scolastici e futuro dei ragazzi: “Un 4 oggi non vuol dire un fallito domani”",
+   "abstract": "Basta un brutto voto sul registro o un richiamo disciplinare per far scattare in molti genitori il timore di un futuro compromesso: a mettere in guardia contro questa spirale d’ansia è Michele Liuzzi (noto anche come Mick Liuzzi), che in qualità di professore e padre invita a…",
+   "data": "2026-12-07",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "04cdb625a158",
+   "raccolto": "2026-12-07",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/tar-del-piemonte-riammette-in-classe-tre-studenti-sospesi-dal-consiglio-distituto-avevano-partecipato-alloccupazione-della-scuola",
+   "titolo": "Tar del Piemonte riammette in classe tre studenti sospesi dal Consiglio d’Istituto. Avevano partecipato all’occupazione della scuola",
+   "abstract": "Il Tribunale amministrativo regionale del Piemonte ha accolto i ricorsi di tre giovani del professionale Colombatto di Torino che erano stati sospesi dal Consiglio d’Istituto, fino alla fine dell’anno scolastico, per aver occupato la scuola, escludendoli dallo scrutinio finale…",
+   "data": "2026-12-07",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Consiglio d'Istituto",
+    "ricorso",
+    "Tar"
+   ],
+   "id": "903d2aa16426",
+   "raccolto": "2026-12-07",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/social-e-minori-daniele-novara-chiede-regole-come-per-alcol-e-tabacco-se-creiamo-norme-gia-di-per-se-aggirabili-diventa-quasi-un-gioco-a-somma-zero/",
+   "titolo": "Social e minori, Daniele Novara chiede regole come per alcol e tabacco: “Se creiamo norme già di per sé aggirabili, diventa quasi un gioco a somma zero”",
+   "abstract": "Una legge sui social che metta davvero le famiglie in condizione di proteggere i figli. È quello che chiede il pedagogista Daniele Novara in un post pubblicato sui suoi profili social. L'articolo Social e minori, Daniele Novara chiede regole come per alcol e tabacco: “Se creiamo…",
+   "data": "2026-12-07",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Genitori"
+   ],
+   "id": "868e62ae98c7",
+   "raccolto": "2026-12-07",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/scuola-innovazione-didattica-e-inclusione-di-genere-al-via-stem-tech-progetto-delle-universita-di-catania-e-messina-per-i-docenti-delle-secondarie",
+   "titolo": "Scuola: innovazione didattica e inclusione di genere, al via STEM-TECH, progetto delle Università di Catania e Messina per i docenti delle secondarie",
+   "abstract": "Formazione e sperimentazione didattica innovativa per i docenti delle secondarie di primo e secondo grado per una Scuola sempre più inclusiva, che valorizzi studenti e soprattutto studentesse, superando pregiudizi, barriere culturali e di genere nell’approccio alle materie…",
+   "data": "2026-12-07",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Formazione"
+   ],
+   "id": "9ad54ac75531",
+   "raccolto": "2026-12-07",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/scuola-circolare-del-mim-sul-natale-valditara-conoscerne-il-significato-e-occasione-di-autentica-integrazione-",
+   "titolo": "Scuola, circolare del Ministro sul Natale. Valditara: “Conoscerne il significato è occasione di autentica integrazione”",
+   "abstract": "“Il Natale è parte integrante della nostra storia, della nostra cultura, della nostra civiltà. Esprime valori universali: pace, rispetto, speranza, amore per il prossimo, sacralità della persona umana. Sono valori che hanno contribuito a fondare la nostra società e sono alla…",
+   "data": "2026-12-07",
+   "fonte": "mim",
+   "tipo": "notizia",
+   "categorie": [
+    "Comunicato"
+   ],
+   "id": "546ac364f2d5",
+   "raccolto": "2026-12-07",
+   "abstract_tentato": true,
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/maturita-prende-5-20-al-colloquio-orale-il-tar-respinge-il-ricorso-dello-studente-legittimo-il-60-100-finale",
+   "titolo": "Maturità, prende 5/20 al colloquio orale: il Tar respinge il ricorso dello studente. Legittimo il 60/100 finale",
+   "abstract": "Il voto di maturità può essere contestato davanti al giudice amministrativo, ma il Tar non può sostituirsi alla commissione d’esame nella valutazione della preparazione dello studente. È quanto ribadito dal Tar Puglia, Sezione Seconda, con la sentenza n. 1301/2026, pubblicata il…",
+   "data": "2026-12-07",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Maturità",
+    "Tar"
+   ],
+   "id": "c9b2f57a2b5f",
+   "raccolto": "2026-12-07",
+   "sezioni": [
+    "esami",
+    "riforme",
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/manuale-operativo-per-laggiornamento-del-rav-cpia-2026-2027-con-20-documenti-da-scaricare/",
+   "titolo": "Manuale operativo per l’aggiornamento del RAV CPIA 2026/2027. Con 20 documenti da scaricare",
+   "abstract": "Come aggiornare il RAV, il Piano di miglioramento e il PTOF dei Centri provinciali per l’istruzione degli adulti (CPIA) nell’anno scolastico 2026/2027? Quali indicatori utilizzare, quali evidenze raccogliere e come formulare i giudizi di autovalutazione? La guida approfondisce…",
+   "data": "2026-12-07",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Gestire la scuola"
+   ],
+   "id": "9cbfe9189bd7",
+   "raccolto": "2026-12-07",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/laudio-anti-meloni-in-classe-diventa-un-caso-politico-sasso-cacciare-chi-fa-propaganda-la-dirigente-errore-della-docente-ma-no-ai-processi-allistituto/",
+   "titolo": "L’audio anti Meloni in classe diventa un caso politico. Sasso: “Cacciare chi fa propaganda”. La dirigente: “Errore della docente, ma no ai processi all’istituto”",
+   "abstract": "Non si placa la bufera scatenata dalla diffusione di una registrazione audio effettuata in una classe del liceo, in provincia di Foggia. Protagonista della vicenda è una docente supplente di diritto che, durante un’ora di lezione, ha espresso pesanti giudizi politici contro…",
+   "data": "2026-12-07",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "ef505d62c674",
+   "raccolto": "2026-12-07",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/la-scuola-e-pronta-a-utilizzare-lintelligenza-artificiale-il-dirigente-scolastico-deve-valutare-la-maturita-dellistituto-competenze-organizzazione-dati-e-consapevolezza/",
+   "titolo": "La scuola è pronta a utilizzare l’intelligenza artificiale? Il Dirigente scolastico deve valutare la maturità dell’istituto: competenze, organizzazione, dati e consapevolezza",
+   "abstract": "L'Allegato tecnico al Decreto ministeriale n. 215 del 6 novembre 2026 inserisce tra gli adempimenti del Dirigente scolastico la valutazione di maturità dell'istituzione. L'articolo La scuola è pronta a utilizzare l’intelligenza artificiale? Il Dirigente scolastico deve valutare…",
+   "data": "2026-12-07",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Dirigenti scolastici",
+    "Scuole",
+    "Intelligenza artificiale"
+   ],
+   "id": "c7951f818d86",
+   "raccolto": "2026-12-07",
+   "sezioni": [
+    "esami",
+    "riforme",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/interrogazioni-programmate-verifiche-senza-sovraccarichi-e-attenzione-alle-assenze-il-tar-si-pronuncia-sulla-bocciatura-di-uno-studente-con-pdp",
+   "titolo": "Interrogazioni programmate, verifiche senza sovraccarichi e attenzione alle assenze: il Tar si pronuncia sulla bocciatura di uno studente con PDP",
+   "abstract": "Il Piano didattico personalizzato (PDP) non attribuisce allo studente un diritto automatico all’ammissione alla classe successiva. Lo ha ribadito il Tribunale amministrativo regionale per la Puglia, Sezione Seconda, con la sentenza n. 1287/2026, pubblicata il 27 novembre 2026…",
+   "data": "2026-12-07",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Bocciatura",
+    "PDP",
+    "Tar"
+   ],
+   "id": "669257ca9c4c",
+   "raccolto": "2026-12-07",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/infortuni-a-scuola-67-259-denunce-allinail-nei-primi-dieci-mesi-del-2026-45-dimezzate-quelle-nei-percorsi-di-formazione-scuola-lavoro/",
+   "titolo": "Infortuni a scuola, 67.259 denunce all’Inail nei primi dieci mesi del 2026: +4,5%. Dimezzate quelle nei percorsi di formazione scuola-lavoro",
+   "abstract": "Sono 67.259 le denunce di infortunio che riguardano studenti di ogni ordine e grado arrivate all'Inail tra gennaio e ottobre 2026. Un anno prima, nello stesso periodo, erano state 64.391: l'aumento è del 4,5%. L'articolo Infortuni a scuola, 67.259 denunce all’Inail nei primi…",
+   "data": "2026-12-07",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti"
+   ],
+   "id": "18b9a215120f",
+   "raccolto": "2026-12-07",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/gruppi-classe-come-fanno-i-docenti-a-saper-leggere-cio-che-accade-tra-i-banchi-il-metodo-lego-serious-play-2",
+   "titolo": "Gruppi classe: come fanno i docenti a saper leggere ciò che accade tra i banchi? Il metodo LEGO® Serious Play®",
+   "abstract": "Chi sono i punti di riferimento del gruppo? Ci sono studenti che restano ai margini, alleanze consolidate o tensioni che condizionano la vita quotidiana? Sono domande che ogni docente dovrebbe porsi, perché conoscere una classe significa anche saper leggere ciò che accade tra i…",
+   "data": "2026-12-07",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Classe"
+   ],
+   "id": "91dd57c43a8c",
+   "raccolto": "2026-12-07",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/foto-di-compagne-minorenni-spogliate-con-lia-e-messe-in-rete-giovane-sospeso-da-scuola-non-escluso-coinvolgimento-di-altri-giovanissimi",
+   "titolo": "Foto di compagne minorenni spogliate con l’Ia e messe in rete, giovane sospeso da scuola. “Non escluso coinvolgimento di altri giovanissimi”",
+   "abstract": "Fotografie di una compagna minorenne “spogliate” con l’intelligenza artificiale e date in pasto alle chat di classe. È accaduto a Gragnano, in provincia di Napoli, dove uno studente tra i 13 e i 14 anni è stato sospeso da scuola per aver ritoccato e diffuso le immagini…",
+   "data": "2026-12-07",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Studenti e genitori"
+   ],
+   "id": "5096810fba40",
+   "raccolto": "2026-12-07",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/flashmob-a-roma-studenti-con-maschere-di-valditara-e-scatoloni-con-i-problemi-della-scuola-classi-pollaio-aule-fredde",
+   "titolo": "Flashmob a Roma, studenti con maschere di Valditara e scatoloni con i problemi della scuola: “Classi pollaio, aule fredde”",
+   "abstract": "Studenti ancora in protesta contro il ministro dell’Istruzione e del Merito Giuseppe Valditara. Come riporta Ansa, è in atto oggi, 7 dicembre, una settimana dopo l’ultima manifestazione del 30 novembre e a qualche giorno dallo sciopero del 4 dicembre, un flash mob in piazza…",
+   "data": "2026-12-07",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Giuseppe Valditara"
+   ],
+   "id": "1de693c0eb88",
+   "raccolto": "2026-12-07",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-ministeriale-n-17-del-3-febbraio-2026",
+   "titolo": "Decreto ministeriale n. 17 del 3 febbraio 2026",
+   "abstract": "Destinazione di risorse ai Centri provinciali per l’istruzione degli adulti nell’ambito del Programma nazionale “Scuola e competenze” 2021-2027.",
+   "data": "2026-12-07",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "9808910d2cbd",
+   "raccolto": "2026-12-07",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dipartimentale-n-2832-del-4-dicembre-2026",
+   "titolo": "Decreto Dipartimentale n. 2832 del 4 dicembre 2026",
+   "abstract": "Decreto Scuola Polo Frontiera Adriatica. Decreto di individuazione Scuola polo per l'organizzazione di percorsi formativi rivolti ai dirigenti scolastici e ai docenti delle scuole secondarie di primo e di secondo grado del sistema nazionale di istruzione e formazione di cui…",
+   "data": "2026-12-07",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "27a15c76bd10",
+   "raccolto": "2026-12-07",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/crepet-contro-i-genitori-sindacalisti-dei-figli-devono-prendersi-le-loro-responsabilita-per-imparare-a-risolvere-i-problemi/",
+   "titolo": "Crepet contro i genitori ‘sindacalisti dei figli’: “devono prendersi le loro responsabilità per imparare a risolvere i problemi”",
+   "abstract": "I genitori che corrono a risolvere ogni problema dei figli non li aiutano a crescere: li frenano. Lo psichiatra Paolo Crepet lo ha detto il 5 dicembre dal palco del Teatro Caio Melisso di Spoleto, ospite di \"Racconti\", la nuova rassegna invernale del Festival dei Due Mondi…",
+   "data": "2026-12-07",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori"
+   ],
+   "id": "0aa157ed1b91",
+   "raccolto": "2026-12-07",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/circolare-n-6293-del-7-dicembre-2026",
+   "titolo": "Circolare n. 6293 del 7 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-07",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "a064b7050438",
+   "raccolto": "2026-12-07",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/bocciatura-di-uno-studente-con-pdp-il-tar-respinge-il-ricorso-4-interrogazioni-nella-stessa-mattina-non-bastano-ad-annullarla/",
+   "titolo": "Bocciatura di uno studente con PDP, il TAR respinge il ricorso: 4 interrogazioni nella stessa mattina non bastano ad annullarla",
+   "abstract": "4 materie da recuperare, una sola superata, poi la non ammissione alla classe successiva. La famiglia di uno studente di un liceo scientifico statale, seguito con un Piano didattico personalizzato per bisogni educativi speciali, ha chiesto al tribunale amministrativo di…",
+   "data": "2026-12-07",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Sentenze"
+   ],
+   "id": "7a02955b4d7e",
+   "raccolto": "2026-12-07",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/audio-contro-meloni-sasso-futuro-nazionale-annuncia-una-legge-per-garantire-il-pluralismo-educativo-a-tutela-degli-studenti",
+   "titolo": "Audio contro Meloni, Sasso (Futuro Nazionale) annuncia una legge “per garantire il pluralismo educativo a tutela degli studenti”",
+   "abstract": "L’audio della docente contro la premier Giorgia Meloni “è solo una delle tante scandalose gocce che ha fatto traboccare il vaso”. La vicenda infatti dimostrerebbe come “docenti senza scrupoli e ideologizzati utilizzano da anni il proprio ruolo per fare propaganda politica”. Lo…",
+   "data": "2026-12-07",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Futuro Nazionale",
+    "Giorgia Meloni",
+    "Governo Meloni",
+    "procedimenti disciplinari"
+   ],
+   "id": "cfa4cc19e2df",
+   "raccolto": "2026-12-07",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/antropocene-e-crisi-climatica-lezione-multidisciplinare-sulle-conseguenze-umane-ed-economiche-dei-disastri",
+   "titolo": "Antropocene e crisi climatica: lezione multidisciplinare sulle conseguenze umane ed economiche dei disastri",
+   "abstract": "Davvero costerebbe troppo rendere sostenibile il nostro modello di sviluppo per contrastare la crisi climatica? Continuare col business as usual ci costerà forse di meno? Gli studenti migliori dei licei lo chiedono ai docenti, dai quali si aspettano risposte convincenti che li…",
+   "data": "2026-12-07",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Studenti e genitori",
+    "cambiamento climatico",
+    "Economia",
+    "Natura"
+   ],
+   "id": "479682324173",
+   "raccolto": "2026-12-07",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/ansia-panico-e-fobie-in-veneto-l82-dei-giovani-chiede-aiuto-psicologico-senza-intermediari/",
+   "titolo": "Ansia, panico e fobie: in Veneto l’82% dei giovani chiede aiuto psicologico senza intermediari",
+   "abstract": "I giovani riconoscono sempre più il proprio disagio psicologico e chiedono aiuto senza attendere l’intervento della famiglia o della scuola. L'82% dei giovani presi in incarico dal “Servizio Giovani” della Regione si sono rivolti autonomamente agli sportelli. L'articolo Ansia…",
+   "data": "2026-12-07",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "ae8486083e97",
+   "raccolto": "2026-12-07",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.orizzontescuola.it/premio-giacomo-leopardi-2026-27-per-gli-studenti-delle-superiori-iscrizioni-entro-il-31-gennaio-premi-fino-a-1-500-euro-bando/",
    "titolo": "Premio Giacomo Leopardi 2026/27 per gli studenti delle superiori: iscrizioni entro il 31 gennaio, premi fino a 1.500 euro. Bando",
