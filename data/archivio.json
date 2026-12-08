@@ -1,38 +1,318 @@
 {
- "aggiornato": "2026-12-08T05:41:14+00:00",
+ "aggiornato": "2026-12-08T20:28:44+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-08T05:41:14+00:00",
-   "ultimo_ok": "2026-12-08T05:41:14+00:00"
+   "controllato": "2026-12-08T20:28:44+00:00",
+   "ultimo_ok": "2026-12-08T20:28:44+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 1,
-   "controllato": "2026-12-08T05:41:14+00:00",
-   "ultimo_ok": "2026-12-08T05:41:14+00:00"
+   "controllato": "2026-12-08T20:28:44+00:00",
+   "ultimo_ok": "2026-12-08T20:28:44+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-08T05:41:14+00:00",
-   "ultimo_ok": "2026-12-08T05:41:14+00:00"
+   "controllato": "2026-12-08T20:28:44+00:00",
+   "ultimo_ok": "2026-12-08T20:28:44+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 28,
-   "controllato": "2026-12-08T05:41:14+00:00",
-   "ultimo_ok": "2026-12-08T05:41:14+00:00"
+   "voci": 26,
+   "controllato": "2026-12-08T20:28:44+00:00",
+   "ultimo_ok": "2026-12-08T20:28:44+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
-   "voci": 27,
-   "controllato": "2026-12-08T05:41:14+00:00",
-   "ultimo_ok": "2026-12-08T05:41:14+00:00"
+   "voci": 28,
+   "controllato": "2026-12-08T20:28:44+00:00",
+   "ultimo_ok": "2026-12-08T20:28:44+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.orizzontescuola.it/viaggi-del-ricordo-seminari-di-formazione-per-docenti-e-dirigenti-scolastici-sulla-storia-della-frontiera-adriatica-date-iscrizioni-e-spese-nota/",
+   "titolo": "Viaggi del Ricordo, seminari di formazione per docenti e dirigenti scolastici sulla storia della Frontiera Adriatica. Date, iscrizioni e spese. Nota",
+   "abstract": "Con nota del 2 dicembre, il Ministero dell’Istruzione e del Merito comunica l’organizzazione di percorsi formativi sulla storia della Frontiera Adriatica, rivolti ai dirigenti scolastici e ai docenti delle scuole secondarie di primo e secondo grado. L'articolo Viaggi del…",
+   "data": "2026-12-08",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Dirigenti scolastici",
+    "Docenti"
+   ],
+   "id": "759b12417ae3",
+   "raccolto": "2026-12-08",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/valditara-la-scuola-e-laica-ma-chi-fa-lezione-sul-natale-ricorda-la-nascita-di-cristo-simbolo-di-integrazione-non-centra-nulla-con-lora-di-religione",
+   "titolo": "Valditara: la scuola è laica, ma chi fa lezione sul Natale ricorda la nascita di Cristo simbolo d’integrazione e non c’entra nulla con l’ora di religione",
+   "abstract": "“La scuola è laica, l’invito della Circolare inviata alle scuole richiama i valori universali del Natale. E aiuta tutti gli studenti a integrarsi. Perché io credo nell’integrazione, non nella banale inclusione”. A dirlo al Messaggero è stato il ministro dell’Istruzione, Giuseppe…",
+   "data": "2026-12-08",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Giuseppe Valditara",
+    "Natale",
+    "scuola laica"
+   ],
+   "id": "e24c724e4227",
+   "raccolto": "2026-12-08",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/studenti-con-disabilita-esclusi-dalle-gite-scolastiche-non-e-lalunno-o-la-famiglia-che-deve-adattarsi-ma-la-scuola/",
+   "titolo": "Studenti con disabilità esclusi dalle gite scolastiche: “Non è l’alunno o la famiglia che deve adattarsi, ma la scuola”",
+   "abstract": "Quando si programmano uscite didattiche e viaggi d’istruzione, molte famiglie di studenti con disabilità si sentono ancora rivolgere risposte che suonano come un ostacolo insormontabile: “Suo figlio non può partecipare alla gita. Non abbiamo personale sufficiente”, oppure la…",
+   "data": "2026-12-08",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "Sostegno - Disabilità"
+   ],
+   "id": "d99134ab1778",
+   "raccolto": "2026-12-08",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/scuole-aperte-il-pomeriggio-per-contrastare-la-dispersione-il-progetto-si-estende-alla-formazione-professionale/",
+   "titolo": "Scuole aperte il pomeriggio per contrastare la dispersione, il progetto si estende alla formazione professionale",
+   "abstract": "Contrastare la dispersione scolastica e la povertà educativa attraverso attività pomeridiane, laboratori e occasioni di socializzazione. Roma Capitale estende il progetto “Scuole aperte il pomeriggio” ai centri di formazione professionale Nicoletta Campanella di Corviale ed Enzo…",
+   "data": "2026-12-08",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "b23f31504ae6",
+   "raccolto": "2026-12-08",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/orientamento-scolastico-conferenze-e-visite-a-bordo-di-navi-e-sottomarini-della-marina-militare-come-partecipare/",
+   "titolo": "Orientamento scolastico, conferenze e visite a bordo di navi e sottomarini della Marina Militare: come partecipare",
+   "abstract": "La Marina Militare promuove iniziative di orientamento rivolte alle scuole, con l’obiettivo di far conoscere ai giovani i propri valori, l’etica e la missione istituzionale della Forza Armata. L'articolo Orientamento scolastico, conferenze e visite a bordo di navi e sottomarini…",
+   "data": "2026-12-08",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Scuole",
+    "orientamento"
+   ],
+   "id": "19ac81d41e46",
+   "raccolto": "2026-12-08",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/oltre-letichetta-di-liceo-parleremo-di-ex-tecnici-vecchio-professionale-vero-liceo/",
+   "titolo": "Oltre l’etichetta di “liceo”: parleremo di “ex Tecnici”, “vecchio Professionale”, “vero Liceo”?",
+   "abstract": "Chiamare tutte le scuole secondarie di secondo grado “licei” — distinguendoli in licei, licei tecnologici e licei professionali — non basta a cancellare le differenze reali né a restituire pari dignità agli indirizzi tecnici e professionali: questa è la tesi sviluppata con…",
+   "data": "2026-12-08",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "daf630566164",
+   "raccolto": "2026-12-08",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/lavoro-e-formazione-per-giovani-dai-18-ai-34-anni-inps-avvia-la-distribuzione-alle-famiglie-della-cartolina-siisl/",
+   "titolo": "Lavoro e formazione per giovani dai 18 ai 34 anni: INPS avvia la distribuzione alle famiglie della cartolina SIISL",
+   "abstract": "È iniziata su tutto il territorio nazionale la distribuzione alle famiglie della nuova cartolina dell’iniziativa “INPS per i Giovani”, dedicata al Sistema informativo per l’inclusione sociale e lavorativa (SIISL). L'articolo Lavoro e formazione per giovani dai 18 ai 34 anni…",
+   "data": "2026-12-08",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Studenti",
+    "Inps"
+   ],
+   "id": "0c76f76dfd0c",
+   "raccolto": "2026-12-08",
+   "sezioni": [
+    "studenti",
+    "innovazione",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/iscrizione-alle-scuole-superiori-2027-2028-cosa-scegliere-tra-liceo-tecnico-o-professionale-opportunita-e-criticita",
+   "titolo": "Iscrizione alle scuole superiori 2027/2028: cosa scegliere tra liceo, tecnico o professionale? Opportunità e criticità.",
+   "abstract": "In attesa della circolare ministeriale con la quale verranno dettate le disposizioni relative alle iscrizioni degli alunni alle scuole di ogni ordine e grado, le famiglie, gli studenti e le istituzioni scolastiche si interrogano e si confrontano su quale indirizzo scolastico sia…",
+   "data": "2026-12-08",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Alunni",
+    "Iscrizione scuola"
+   ],
+   "id": "d83b0dd2aa89",
+   "raccolto": "2026-12-08",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/intelligenza-artificiale-e-valutazione-degli-studenti-vietate-le-richieste-di-valutazioni-individuali-automatizzate-consentita-la-preparazione-di-griglie-generali-cosa-dice-il-ministero/",
+   "titolo": "Intelligenza artificiale e valutazione degli studenti: vietate le richieste di valutazioni individuali automatizzate, consentita la preparazione di griglie generali. Cosa dice il Ministero",
+   "abstract": "Il Ministero dell'Istruzione e del Merito affronta questa distinzione nell'Allegato tecnico al Decreto ministeriale n. 215 del 6 novembre 2026, adottato in attuazione delle Linee guida per l'intelligenza artificiale nelle istituzioni scolastiche. L'articolo Intelligenza…",
+   "data": "2026-12-08",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Intelligenza artificiale"
+   ],
+   "id": "571e5cc9d722",
+   "raccolto": "2026-12-08",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/il-28-degli-alunni-delle-superiori-sceglierebbe-un-altro-percorso-negli-istituti-tecnici-solo-il-5-e-eccellente-il-rapporto-censis-2026",
+   "titolo": "Il 28% degli alunni delle superiori sceglierebbe un altro percorso, negli istituti tecnici solo il 5% è eccellente: il Rapporto Censis 2026",
+   "abstract": "Lo scorso 4 dicembre, alle ore 11:00, presso la sede del Cnel, è stato presentato, giunto alla 60ª edizione, il Rapporto Censis. Cosa è emerso in merito alla scuola? Ecco tutti i dati relativi alla formazione e all’istruzione in Italia. I dati del Rapporto Censis e delle…",
+   "data": "2026-12-08",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Censis"
+   ],
+   "id": "55fe7a7d89c7",
+   "raccolto": "2026-12-08",
+   "sezioni": [
+    "riforme",
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/i-docenti-devono-motivare-includere-orientare-ma-come-fare-se-la-scuola-resta-sola-il-corso-gratuito-di-action-aid",
+   "titolo": "I docenti devono motivare, includere, orientare: ma come fare se la scuola resta sola? Il corso gratuito di Action Aid",
+   "abstract": "Agli insegnanti si chiede di orientare, motivare, includere e prevenire la dispersione scolastica. Ma quanto può fare davvero la scuola se resta sola? Il benessere degli studenti non si costruisce soltanto tra i banchi: servono partecipazione, ascolto e una rete capace di…",
+   "data": "2026-12-08",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Orientamento"
+   ],
+   "id": "fe8247b6d3b1",
+   "raccolto": "2026-12-08",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/dalla-scuola-al-lavoro-quale-percorso-apre-piu-porte-tecnici-al-684-licei-al-555-i-dati-istat/",
+   "titolo": "Dalla scuola al lavoro, quale percorso apre più porte? Tecnici al 68,4%, licei al 55,5%. I dati Istat",
+   "abstract": "Nel 2025 lavora il 62,9% dei giovani tra i 20 e i 34 anni che hanno preso il diploma da uno a tre anni e non studiano più. Fra i neolaureati la quota sale al 78,7%. In un anno i due tassi crescono di 2,3 e 1,4 punti; rispetto al 2018 il salto è di 12,6 punti per i diplomati e di…",
+   "data": "2026-12-08",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti"
+   ],
+   "id": "a4fc6d964750",
+   "raccolto": "2026-12-08",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/colloqui-scuola-famiglia-il-prof-puo-ricevere-i-genitori-in-una-sua-ora-buca-senza-chiedere-il-permesso-allo-staff-dirigenziale",
+   "titolo": "Colloqui scuola famiglia, il prof può ricevere i genitori in una sua ora buca senza chiedere il permesso allo staff dirigenziale",
+   "abstract": "A volte nelle scuole succedono delle cose strane che tendono a comprimere i diritti della funzione docente e a creare disservizi inutili e anche inopportuni. Il caso di specie è quello di un docente di italiano e latino di un Liceo Scientifico che, in vista dei colloqui…",
+   "data": "2026-12-08",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Colloqui Scuola-Famiglia",
+    "Registro elettronico"
+   ],
+   "id": "784caaac32cd",
+   "raccolto": "2026-12-08",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/albi-illustrati-come-usarli-per-creare-podcast-ed-educare-allintelligenza-emotiva",
+   "titolo": "Albi illustrati, come usarli per creare podcast ed educare all’intelligenza emotiva?",
+   "abstract": "Imparare a riconoscere le proprie emozioni, comprenderle e trovare il modo giusto per comunicarle è un percorso che inizia fin dai primi anni di scuola. Ma come aiutare gli alunni a parlare di rabbia, paura, tristezza e felicità senza trasformare l’educazione emotiva in una…",
+   "data": "2026-12-08",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Educazione emotiva"
+   ],
+   "id": "69b8756972ee",
+   "raccolto": "2026-12-08",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.tecnicadellascuola.it/rossano-sasso-ci-vuole-una-legge-per-impedire-ai-docenti-di-fare-propaganda-ideologica-ma-gia-adesso-la-liberta-di-insegnamento-non-lo-consente",
    "titolo": "Rossano Sasso: ci vuole una legge per impedire ai docenti di fare “propaganda ideologica”. Ma già adesso la libertà di insegnamento non lo consente",
