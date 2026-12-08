@@ -1,38 +1,166 @@
 {
- "aggiornato": "2026-12-07T17:02:01+00:00",
+ "aggiornato": "2026-12-08T05:41:14+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-07T17:02:01+00:00",
-   "ultimo_ok": "2026-12-07T17:02:01+00:00"
+   "controllato": "2026-12-08T05:41:14+00:00",
+   "ultimo_ok": "2026-12-08T05:41:14+00:00"
   },
   "gu": {
    "esito": "ok",
-   "voci": 0,
-   "controllato": "2026-12-07T17:02:01+00:00",
-   "ultimo_ok": "2026-12-07T17:02:01+00:00"
+   "voci": 1,
+   "controllato": "2026-12-08T05:41:14+00:00",
+   "ultimo_ok": "2026-12-08T05:41:14+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-07T17:02:01+00:00",
-   "ultimo_ok": "2026-12-07T17:02:01+00:00"
+   "controllato": "2026-12-08T05:41:14+00:00",
+   "ultimo_ok": "2026-12-08T05:41:14+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
    "voci": 28,
-   "controllato": "2026-12-07T17:02:01+00:00",
-   "ultimo_ok": "2026-12-07T17:02:01+00:00"
+   "controllato": "2026-12-08T05:41:14+00:00",
+   "ultimo_ok": "2026-12-08T05:41:14+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
-   "voci": 28,
-   "controllato": "2026-12-07T17:02:01+00:00",
-   "ultimo_ok": "2026-12-07T17:02:01+00:00"
+   "voci": 27,
+   "controllato": "2026-12-08T05:41:14+00:00",
+   "ultimo_ok": "2026-12-08T05:41:14+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.tecnicadellascuola.it/rossano-sasso-ci-vuole-una-legge-per-impedire-ai-docenti-di-fare-propaganda-ideologica-ma-gia-adesso-la-liberta-di-insegnamento-non-lo-consente",
+   "titolo": "Rossano Sasso: ci vuole una legge per impedire ai docenti di fare “propaganda ideologica”. Ma già adesso la libertà di insegnamento non lo consente",
+   "abstract": "Il caso del liceo Pestalozzi di San Severo riaccende il dibattito sulla libertà di insegnamento e sul ruolo dei docenti nella formazione degli studenti. A intervenire sulla vicenda è il deputato Rossano Sasso, capogruppo in Commissione Cultura e Istruzione della Camera e…",
+   "data": "2026-12-07",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Libertà di insegnamento",
+    "Rossano Sasso"
+   ],
+   "id": "88e102ef3c30",
+   "raccolto": "2026-12-08",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/permessi-diritto-allo-studio-2027-elenchi-in-pubblicazione-chi-deve-sciogliere-la-riserva-e-chi-puo-ancora-inserirsi/",
+   "titolo": "Permessi diritto allo studio 2027, elenchi in pubblicazione. Chi deve sciogliere la riserva e chi può ancora inserirsi",
+   "abstract": "Permessi diritto allo studio per il personale docente: gli Uffici Scolastici stanno pubblicando in questi giorni gli elenchi provvisori del personale ammesso alla fruizione per l’anno solare 2027. Anche se pubblicati in forma definitiva prima del 31 dicembre, i permessi saranno…",
+   "data": "2026-12-07",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "diritto allo studio"
+   ],
+   "id": "592de409f6a6",
+   "raccolto": "2026-12-08",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06346/SG",
+   "titolo": "Ministero dell'interno – Comunicato",
+   "abstract": "Approvazione delle modalita' di istanza per l'assegnazione del contributo agli enti locali a copertura delle spese di progettazione definitiva ed esecutiva relative ad interventi di messa in sicurezza del territorio a rischio idrogeologico, di messa in sicurezza ed…",
+   "data": "2026-12-07",
+   "fonte": "gu",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "c81006220ce2",
+   "raccolto": "2026-12-08",
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/giovani-uno-su-tre-si-sente-solo-e-il-35-soffre-di-ansia-o-depressione-lesperto-mandare-tutti-dallo-psicologo-non-e-una-risposta-efficace/",
+   "titolo": "Giovani, uno su tre si sente solo e il 35% soffre di ansia o depressione. L’esperto: “Mandare tutti dallo psicologo non è una risposta efficace”",
+   "abstract": "Fatica nelle relazioni e difficoltà nel trovare punti di riferimento. Questo è il quadro ne 60° Rapporto Censis sulla situazione sociale del Paese, presentato a Roma dal CENSIS. L'articolo Giovani, uno su tre si sente solo e il 35% soffre di ansia o depressione. L’esperto…",
+   "data": "2026-12-07",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "06b3b9280289",
+   "raccolto": "2026-12-08",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/eduscopio-la-preside-del-bottoni-orgogliosa-che-la-nostra-scuola-non-sia-ai-primi-posti-non-hanno-capito-come-funziona-la-scuola-gli-studenti-non-sono-indicatori-di-performance/",
+   "titolo": "Eduscopio, la preside del Bottoni: “Orgogliosa che la nostra scuola non sia ai primi posti. Non hanno capito come funziona la scuola, gli studenti non sono indicatori di performance”",
+   "abstract": "Non tutte le scuole aspirano a conquistare i primi posti nelle graduatorie di Eduscopio. A mettere in discussione il valore educativo delle classifiche è Giovanna Mezzatesta, dirigente scolastica del liceo scientifico Bottoni di Milano, intervenuta con un post su Facebook dopo…",
+   "data": "2026-12-07",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "df0abdf0bb71",
+   "raccolto": "2026-12-08",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-5747-dell-1-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 5747 dell' 1 dicembre 2026",
+   "abstract": "Protocollo di Intesa fra il Ministero dell'Istruzione e del Merito e la Società Ferrero S.p.A. \"Per la promozione di attività ludiche, educative e formative nelle Istituzioni scolastiche del primo ciclo di istruzione, nonché di Joy of moving quale metodo innovativo di approccio…",
+   "data": "2026-12-07",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "767b088d309b",
+   "raccolto": "2026-12-08",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/come-raggiungere-il-massimo-punteggio-con-i-titoli-nel-concorso-docenti-2027",
+   "titolo": "Come raggiungere il massimo punteggio con i titoli nel concorso docenti 2027",
+   "abstract": "Nei concorsi a cattedra, le prove scritte e orali pesano molto, ma la valutazione dei titoli culturali e di servizio rappresenta spesso l’ago della bilancia per entrare nei posti disponibili. Nuova tabella di valutazione Con l’entrata in vigore del D.M. 214 del 6 novembre 2026…",
+   "data": "2026-12-07",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "concorso docenti 2027",
+    "valutazione titoli"
+   ],
+   "id": "e84282856e27",
+   "raccolto": "2026-12-08",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.orizzontescuola.it/voti-scolastici-e-e-futuro-dei-ragazzi-un-4-oggi-non-vuol-dire-un-fallito-domani/",
    "titolo": "Voti scolastici e futuro dei ragazzi: “Un 4 oggi non vuol dire un fallito domani”",
