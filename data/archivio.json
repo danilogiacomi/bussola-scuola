@@ -1,38 +1,714 @@
 {
- "aggiornato": "2026-12-08T20:28:44+00:00",
+ "aggiornato": "2026-12-09T18:58:45+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-08T20:28:44+00:00",
-   "ultimo_ok": "2026-12-08T20:28:44+00:00"
+   "controllato": "2026-12-09T18:58:45+00:00",
+   "ultimo_ok": "2026-12-09T18:58:45+00:00"
   },
   "gu": {
    "esito": "ok",
-   "voci": 1,
-   "controllato": "2026-12-08T20:28:44+00:00",
-   "ultimo_ok": "2026-12-08T20:28:44+00:00"
+   "voci": 2,
+   "controllato": "2026-12-09T18:58:45+00:00",
+   "ultimo_ok": "2026-12-09T18:58:45+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-08T20:28:44+00:00",
-   "ultimo_ok": "2026-12-08T20:28:44+00:00"
+   "controllato": "2026-12-09T18:58:45+00:00",
+   "ultimo_ok": "2026-12-09T18:58:45+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 26,
-   "controllato": "2026-12-08T20:28:44+00:00",
-   "ultimo_ok": "2026-12-08T20:28:44+00:00"
+   "voci": 23,
+   "controllato": "2026-12-09T18:58:45+00:00",
+   "ultimo_ok": "2026-12-09T18:58:45+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
-   "voci": 28,
-   "controllato": "2026-12-08T20:28:44+00:00",
-   "ultimo_ok": "2026-12-08T20:28:44+00:00"
+   "voci": 29,
+   "controllato": "2026-12-09T18:58:45+00:00",
+   "ultimo_ok": "2026-12-09T18:58:45+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.tecnicadellascuola.it/gesu-diventa-quaggiu-docenti-modificano-canzone-di-natale-e-i-genitori-insorgono-la-ds-fa-dietro-front-una-leggerezza",
+   "titolo": "“Gesù” diventa “quaggiù”, docenti modificano canzone di Natale e i genitori insorgono. La ds fa dietro front: “Una leggerezza”",
+   "abstract": "Continuano le polemiche legate ai festeggiamenti natalizi a scuola. Dopo la diffusione della circolare del ministro dell’Istruzione e del Merito, Giuseppe Valditara, che invita tutte le scuole italiane ad allestire presepi, alberi di Natale e ad organizzare canti e iniziative…",
+   "data": "2026-12-09",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Natale"
+   ],
+   "id": "b94a02f5f4ed",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/una-lettera-sbagliata-pesa-sul-voto-una-frase-confusa-no-uno-studio-svela-dove-si-posa-lo-sguardo-dei-futuri-maestri-quando-correggono-un-tema/",
+   "titolo": "Una lettera sbagliata pesa sul voto, una frase confusa no: uno studio svela dove si posa lo sguardo dei futuri maestri quando correggono un tema",
+   "abstract": "Quando un gruppo di futuri maestri corregge un tema, l'occhio si ferma più a lungo sugli errori di ortografia, e sono proprio quelli a far scendere il voto. Gli sbagli che rendono un testo poco chiaro, invece, sembrano sfuggire. L'articolo Una lettera sbagliata pesa sul voto…",
+   "data": "2026-12-09",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Studenti"
+   ],
+   "id": "4483507549cd",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.indire.it/2026/12/09/teachers-voices-per-condividere-idee-e-opinioni-sul-futuro-della-professione-docente/",
+   "titolo": "Teacher’s voices per condividere idee e opinioni sul futuro della professione docente",
+   "abstract": "L’UNESCO e l’Organizzazione internazionale del lavoro (OIL) stanno revisionando le Raccomandazioni internazionali sullo status del personale docente, al fine di riflettere meglio le realtà odierne della professione insegnante. Per realizzare questo lavoro, è fondamentale il…",
+   "data": "2026-12-09",
+   "fonte": "indire",
+   "tipo": "notizia",
+   "categorie": [
+    "Scuola",
+    "docenti"
+   ],
+   "id": "b5746292c0d3",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/studentessa-di-14-anni-cade-dal-secondo-piano-della-scuola-poco-prima-delle-lezioni-soccorsa-dal-118-non-sarebbe-in-pericolo-di-vita-indagano-i-carabinieri/",
+   "titolo": "Studentessa di 14 anni cade dal secondo piano della scuola poco prima delle lezioni: soccorsa dal 118, non sarebbe in pericolo di vita. Indagano i carabinieri",
+   "abstract": "Paura questa mattina, mercoledì 9 dicembre, in un liceo artistico di Nocera Inferiore, in provincia di Salerno. Una studentessa di 14 anni, iscritta al primo anno, è caduta dal secondo piano dell'edificio scolastico poco prima che cominciassero le lezioni. L'articolo Studentessa…",
+   "data": "2026-12-09",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "d3128d9a1f94",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/scuole-senza-internet-studenti-e-docenti-usano-hotspot-dei-propri-cellulari-e-i-dirigenti-devono-pagare-di-tasca-propria",
+   "titolo": "Scuole senza internet: studenti e docenti usano hotspot dei propri cellulari e i dirigenti devono pagare di tasca propria",
+   "abstract": "A Torino diversi istituti restano senza connessione dopo la scadenza dei contratti del piano “Scuole connesse”. Per fare lezione, in alcune classi si ricorre all’hotspot dei telefoni di studenti e docenti, mentre i dirigenti cercano nuovi fornitori con bollette fino a 5mila euro…",
+   "data": "2026-12-09",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Cellulare a scuola",
+    "Internet"
+   ],
+   "id": "4f120f1ef196",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/quali-saranno-le-professioni-piu-richieste-tra-il-2025-e-il-2029-i-dati-mim-utili-per-le-iscrizioni-a-scuola/",
+   "titolo": "Quali sono le professioni più richieste tra il 2025 e il 2029: i DATI MIM, utili per le iscrizioni a scuola",
+   "abstract": "Alla lettera indirizzata ai genitori , il Ministro Valditara ha allegato una scheda di approfondimento contenente dati sulle prospettive occupazionali e sulle categorie professionali maggiormente richieste nei prossimi anni. L'articolo Quali sono le professioni più richieste tra…",
+   "data": "2026-12-09",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Studenti",
+    "iscrizioni"
+   ],
+   "id": "5251ef55bf5b",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/pacco-sospetto-davanti-scuola-il-personale-da-lallarme-prima-delle-lezioni-carabinieri-sul-posto-studenti-allontanati-e-artificieri-in-arrivo/",
+   "titolo": "Pacco sospetto davanti scuola, il personale dà l’allarme: studenti allontanati, gli artificieri scoprono che è un pacco regalo vuoto",
+   "abstract": "Le lezioni in un liceo di Vicenza, questa mattina, mercoledì 9 dicembre, non sono cominciate come al solito. Davanti all'ingresso della scuola c'era un pacco abbandonato, e il personale scolastico, insospettito, ha dato l'allarme prima che gli studenti entrassero. L'articolo…",
+   "data": "2026-12-09",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "54eeb64469eb",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/niente-tempi-aggiuntivi-agli-esami-di-recupero-il-tar-annulla-la-bocciatura-e-ordina-di-rifare-le-prove-col-pdp",
+   "titolo": "Niente tempi aggiuntivi agli esami di recupero: il TAR annulla la bocciatura e ordina di rifare le prove col PDP",
+   "abstract": "Il TAR Piemonte (Sezione Seconda), con la sentenza n. 2421/2026 pubblicata il 2 dicembre 2026, ha annullato la bocciatura di una studentessa iscritta alla quarta classe del Liceo delle Scienze Umane (opzione economico-sociale). L’alunna, affetta da discalculia evolutiva…",
+   "data": "2026-12-09",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Bocciatura",
+    "PDP",
+    "Tar"
+   ],
+   "id": "ab1f3c50bf69",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/natale-a-scuola-lassociazione-di-genitori-articolo26-approva-la-circolare-di-valditara-non-e-dimenticando-chi-siamo-che-impareremo-ad-essere-piu-accoglienti/",
+   "titolo": "Natale a scuola, l’associazione di genitori Articolo26 approva la circolare di Valditara: “Non è dimenticando chi siamo che impareremo ad essere più accoglienti”",
+   "abstract": "L'associazione di genitori Articolo26, attraverso una nota ufficiale, accoglie con favore la circolare del ministro dell'Istruzione e del merito Valditara. L'articolo Natale a scuola, l’associazione di genitori Articolo26 approva la circolare di Valditara: “Non è dimenticando…",
+   "data": "2026-12-09",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Genitori"
+   ],
+   "id": "20b828eaad39",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06363/SG",
+   "titolo": "Ministero dell'universita' e della ricerca – Decreto 19 novembre 2026",
+   "abstract": "Abilitazione dell'Istituto «Centro clinico San Giorgio - Scuola di psicoterapia cognitiva ad indirizzo costruttivista relazionale» ad istituire e ad attivare, nella sede principale di Genova, un corso di specializzazione in psicoterapia, per un numero massimo di 20 allievi…",
+   "data": "2026-12-09",
+   "fonte": "gu",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "b9dcae59b4f0",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "norme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06364/SG",
+   "titolo": "Ministero dell'universita' e della ricerca – Decreto 19 novembre 2026",
+   "abstract": "Abilitazione della «Scuola di specializzazione in psicoterapia cognitiva di terza generazione integrata e neuroscienze (SPIN)» ad istituire e ad attivare, nella sede principale di Lecce, un corso di specializzazione in psicoterapia, per un numero massimo di 20 allievi…",
+   "data": "2026-12-09",
+   "fonte": "gu",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "be4e8a4c9e23",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "norme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/maria-porro-salone-del-mobile-serve-un-indirizzo-tecnico-nazionale-per-design-e-arredo-gia-dopo-la-scuola-media/",
+   "titolo": "Maria Porro (Salone del Mobile): “Indirizzo tecnico nazionale per design e arredo già dopo la scuola media”. Il Ministero risponde",
+   "abstract": "Il confronto sul futuro della formazione per il comparto del legno-arredo si sposta sul terreno degli istituti tecnici superiori. A seguito della nota diffusa dalla Direzione generale per l’istruzione tecnica e professionale del Ministero dell’Istruzione e del Merito, la…",
+   "data": "2026-12-09",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "81ed8517f6aa",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/mancata-attuazione-del-pdp-e-troppe-assenze-per-il-tar-la-bocciatura-resta-valida-se-mancano-le-competenze",
+   "titolo": "Mancata attuazione del PDP e troppe assenze: per il TAR la bocciatura resta valida se mancano le competenze",
+   "abstract": "Niente promozione “ope iudicis” per gli studenti che non raggiungono la preparazione minima, neanche in presenza di un Piano Didattico Personalizzato (PDP) o di certificazioni mediche che deroghino al limite massimo delle assenze. Lo ha stabilito il Tribunale Amministrativo…",
+   "data": "2026-12-09",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Bocciatura",
+    "Tar"
+   ],
+   "id": "1cbd3252ae9a",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/limpero-romano-era-antisemita-le-origini-dellodio-antiebraico-negli-autori-latini",
+   "titolo": "L’Impero Romano era antisemita? Le origini dell’odio antiebraico negli autori latini",
+   "abstract": "L’antisemitismo esisteva anche nell’antichità? Questione degna di approfondimento in una classe di liceo. Diversi da tutti gli adepti delle altre religioni, i seguaci della religione ebraica hanno sempre pagata cara la diversità del loro culto. Lo testimonia la stessa Bibbia…",
+   "data": "2026-12-09",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "antisemitismo",
+    "Storia"
+   ],
+   "id": "6d17145cb72a",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/lite-tra-ragazze-vicino-a-una-scuola-elementare-una-donna-spara-e-uccide-due-studentesse-di-12-e-14-anni/",
+   "titolo": "Lite tra ragazze vicino a una scuola elementare, una donna spara e uccide due studentesse di 12 e 14 anni",
+   "abstract": "Due studentesse, una di 12 e una di 14 anni, sono state uccise a colpi di pistola martedì 8 dicembre a Columbus, in Ohio, mentre si trovavano in strada vicino ad una scuola elementare. L'articolo Lite tra ragazze vicino a una scuola elementare, una donna spara e uccide due…",
+   "data": "2026-12-09",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "8003c6c8a167",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/libri-scolastici-il-digitale-per-i-poveri-la-carta-per-i-ricchi-il-rischio-di-una-nuova-disuguaglianza-educativa/",
+   "titolo": "Libri scolastici, “Il digitale per i poveri, la carta per i ricchi?”: il rischio di una nuova disuguaglianza educativa",
+   "abstract": "Partendo dalla norma sul taglio del 50% al prezzo dei libri scolastici digitali (art. 4-ter del D.L. 170/2026, conv. L. 219/2026), il docente e scrittore Daniele Coluzzi analizza dati ISTAT e ricerche sulla comprensione del testo per mettere in luce un possibile rischio che per…",
+   "data": "2026-12-09",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori"
+   ],
+   "id": "8f5540a13cb5",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.indire.it/2026/12/09/la-scrittura-creativa-a-scuola-raccontaci-la-tua-esperienza/",
+   "titolo": "La scrittura creativa a scuola: raccontaci la tua esperienza",
+   "abstract": "Esiste un territorio vasto e vitale fatto di narrazioni, racconti, poesie, scritture autobiografiche, diari: spazi espressivi e laboratori di pensiero in cui gli studenti esplorano il mondo, danno forma alle idee e scoprono il piacere e la responsabilità della parola, al di là…",
+   "data": "2026-12-09",
+   "fonte": "indire",
+   "tipo": "notizia",
+   "categorie": [
+    "Indire",
+    "didattica della scrittura"
+   ],
+   "id": "aab72d848e9c",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/istruzione-professionale-valditara-27-milioni-agli-istituti-e-valorizzazione-della-filiera-42/",
+   "titolo": "Istruzione professionale, Valditara: 2,7 milioni agli istituti e valorizzazione della filiera 4+2",
+   "abstract": "Risorse per 2,7 milioni di euro destinate agli istituti professionali e maggiore integrazione della formazione regionale nel sistema educativo. Sono i temi affrontati dal ministro dell’Istruzione e del Merito, Giuseppe Valditara, durante la visita al Villaggio del Ragazzo di…",
+   "data": "2026-12-09",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "c69294c88b1c",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "riforme",
+    "innovazione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/iscrizioni-scuola-2027-28-valditara-scrive-ai-genitori-scelte-in-base-a-inclinazioni-passioni-e-talenti-istituti-tecnici-e-professionali-diventano-licei-tecnologici-e-professiona/",
+   "titolo": "Iscrizioni scuola 2027/28, Valditara scrive ai genitori: “Scelte in base a inclinazioni, passioni e talenti”. Istituti tecnici e professionali diventano Licei tecnologici e professionali. LETTERA",
+   "abstract": "In vista dell’apertura delle iscrizioni per l’anno scolastico 2027/2028, il Ministro dell’Istruzione e del Merito, Giuseppe Valditara, ha indirizzato una lettera ai genitori degli studenti chiamati a scegliere il percorso di studi al termine del primo ciclo di istruzione…",
+   "data": "2026-12-09",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "iscrizioni"
+   ],
+   "id": "a2afc5cca6e2",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/iscrizioni-scuola-2027-valditara-invia-lettera-alle-famiglie-e-lancia-i-licei-tecnologici-e-professionali-pari-dignita-di-tutti-i-percorsi-pdf",
+   "titolo": "Iscrizioni scuola 2027, Valditara invia lettera alle famiglie e lancia i licei tecnologici e professionali: “Pari dignità di tutti i percorsi” – PDF",
+   "abstract": "Tra un mese circa, di solito all’inizio di gennaio, si aprirà la finestra utile per le iscrizioni 2027/2028: i genitori degli studenti che stanno finendo un percorso, l’infanzia, la primaria, o la secondaria di primo grado, devono scegliere dove iscrivere i figli al primo anno…",
+   "data": "2026-12-09",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Giuseppe Valditara",
+    "iscrizioni 2027/2028"
+   ],
+   "id": "f64d89b8bfc6",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/i-docenti-di-sinistra-contrari-ai-canti-natale-vadano-in-classe-tutti-i-giorni-dal-22-dicembre-al-6-gennaio-siano-coerenti-la-provocazione-del-vannacciano-sasso",
+   "titolo": "I docenti di sinistra contrari ai canti Natale vadano in classe tutti i giorni dal 22 dicembre al 6 gennaio: siano coerenti. La provocazione del vannacciano Sasso",
+   "abstract": "Visto che a certi docenti i valori del Natale non sembrano interessare, allora sarebbe giusto che durante le festività natalizie si presentino in classe, anche senza alunni: l’invito-provocazione è dell’ex leghista Rossano Sasso, oggi capogruppo in commissione Scienza, Cultura e…",
+   "data": "2026-12-09",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Integrazione alunni",
+    "Natale",
+    "Rossano Sasso",
+    "Sinistra"
+   ],
+   "id": "ea310758a8c5",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/global-teacher-prize-2027-due-insegnanti-italiani-tra-i-50-finalisti",
+   "titolo": "Global Teacher Prize 2027, due insegnanti italiani tra i 50 finalisti",
+   "abstract": "Ci sono due docenti italiani tra i 50 finalisti del Gems Education Global Teacher Prize 2027, il premio assegnato a chi si distingue per pratiche didattiche, capacità di innovare, all’impatto oltre il contesto scolastico, all’aiuto offerto agli alunni per diventare cittadini…",
+   "data": "2026-12-09",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Global Teacher Prize"
+   ],
+   "id": "678a60132901",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/falso-allarme-un-liceo-il-pacco-bomba-era-un-addobbo-natalizio-vuoto",
+   "titolo": "Falso allarme in un liceo: il “pacco bomba” era un addobbo natalizio vuoto",
+   "abstract": "Momenti di paura all’ingresso di un liceo di Vicenza, dove è stato trovato un pacco sospetto poi rivelatosi un pacchetto natalizio vuoto. L’allarme è rientrato dopo l’intervento di carabinieri e artificieri. La scoperta prima dell’ingresso degli studenti Come riporta Ansa, il…",
+   "data": "2026-12-09",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "allarme bomba"
+   ],
+   "id": "e327583ef36e",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/eduscopio-2026-la-flc-cgil-critica-la-fondazione-agnelli-premia-la-selezione-non-il-valore-aggiunto",
+   "titolo": "Eduscopio 2026, la Flc Cgil critica la Fondazione Agnelli: “Premia la selezione, non il valore aggiunto”",
+   "abstract": "Mauro Tamborin, segretario generale della Flc Cgil Valle d’Aosta, contesta il rapporto Eduscopio 2026 della Fondazione Agnelli, che stila una classifica delle scuole superiori in base ai risultati di diplomati all’università e nel lavoro. Per il sindacalista, il metodo è…",
+   "data": "2026-12-09",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Eduscopio",
+    "Flc Cgil"
+   ],
+   "id": "f8ecdb945c4f",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dirigenziale-n-2711-del-23-novembre-2026",
+   "titolo": "Decreto Dirigenziale n. 2711 del 23 novembre 2026",
+   "abstract": "Decreto di approvazione contratto e contestuale impegno. Decreto di approvazione contratto stipulato dal Ministero dell istruzione e del merito Direzione generale per l istruzione tecnica e professionale e per la formazione tecnica superiore e da PTS SpA avente ad oggetto…",
+   "data": "2026-12-09",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "609e97d1671a",
+   "raccolto": "2026-12-09",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-92-del-12-novembre-2026",
+   "titolo": "Decreto Direttoriale n. 92 del 12 novembre 2026",
+   "abstract": "",
+   "data": "2026-12-09",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "30b0d8e83f25",
+   "raccolto": "2026-12-09",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/continuita-didattica-sostegno-piace-alle-famiglie-perche-non-coinvolgere-anche-i-docenti-in-assegnazione-provvisoria/",
+   "titolo": "Continuità didattica sostegno piace alle famiglie. Perché non coinvolgere anche i docenti in assegnazione provvisoria?",
+   "abstract": "La continuità didattica del docente su posto sostegno è una misura introdotta dall’articolo 14, commi 3 e 3-bis, del decreto legislativo 13 aprile 2017, n. 66, recante “Norme per la promozione dell'inclusione scolastica degli studenti con disabilità, a norma dell'articolo 1…",
+   "data": "2026-12-09",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "assegnazioni provvisorie"
+   ],
+   "id": "f7346293026f",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/concorso-docenti-2027-tutto-pronto-per-i-bandi-e-le-disposizioni-normative-diretta-ore-16-00-con-varengo-cisl-scuola-e-i-nostri-esperti",
+   "titolo": "Concorso docenti 2027, tutto pronto per i bandi e le disposizioni normative – RIVEDI LA DIRETTA con Varengo (Cisl Scuola) e i nostri esperti",
+   "abstract": "Quali sono le novità più importanti e i tempi della procedura per il Concorso Docenti 2027? Quali sono i requisiti di partecipazione al concorso per infanzia, primaria e scuola secondaria di primo e secondo grado? Quale sarà la struttura concorsuale tra prova scritta, pratica e…",
+   "data": "2026-12-09",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Studenti e genitori",
+    "Attilio Varengo (Cisl Scuola)",
+    "Cisl Scuola",
+    "concorso docenti 2027",
+    "ministero dell&#039;istruzione e del merito"
+   ],
+   "id": "f160617cc7f1",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/concorso-docenti-2027-per-13-868-posti-bando-in-arrivo-requisiti-di-accesso-prove-e-valutazione-dei-titoli",
+   "titolo": "Concorso docenti 2027 per 13.868 posti, bando in arrivo: requisiti di accesso, prove e valutazione dei titoli",
+   "abstract": "Con la nuova procedura concorsuale entra finalmente a regime il sistema di reclutamento ordinario previsto dal D.Lgs. 59/2017. Il bando del Ministero dell’Istruzione e del Merito è atteso entro dicembre 2026 per evitare sovrapposizioni con le festività natalizie. Ecco la guida…",
+   "data": "2026-12-09",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "concorso docenti 2027",
+    "Prove"
+   ],
+   "id": "41d395b71b2d",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "riforme",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/come-diventare-insegnante-nei-cpia",
+   "titolo": "Come diventare insegnante nei CPIA?",
+   "abstract": "I CPIA (Centri Provinciali per l’Istruzione degli Adulti) rappresentano un pilastro del sistema scolastico italiano. Sono istituzioni autonome disciplinate dal DPR 263/2012 e costituiscono il principale punto di riferimento per l’opportunità che offrono: ai cittadini stranieri…",
+   "data": "2026-12-09",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "cpia",
+    "studenti stranieri"
+   ],
+   "id": "fcdc447bbc6a",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/circolare-n-5760-del-2-dicembre-2026",
+   "titolo": "Circolare n. 5760 del 2 dicembre 2026",
+   "abstract": "Attività motorie e sportive per l'A.S. 2026/2027- Progettualità Scuola Attiva infanzia, Scuola Attiva kids e Scuola Attiva junior",
+   "data": "2026-12-09",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "81a0b589c5c4",
+   "raccolto": "2026-12-09",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/caso-paolo-mendico-indagate-dirigente-e-due-docenti-non-attivarono-il-protocollo-antibullismo",
+   "titolo": "Caso Paolo Mendico, indagate dirigente e due docenti: “Non attivarono il protocollo antibullismo”",
+   "abstract": "La procura di Cassino ha iscritto nel registro degli indagati tre insegnanti per la morte di Paolo Mendico, il 14enne che si tolse la vita l’11 settembre 2025, primo giorno di scuola. L’accusa è di omissione di atti d’ufficio, per non aver avviato la procedura prevista nei casi…",
+   "data": "2026-12-09",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Bullismo"
+   ],
+   "id": "6d60b5306d31",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/burnout-docenti-pacifico-anief-serve-urgente-inchiesta-ministeriale-grande-malessere-tra-gli-over-60",
+   "titolo": "Burnout docenti, Pacifico (Anief): “Serve urgente inchiesta ministeriale, grande malessere tra gli over 60”",
+   "abstract": "I docenti lottano ogni giorno con alunni scalmanati, genitori inferociti, colleghi, scadenze, burocrazia, adempimenti: si tratta di lavoratori che sono alle prese con il burnout. Il sindacato Anief conduce da tempo una battaglia contro questo fenomeno, che troppo spesso rimane…",
+   "data": "2026-12-09",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "burnout docenti",
+    "Marcello Pacifico"
+   ],
+   "id": "41840e0c1496",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/bloccata-allestero-prima-dellesame-studentessa-salta-il-recupero-di-settembre-per-un-lutto-e-per-il-tilt-dei-voli-il-tar-annulla-la-bocciatura",
+   "titolo": "Bloccata all’estero prima dell’esame, studentessa salta il recupero di settembre per un lutto e per il tilt dei voli: il TAR annulla la bocciatura",
+   "abstract": "La bocciatura motivata dalla mancata presentazione alla prova di recupero di settembre è illegittima se l’assenza dello studente è dovuta a cause di forza maggiore ed emerge la buona fede dell’alunno. A stabilirlo è la sentenza n. 19279/2026 del TAR Lazio (Sezione Terza Bis)…",
+   "data": "2026-12-09",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Bocciatura",
+    "Tar"
+   ],
+   "id": "903ea17a7abc",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/aumenti-stipendiali-valditara-gia-stanziate-risorse-per-il-rinnovo-contrattuale-2028-2030/",
+   "titolo": "Aumenti stipendiali, Valditara: già stanziate risorse per il rinnovo contrattuale 2028-2030",
+   "abstract": "Il Governo ha previsto una prima dotazione finanziaria per il rinnovo del contratto del personale scolastico relativo al triennio 2028-2030. Ad annunciarlo è stato il ministro dell’Istruzione e del Merito, Giuseppe Valditara, durante una visita al Villaggio del Ragazzo di…",
+   "data": "2026-12-09",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Politica scolastica"
+   ],
+   "id": "e942814f0c49",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/alunna-con-dsa-e-pdp-bocciata-dopo-esame-di-recupero-il-tar-blocca-tutto-e-ordina-al-liceo-di-ripetere-gli-esami-entro-7-giorni-ecco-perche/",
+   "titolo": "Alunna con DSA e PDP bocciata dopo esame di recupero, il TAR blocca tutto e ordina al liceo di ripetere gli esami entro 7 giorni: ecco perché",
+   "abstract": "Una bocciatura cancellata perché la scuola ha dimenticato sulla carta le garanzie promesse a una studentessa con disturbi specifici dell'apprendimento. L'articolo Alunna con DSA e PDP bocciata dopo esame di recupero, il TAR blocca tutto e ordina al liceo di ripetere gli esami…",
+   "data": "2026-12-09",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Sentenze"
+   ],
+   "id": "71b9de73daf3",
+   "raccolto": "2026-12-09",
+   "sezioni": [
+    "inclusione"
+   ],
+   "superiori": true
+  },
   {
    "url": "https://www.orizzontescuola.it/viaggi-del-ricordo-seminari-di-formazione-per-docenti-e-dirigenti-scolastici-sulla-storia-della-frontiera-adriatica-date-iscrizioni-e-spese-nota/",
    "titolo": "Viaggi del Ricordo, seminari di formazione per docenti e dirigenti scolastici sulla storia della Frontiera Adriatica. Date, iscrizioni e spese. Nota",
