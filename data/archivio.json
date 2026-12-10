@@ -1,38 +1,151 @@
 {
- "aggiornato": "2026-12-09T18:58:45+00:00",
+ "aggiornato": "2026-12-10T08:50:52+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-09T18:58:45+00:00",
-   "ultimo_ok": "2026-12-09T18:58:45+00:00"
+   "controllato": "2026-12-10T08:50:52+00:00",
+   "ultimo_ok": "2026-12-10T08:50:52+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 2,
-   "controllato": "2026-12-09T18:58:45+00:00",
-   "ultimo_ok": "2026-12-09T18:58:45+00:00"
+   "controllato": "2026-12-10T08:50:52+00:00",
+   "ultimo_ok": "2026-12-10T08:50:52+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-09T18:58:45+00:00",
-   "ultimo_ok": "2026-12-09T18:58:45+00:00"
+   "controllato": "2026-12-10T08:50:52+00:00",
+   "ultimo_ok": "2026-12-10T08:50:52+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 23,
-   "controllato": "2026-12-09T18:58:45+00:00",
-   "ultimo_ok": "2026-12-09T18:58:45+00:00"
+   "voci": 24,
+   "controllato": "2026-12-10T08:50:52+00:00",
+   "ultimo_ok": "2026-12-10T08:50:52+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
-   "voci": 29,
-   "controllato": "2026-12-09T18:58:45+00:00",
-   "ultimo_ok": "2026-12-09T18:58:45+00:00"
+   "voci": 27,
+   "controllato": "2026-12-10T08:50:52+00:00",
+   "ultimo_ok": "2026-12-10T08:50:52+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.orizzontescuola.it/semestre-filtro-medicina-oggi-il-primo-appello-per-quasi-55mila-studenti-tre-prove-da-31-domande-50-minuti-per-ciascuna-e-risultati-il-23-dicembre/",
+   "titolo": "Semestre filtro Medicina, oggi il primo appello per quasi 55mila studenti: tre prove da 31 domande, 50 minuti per ciascuna e risultati il 23 dicembre",
+   "abstract": "Oggi, 10 dicembre, è il giorno del primo appello del semestre aperto per l'accesso a Medicina, Odontoiatria e Veterinaria. Sono quasi 55.000 gli studenti che sostengono le prove, sui 58.800 iscritti ai corsi dei tre ambiti. L'articolo Semestre filtro Medicina, oggi il primo…",
+   "data": "2026-12-10",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti",
+    "Università"
+   ],
+   "id": "1e3303c3edd1",
+   "raccolto": "2026-12-10",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/divieto-dei-social-per-gli-under-13-lo-stop-slitta-prima-va-avvisata-la-commissione-europea/",
+   "titolo": "Divieto dei social per gli under 13, lo stop slitta: prima va avvisata la Commissione europea",
+   "abstract": "I genitori che aspettano lo stop ai social per i figli più piccoli dovranno pazientare ancora un po'. La settimana prossima il decreto Cortei dovrebbe ricevere il via libera definitivo dal Senato; il divieto per i minori di 13 anni contenuto nel testo, però, resterà fermo finché…",
+   "data": "2026-12-10",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Genitori"
+   ],
+   "id": "7aab52f63737",
+   "raccolto": "2026-12-10",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/disabilita-dal-1-gennaio-2027-la-riforma-entra-a-regime-in-tutta-italia-dal-pei-al-progetto-di-vita-la-svolta-promossa-dalla-ministra-alessandra-locatelli-per-valorizzare-desideri-capacita-e/",
+   "titolo": "Disabilità, dal 1° gennaio 2027 la riforma entra a regime in tutta Italia: dal PEI al Progetto di vita, la svolta promossa dalla ministra Alessandra Locatelli per valorizzare desideri, capacità e talenti degli studenti",
+   "abstract": "Non soltanto il diritto di entrare in una classe, di frequentare le lezioni e di essere accompagnati nel percorso di apprendimento, ma quello di immaginare il proprio futuro, di esprimere preferenze, di scegliere e di partecipare alla vita della comunità. L'articolo Disabilità…",
+   "data": "2026-12-10",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "608e88c76b18",
+   "raccolto": "2026-12-10",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/collaboratori-scolastici-carichi-di-lavoro-eccessivi-e-mansioni-quando-si-possono-contestare-de-martino-il-potere-del-dirigente-e-ampio-pero-ha-dei-confini-pulizia-degli-spazi-verdi-si-manu/",
+   "titolo": "Collaboratori scolastici, carichi di lavoro eccessivi e mansioni: quando si possono contestare? De Martino: “Il potere del dirigente è ampio, però ha dei confini”. Pulizia degli spazi verdi sì, manutenzione no",
+   "abstract": "A illustrare i limiti del potere organizzativo del dirigente scolastico nei confronti dei collaboratori scolastici è stato l'avvocato Alessandro De Martino , durante la rubrica Diritto in Cattedra di Orizzonte Scuola TV, condotta da Francesco Bunetto. L'articolo Collaboratori…",
+   "data": "2026-12-10",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "ATA"
+   ],
+   "id": "42557e94ddd8",
+   "raccolto": "2026-12-10",
+   "sezioni": [
+    "riforme",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/dalla-fatica-fisica-dellinfanzia-alla-disaffezione-delle-superiori-la-mappa-del-burnout-nei-diversi-ordini-di-scuola-dossier-uil/",
+   "titolo": "Burnout docenti: fatica fisica all’Infanzia, troppa burocrazia alle Medie e alle Superiori esplode la demotivazione. Dossier UIL",
+   "abstract": "Il malessere di chi lavora nella scuola non ha ovunque la stessa forma. All'infanzia pesa soprattutto il corpo, alla primaria la mente e il tempo libero che si assottiglia; alle medie è la burocrazia a togliere il fiato, mentre alle superiori si fa strada la fatica a sentirsi…",
+   "data": "2026-12-10",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Burnout"
+   ],
+   "id": "6a4b9f3b558c",
+   "raccolto": "2026-12-10",
+   "sezioni": [
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/dislessia-genti-e-scuola-la-diagnosi-non-basta-senza-una-didattica-viva",
+   "titolo": "Dislessia, geni e scuola: la diagnosi non basta senza una didattica viva",
+   "abstract": "In questo scorcio di fine anno, mentre nelle scuole si tirano le somme del primo quadrimestre e il dibattito pubblico torna a interrogarsi su inclusione, valutazione e tenuta degli apprendimenti, nuove acquisizioni scientifiche riaccendono i riflettori sulle basi biologiche…",
+   "data": "2026-12-09",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Didattica",
+    "dislessia"
+   ],
+   "id": "b52c11f4dbff",
+   "raccolto": "2026-12-10",
+   "sezioni": [
+    "riforme",
+    "inclusione"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.tecnicadellascuola.it/gesu-diventa-quaggiu-docenti-modificano-canzone-di-natale-e-i-genitori-insorgono-la-ds-fa-dietro-front-una-leggerezza",
    "titolo": "“Gesù” diventa “quaggiù”, docenti modificano canzone di Natale e i genitori insorgono. La ds fa dietro front: “Una leggerezza”",
