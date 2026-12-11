@@ -1,38 +1,604 @@
 {
- "aggiornato": "2026-12-11T04:25:27+00:00",
+ "aggiornato": "2026-12-11T21:58:45+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-11T04:25:27+00:00",
-   "ultimo_ok": "2026-12-11T04:25:27+00:00"
+   "controllato": "2026-12-11T21:58:45+00:00",
+   "ultimo_ok": "2026-12-11T21:58:45+00:00"
   },
   "gu": {
-   "esito": "ok",
+   "esito": "errore",
    "voci": 1,
-   "controllato": "2026-12-11T04:25:27+00:00",
-   "ultimo_ok": "2026-12-11T04:25:27+00:00"
+   "controllato": "2026-12-11T21:58:45+00:00",
+   "ultimo_ok": "2026-12-11T04:25:27+00:00",
+   "messaggio": "object has no attribute 'title'"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-11T04:25:27+00:00",
-   "ultimo_ok": "2026-12-11T04:25:27+00:00"
+   "controllato": "2026-12-11T21:58:45+00:00",
+   "ultimo_ok": "2026-12-11T21:58:45+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 28,
-   "controllato": "2026-12-11T04:25:27+00:00",
-   "ultimo_ok": "2026-12-11T04:25:27+00:00"
+   "voci": 30,
+   "controllato": "2026-12-11T21:58:45+00:00",
+   "ultimo_ok": "2026-12-11T21:58:45+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-12-11T04:25:27+00:00",
-   "ultimo_ok": "2026-12-11T04:25:27+00:00"
+   "controllato": "2026-12-11T21:58:45+00:00",
+   "ultimo_ok": "2026-12-11T21:58:45+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.tecnicadellascuola.it/valditara-ad-atreju-no-ai-libri-che-spiegano-ai-bimbi-che-possono-essere-sia-mario-che-maria-basta-mettere-un-po-di-rossetto-o-una-gonna",
+   "titolo": "Valditara ad Atreju: no ai libri che spiegano ai bimbi che possono essere sia Mario che Maria, basta mettere un po’ di rossetto o una gonna – VIDEO",
+   "abstract": "“Quando andiamo a dire che la legge sul consenso informato ha vietato l’educazione affettiva, diciamo una sciocchezza colossale. Sfido chiunque a trovare l’aggettivo ‘affettiva’ nella legge Valditara. Per la prima volta nella storia italiana abbiamo inserito tra gli obiettivi di…",
+   "data": "2026-12-11",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "educazione affettiva",
+    "Giuseppe Valditara"
+   ],
+   "id": "9e7f0f45bd6d",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/studente-e-docente-accoltellati-il-cnddu-chiede-al-ministero-nuclei-multidisciplinari-permanenti-per-gestire-i-casi-ad-alto-rischio-e-assistenza-alle-vittime/",
+   "titolo": "Studente e docente accoltellati, il CNDDU chiede al Ministero nuclei multidisciplinari permanenti per gestire i casi ad alto rischio e assistenza alle vittime",
+   "abstract": "Gruppi di specialisti stabili, presso gli Uffici scolastici regionali, per intervenire nelle situazioni di rischio più alto. È la richiesta che il Coordinamento Nazionale Docenti della disciplina dei Diritti Umani rivolge al Ministero dell'Istruzione e del Merito. L'articolo…",
+   "data": "2026-12-11",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "b5178bb2643c",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/studente-e-docente-accoltellati-valditara-ho-telefonato-alla-preside-della-scuola-per-esprimere-la-mia-vicinanza/",
+   "titolo": "Studente e docente accoltellati, Valditara: “Ho telefonato alla preside per esprimere la mia vicinanza. Il ragazzo pare visitasse siti che incitano alla violenza”",
+   "abstract": "Il ministro dell'Istruzione e del Merito Giuseppe Valditara è intervenuto con un video sull'aggressione avvenuta all'uscita da una scuola superiore della provincia di Pesaro-Urbino. L'articolo Studente e docente accoltellati, Valditara: “Ho telefonato alla preside per esprimere…",
+   "data": "2026-12-11",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "2a1d9d9b7c8e",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/riforma-della-disabilita-dal-1-gennaio-nuova-procedura-di-accertamento-in-tutta-italia-bastera-il-certificato-medico-introduttivo-istruzioni-inps/",
+   "titolo": "Riforma disabilità, dal 1° gennaio nuova procedura di accertamento in tutta Italia: basterà il certificato medico introduttivo. Istruzioni INPS",
+   "abstract": "Dal 1° gennaio 2027 la nuova modalità di accertamento della condizione di disabilità sarà operativa sull’intero territorio nazionale, comprese le province non ancora coinvolte nella fase di sperimentazione. L'articolo Riforma disabilità, dal 1° gennaio nuova procedura di…",
+   "data": "2026-12-11",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "ATA",
+    "Docenti",
+    "Genitori",
+    "Scuole",
+    "Inclusione",
+    "Inps",
+    "Sostegno - Disabilità"
+   ],
+   "id": "aafcc9622aa7",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.indire.it/2026/12/11/piattaforma-fadventure-disponibile-il-modulo-teatro-educativo-processo-e-didattica-scolastica-fadventure-pn-scuola-e-competenze-21-27/",
+   "titolo": "Piattaforma FADventure, disponibile il modulo “Teatro Educativo: Processo e Didattica Scolastica” FADventure | PN Scuola e Competenze 21 – 27",
+   "abstract": "Il nuovo modulo aggiunto alla piattaforma di formazione a distanza INDIRE – FADventure – realizzata nell’ambito del progetto in affidamento “Monitoraggio e ricerca: accompagnare i beneficiari e i destinatari nella partecipazione al Programma PN…",
+   "data": "2026-12-11",
+   "fonte": "indire",
+   "tipo": "notizia",
+   "categorie": [
+    "Indire",
+    "FADventure"
+   ],
+   "id": "972f03e112ca",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/papa-leone-xiv-agli-artisti-milioni-di-bambine-e-bambini-ancora-esclusi-da-qualsiasi-percorso-scolastico",
+   "titolo": "Papa Leone XIV agli artisti: “Milioni di bambine e bambini ancora esclusi da qualsiasi percorso scolastico”",
+   "abstract": "“La pace necessita dell’educazione, che insegna a deporre le armi della parola aggressiva e dello sguardo che giudica, per imparare il linguaggio della misericordia e della giustizia”. Lo ha detto papa Leone XIV, citato dall’Osservatore Romano, ricevendo in udienza circa…",
+   "data": "2026-12-11",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Studenti e genitori",
+    "Papa Leone XIV"
+   ],
+   "id": "04c182b48281",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/natale-docenti-a-caccia-di-sotterfugi-per-avere-vacanze-piu-lunghe-un-prof-vergognoso-si-considera-il-lavoro-come-un-ostacolo",
+   "titolo": "Natale, docenti a caccia di sotterfugi per avere vacanze più lunghe? Un prof: “Vergognoso, si considera il lavoro come un ostacolo”",
+   "abstract": "Il Natale si avvicina e come ogni anno si parla spesso delle ferie degli insegnanti. Un docente di un liceo di Bologna, noto sui social, Andrea Manti, ha fatto un particolare appello ai colleghi, rilanciato da La Repubblica. Lo sfogo Eccone il contenuto: “Carissime e Carissimi…",
+   "data": "2026-12-11",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Festività natalizie"
+   ],
+   "id": "26891f10f323",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/iscrizioni-scuola-2027-28-come-scegliere-listituto-dieci-informazioni-utili-da-consultare-su-scuola-in-chiaro-oltre-agli-open-day/",
+   "titolo": "Iscrizioni scuola 2027/28, come scegliere l’istituto: dieci informazioni utili da consultare su Scuola in Chiaro, oltre agli Open Day",
+   "abstract": "In vista delle iscrizioni al prossimo anno scolastico, studenti e famiglie sono chiamati a scegliere l’istituto più adatto alle proprie esigenze. Gli Open Day rappresentano un’importante occasione per conoscere direttamente gli ambienti scolastici, incontrare i docenti e…",
+   "data": "2026-12-11",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "a2e048f38d8c",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/frassinetti-siano-merito-e-talento-a-fare-la-differenza-non-i-soldi-di-papa/",
+   "titolo": "Frassinetti: “Siano merito e talento a fare la differenza, non i soldi di papà”",
+   "abstract": "Valorizzare il merito, garantire il diritto allo studio e ridurre le disuguaglianze economiche tra gli studenti. Sono i temi affrontati dalla sottosegretaria al Ministero dell’Istruzione e del Merito, Paola Frassinetti, intervenendo ad Atreju. L'articolo Frassinetti: “Siano…",
+   "data": "2026-12-11",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "fbeb07cafbe8",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/figli-nipoti-e-genitori-fragili-piu-di-un-europeo-su-3-se-ne-prende-cura-ma-tra-gli-italiani-la-quota-si-ferma-al-282-penultima-nellue/",
+   "titolo": "Figli, nipoti e genitori fragili: più di un europeo su 3 se ne prende cura, ma tra gli italiani la quota si ferma al 28,2%, penultima nell’Ue",
+   "abstract": "Figli da crescere, nipoti da accudire, un genitore anziano o un partner malato da assistere. Nel 2025 il 35,6% degli europei tra i 18 e i 74 anni aveva qualcuno di cui prendersi cura: più di una persona su tre. L'articolo Figli, nipoti e genitori fragili: più di un europeo su 3…",
+   "data": "2026-12-11",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "5264444b02cb",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/educazione-stradale-concorso-per-le-scuole-5mila-euro-e-possibilita-di-partecipare-al-gran-premio-ditalia-di-formula-1-elaborati-entro-il-10-aprile-bando/",
+   "titolo": "Educazione stradale, concorso per le scuole: 5mila euro e possibilità di partecipare al Gran Premio d’Italia di Formula 1. Elaborati entro il 10 aprile. BANDO",
+   "abstract": "Con circolare dell’11 dicembre, il Ministero dell’Istruzione e del Merito bandisce la prima edizione del concorso nazionale “Scegli la Strada giusta!”, rivolto agli studenti delle scuole secondarie di secondo grado. L'articolo Educazione stradale, concorso per le scuole: 5mila…",
+   "data": "2026-12-11",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Scuole",
+    "Studenti",
+    "educazione stradale"
+   ],
+   "id": "d00c86092131",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/educazione-al-rispetto-e-consenso-informato-cosa-cambia-nelle-scuole-dopo-i-chiarimenti-del-ministero",
+   "titolo": "Educazione al rispetto e consenso informato: cosa cambia nelle scuole dopo i chiarimenti del Ministero",
+   "abstract": "La questione dell’educazione al rispetto, dell’empatia relazionale e del contrasto alla violenza di genere per l’anno scolastico 2026/2027 ha acceso non poche discussioni e sollevato diversi interrogativi tra dirigenti, docenti e famiglie. Per questo motivo il Ministero…",
+   "data": "2026-12-11",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "attività extracurriculari",
+    "consenso informato",
+    "PTOF"
+   ],
+   "id": "b6e2ba9f2920",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/educazione-affettiva-come-parlarne-agli-studenti-a-volte-una-storia-come-il-piccolo-principe-e-daiuto-la-gita-al-planetario",
+   "titolo": "Educazione affettiva, come parlarne agli studenti? A volte una storia come Il Piccolo Principe è d’aiuto: la gita al Planetario",
+   "abstract": "Parlare di emozioni, amicizia, amore e relazioni è parte integrante della crescita degli studenti, ma come affrontare questi argomenti in classe senza ridurli a una semplice lezione teorica? L’educazione sentimentale è una delle sfide con cui la scuola è chiamata sempre più…",
+   "data": "2026-12-11",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "La Tecnica consiglia",
+    "Gite scolastiche",
+    "Sicilia"
+   ],
+   "id": "61212054c07a",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-ministeriale-n-172-del-14-agosto-2026",
+   "titolo": "Decreto ministeriale n. 172 del 14 agosto 2026",
+   "abstract": "",
+   "data": "2026-12-11",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "b62198d2339f",
+   "raccolto": "2026-12-11",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-216546-del-9-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 216546 del 9 dicembre 2026",
+   "abstract": "Organizzazione e realizzazione del Progetto nazionale \"Celebration Day - Valorizzazione dei talenti e innovazione didattica\", a.s. 2026/2027 (linea di intervento n. 9). CUP H81I26000790001",
+   "data": "2026-12-11",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "eeeee9b5f44a",
+   "raccolto": "2026-12-11",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-216535-del-9-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 216535 del 9 dicembre 2026",
+   "abstract": "Organizzazione e realizzazione del Progetto nazionale \"Dante per la scuola\", a.s. 2026/2027 (linea di intervento n. 8). CUP E63C26002090001",
+   "data": "2026-12-11",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "33eee8a93dab",
+   "raccolto": "2026-12-11",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-216528-del-9-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 216528 del 9 dicembre 2026",
+   "abstract": "Organizzazione e realizzazione del Progetto nazionale \"Scuole ASPnet Unesco\", a.s. 2026/2027 (linea di intervento n. 7). CUP J81I26000770001. Approvazione della Convenzione con il Liceo Ginnasio di Stato 2Eugenio Montale\" di Roma per l'organizzazione e la realizzazione del…",
+   "data": "2026-12-11",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "5e84eff3ea5e",
+   "raccolto": "2026-12-11",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-216525-del-9-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 216525 del 9 dicembre 2026",
+   "abstract": "Organizzazione e realizzazione del Progetto nazionale \"LSOSAlab\", a.s. 2026/2027 (linea di intervento n. 6). CUP J67G26000330001. Approvazione della Convenzione con l'Istituto di Istruzione Secondaria Superiore \"Ettore Bolisani\" di Isola della Scala (VR), capofila di rete, per…",
+   "data": "2026-12-11",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "4bad6af44d39",
+   "raccolto": "2026-12-11",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-216521-del-9-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 216521 del 9 dicembre 2026",
+   "abstract": "Organizzazione e realizzazione della Competizione New Design, a.s. 2026/2027 (linea di intervento n. 5). Approvazione della Convenzione con il Convitto Nazionale \"Marco Foscarini\" di Venezia per l'organizzazione e la realizzazione della Competizione New Design, a.s. 2026/2027…",
+   "data": "2026-12-11",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "904d7171fd21",
+   "raccolto": "2026-12-11",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-216517-del-9-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 216517 del 9 dicembre 2026",
+   "abstract": "Organizzazione e realizzazione dei Campionati di Problem Solving, a.s. 2026/2027 (linea di intervento n. 4). Approvazione della Convenzione con l'Istituto Tecnico Industriale Statale \"Q. Sella\" di Biella per l'organizzazione e la realizzazione dei Campionati di Problem Solving…",
+   "data": "2026-12-11",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "bee730e93537",
+   "raccolto": "2026-12-11",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-216513-del-9-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 216513 del 9 dicembre 2026",
+   "abstract": "Organizzazione e realizzazione dei Campionati di Economia e finanza, a.s. 2026/2027 (linea di intervento n. 3). Approvazione della Convenzione con l'Istituto Statale di Istruzione Secondaria Superiore \"Paolo Frisi\" di Milano per l'organizzazione e la realizzazione dei Campionati…",
+   "data": "2026-12-11",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "72f93f8c208b",
+   "raccolto": "2026-12-11",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-216508-del-9-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 216508 del 9 dicembre 2026",
+   "abstract": "Organizzazione e realizzazione dei Campionati di Lingue e civiltà classiche, a.s. 2026/2027 (linea di intervento n. 2). Approvazione della Convenzione con il Liceo Ginnasio di Stato \"Eugenio Montale\" di Roma per l'organizzazione e la realizzazione dei Campionati di Lingue e…",
+   "data": "2026-12-11",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "cd8fe11fb717",
+   "raccolto": "2026-12-11",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-215505-del-9-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 215505 del 9 dicembre 2026",
+   "abstract": "Organizzazione e realizzazione dei Campionati di Italiano, a.s. 2026/2027 (linea di intervento n. 1). Approvazione della Convenzione con il Liceo Scientifico Statale \"Leonardo da Vinci\" di Pescara, capofila di rete, per l'organizzazione e la realizzazione dei Campionati di…",
+   "data": "2026-12-11",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "26101f30bf9c",
+   "raccolto": "2026-12-11",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dipartimentale-n-2855-del-10-dicembre-2026",
+   "titolo": "Decreto Dipartimentale n. 2855 del 10 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-11",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "d4217d336099",
+   "raccolto": "2026-12-11",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dipartimentale-n-181-del-7-dicembre-2026",
+   "titolo": "Decreto Dipartimentale n. 181 del 7 dicembre 2026",
+   "abstract": "E' approvato il contratto n. 38 del 02.12.2026, stipulato con la CORRIDI S.r.l. - relativo alla Trattativa Diretta n. 6961452, avente ad oggetto \"la fornitura di n. 32 sedute operative, n. 10 sedute direzionali e n. 20 sedute ospiti per le esigenze del Ministero dell'Istruzione…",
+   "data": "2026-12-11",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "8ec827828af4",
+   "raccolto": "2026-12-11",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dipartimentale-n-180-del-7-dicembre-2026",
+   "titolo": "Decreto Dipartimentale n. 180 del 7 dicembre 2026",
+   "abstract": "E' approvato il contratto n. 41 del 02.12.2026, stipulato con la PRIMA S.R.LS., relativo alla Trattativa Diretta n. 6956222, avente ad oggetto il \"Servizio di facchinaggio e smaltimento arredi, nonché il lavaggio di tendaggi e articoli di tappezzeria presso la sede del Ministero…",
+   "data": "2026-12-11",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "7a7007683c3e",
+   "raccolto": "2026-12-11",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/d-d-g-n-2865-del-10-dicembre-2026",
+   "titolo": "D.D.G. n. 2865 del 10 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-11",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "789a24f0d917",
+   "raccolto": "2026-12-11",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/d-d-g-n-2864-del-10-dicembre-2026",
+   "titolo": "D.D.G. n. 2864 del 10 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-11",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "83f09e0b835a",
+   "raccolto": "2026-12-11",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/circolare-n-5902-del-11-dicembre-2026",
+   "titolo": "Circolare n. 5902 dell'11 dicembre 2026",
+   "abstract": "Prima edizione del Concorso nazionale \"Scegli la Strada giusta!\" - A.S. 2026/2027. Il Ministero dell'istruzione e del merito bandisce, per l'anno scolastico 2026/2027, la prima edizione del Concorso nazionale Scegli la Strada giusta!\", rivolto alle studentesse e agli studenti…",
+   "data": "2026-12-11",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "036df9e79910",
+   "raccolto": "2026-12-11",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme",
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/adolescenza-ecco-cosa-possono-fare-i-genitori-secondo-alberto-pellai-quando-un-figlio-esce-dalla-strada-maestra/",
+   "titolo": "Adolescenza, ecco cosa possono fare i genitori secondo Alberto Pellai quando un figlio esce “dalla strada maestra”",
+   "abstract": "Quando un ragazzo comincia a perdersi, il primo passo verso uno specialista possono farlo mamma e papà. È il consiglio di Alberto Pellai, psicoterapeuta dell'età evolutiva e scrittore, ospite di Geo, il programma di Rai3, in una puntata dedicata all'adolescenza. L'articolo…",
+   "data": "2026-12-11",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori"
+   ],
+   "id": "cf72d05425fe",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/accoltellamento-a-scuola-valditara-laggressore-frequentava-siti-che-incitano-alla-violenza-e-allestremismo",
+   "titolo": "Accoltellamento a scuola, Valditara: “L’aggressore frequentava siti che incitano alla violenza e all’estremismo”",
+   "abstract": "Arriva il commento del ministro dell’Istruzione e del Merito Giuseppe Valditara sull’accoltellamento avvenuto nella giornata di oggi in una scuola in provincia di Pesaro e Urbino, dove uno studente di 15 anni ha ferito con una lama un compagno di classe di 14 anni e una docente…",
+   "data": "2026-12-11",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "aggressioni studenti",
+    "Sicurezza a scuola"
+   ],
+   "id": "a97cc5c8259a",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/accoltellamento-a-scuola-15enne-ferisce-un-compagno-e-una-docente-sono-entrambi-in-ospedale",
+   "titolo": "Accoltellamento a scuola, 15enne ferisce un compagno e una docente: sono entrambi in ospedale",
+   "abstract": "Ancora uno scintillare di lame in una scuola italiana. L’ultimo caso arriva dalla provincia di Pesaro e Urbino, dove uno studente di 15 anni ha ferito un compagno di classe di 14 anni, colpendolo con un coltello. Nella colluttazione è rimasta coinvolta anche una docente, che…",
+   "data": "2026-12-11",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Studenti e genitori",
+    "violenza a scuola"
+   ],
+   "id": "06f15bdc8240",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.orizzontescuola.it/fuori-i-genitori-dalle-scuole-una-mostruosita-fantozziana-lettera/",
    "titolo": "“Fuori i genitori dalle scuole”: una mostruosità fantozziana. Lettera",
