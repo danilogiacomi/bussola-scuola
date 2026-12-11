@@ -1,38 +1,656 @@
 {
- "aggiornato": "2026-12-10T08:50:52+00:00",
+ "aggiornato": "2026-12-11T04:25:27+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-10T08:50:52+00:00",
-   "ultimo_ok": "2026-12-10T08:50:52+00:00"
+   "controllato": "2026-12-11T04:25:27+00:00",
+   "ultimo_ok": "2026-12-11T04:25:27+00:00"
   },
   "gu": {
    "esito": "ok",
-   "voci": 2,
-   "controllato": "2026-12-10T08:50:52+00:00",
-   "ultimo_ok": "2026-12-10T08:50:52+00:00"
+   "voci": 1,
+   "controllato": "2026-12-11T04:25:27+00:00",
+   "ultimo_ok": "2026-12-11T04:25:27+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-10T08:50:52+00:00",
-   "ultimo_ok": "2026-12-10T08:50:52+00:00"
+   "controllato": "2026-12-11T04:25:27+00:00",
+   "ultimo_ok": "2026-12-11T04:25:27+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 24,
-   "controllato": "2026-12-10T08:50:52+00:00",
-   "ultimo_ok": "2026-12-10T08:50:52+00:00"
+   "voci": 28,
+   "controllato": "2026-12-11T04:25:27+00:00",
+   "ultimo_ok": "2026-12-11T04:25:27+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
-   "voci": 27,
-   "controllato": "2026-12-10T08:50:52+00:00",
-   "ultimo_ok": "2026-12-10T08:50:52+00:00"
+   "voci": 30,
+   "controllato": "2026-12-11T04:25:27+00:00",
+   "ultimo_ok": "2026-12-11T04:25:27+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.orizzontescuola.it/fuori-i-genitori-dalle-scuole-una-mostruosita-fantozziana-lettera/",
+   "titolo": "“Fuori i genitori dalle scuole”: una mostruosità fantozziana. Lettera",
+   "abstract": "Inviata da Enrico Fortunato Maranzana - Voto e giudizio sono parole che ricorrono frequentemente a scuola: costituiscono il principale legame con le famiglie. L'articolo “Fuori i genitori dalle scuole”: una mostruosità fantozziana. Lettera sembra essere il primo su Orizzonte…",
+   "data": "2026-12-10",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Lettere in redazione"
+   ],
+   "id": "169c84fa8687",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/youpol-nel-registro-elettronico-la-flc-cgil-contesta-la-scuola-non-e-una-bacheca-per-privati-a-rischio-la-privacy",
+   "titolo": "YouPol nel registro elettronico, la FLC CGIL contesta: “La scuola non è una bacheca per privati. A rischio la privacy”",
+   "abstract": "La FLC CGIL contesta l’inserimento automatico di YouPol, l’app della Polizia di Stato per segnalare bullismo, spaccio e violenza domestica, nel registro elettronico ClasseViva, in uso in oltre 3.000 istituti. L’iniziativa nasce da un accordo tra Spaggiari e Polizia di Stato e…",
+   "data": "2026-12-10",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "polizia",
+    "Registro elettronico",
+    "spaggiari"
+   ],
+   "id": "063ed84d7e61",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/strategie-per-migliorare-lattenzione-in-classe-cosa-devono-sapere-i-docenti-su-come-funziona-il-cervello-degli-studenti-2",
+   "titolo": "Strategie per migliorare l’attenzione in classe, cosa devono sapere i docenti su come funziona il cervello degli studenti?",
+   "abstract": "Non basta chiedere agli studenti di stare attenti, partecipare e rispettare le regole: bisogna capire cosa succede nella loro testa quando imparare diventa difficile. Perché dietro un banco non c’è solo un alunno da gestire, ma un cervello da attivare. Clicca qui e vai al corso…",
+   "data": "2026-12-10",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Didattica"
+   ],
+   "id": "20427a429197",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/scuola-senza-riscaldamenti-gelo-in-una-primaria-i-bambini-sono-dovuti-restare-con-i-giubbotti-la-caldaia-ha-25-anni",
+   "titolo": "Scuola senza riscaldamenti, gelo in una primaria. “I bambini sono dovuti restare con i giubbotti. La caldaia? Ha 25 anni”",
+   "abstract": "Ancora un caso di riscaldamenti non funzionanti nelle scuole italiane. Accade in provincia di Venezia, dove gli alunni di una scuola elementare, riporta il Gazzettino, hanno trovato la caldaia in blocco al rientro dal ponte dell’Immacolata. “Sono entrato, ho toccato i…",
+   "data": "2026-12-10",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Studenti e genitori"
+   ],
+   "id": "f2c07f8fac6c",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/rete-im2a-un-workshop-per-docenti-sullorientamento-attraverso-le-steam/",
+   "titolo": "Rete IM2A, un workshop per docenti sull’orientamento attraverso le STEAM",
+   "abstract": "La didattica laboratoriale come strumento per riconoscere le attitudini degli studenti e accompagnarli verso una scelta consapevole del percorso di studi. L'articolo Rete IM2A, un workshop per docenti sull’orientamento attraverso le STEAM sembra essere il primo su Orizzonte…",
+   "data": "2026-12-10",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "f8739860a282",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/pn-scuola-e-competenze-2021-27-come-puo-aiutare-la-tecnica-della-scuola-il-piano",
+   "titolo": "Pn scuola e competenze 2021-27, come può aiutare la Tecnica della Scuola? Il piano",
+   "abstract": "I progetti finanziati nell’ambito del Programma Nazionale “Scuola e Competenze” 2021-2027 rappresentano un’importante opportunità per gli istituti scolastici. L’obiettivo è realizzare attività innovative, percorsi formativi e iniziative rivolte a studenti, docenti e comunità…",
+   "data": "2026-12-10",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "PON"
+   ],
+   "id": "b242d5e5918a",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/pacifico-anief-meno-alunni-non-significa-meno-docenti-ma-unoccasione-per-investire-nella-qualita/",
+   "titolo": "Pacifico (ANIEF:) “Meno alunni non significa meno docenti, ma un’occasione per investire nella qualità”",
+   "abstract": "Il ritiro della norma inserita nella legge di bilancio 2027 che prevedeva il taglio di quasi 7.000 dipendenti della scuola (4.925 docenti e 2.049 unità di personale ATA a partire dall'anno scolastico 2027/28) ha scongiurato una riduzione immediata degli organici, ma non ha…",
+   "data": "2026-12-10",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "ef0c45957733",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/maturita-2027-chi-deve-presentare-domanda-entro-il-14-dicembre",
+   "titolo": "Maturità 2027, chi deve presentare domanda entro il 14 dicembre",
+   "abstract": "Il Ministero dell’Istruzione e del Merito, con la nota prot. n. 199172 del 5 novembre 2026, ha definito i termini e le modalità di presentazione delle domande di partecipazione all’esame di maturità per l’anno scolastico 2026/2027. Candidati interni Per i candidati interni…",
+   "data": "2026-12-10",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "maturità 2027"
+   ],
+   "id": "4f5c2fe4cbf8",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "esami",
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/lupi-fuori-dalla-scuola-elementare-il-caso-a-riccione-scena-surreale-passeggiavano-per-le-strade-del-quartiere",
+   "titolo": "Lupi fuori dalla scuola elementare, il caso a Riccione: “Scena surreale, passeggiavano per le strade del quartiere”",
+   "abstract": "A dicembre, si sa, spesso fa un freddo da lupi. Meno comune è incontrare dei lupi in carne e ossa, specialmente all’ingresso di una scuola elementare, mentre gli studenti stanno andando a lezione. A riportare l’episodio, avvenuto nei giorni scorsi a Riccione, in Emilia-Romagna…",
+   "data": "2026-12-10",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "animali a scuola",
+    "Sicurezza a scuola"
+   ],
+   "id": "9b55807fd3a0",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/liceo-alberti-di-napoli-dallallagamento-allevacuazione-fino-alla-protesta-degli-studenti-e-la-ripresa-delle-lezioni-le-tappe-della-vicenda",
+   "titolo": "Liceo Alberti di Napoli, dall’allagamento all’evacuazione, fino alla protesta degli studenti e la ripresa delle lezioni: le tappe della vicenda",
+   "abstract": "Sono riprese questa mattina, 10 dicembre, le lezioni al Liceo Alberti di Napoli dopo alcuni giorni di sospensione dovuta all’allagamento di una parte dell’edificio. Cos’è successo Tutto è partito venerdì 4 dicembre quando, intorno alle 12:30 si è verificato l’allagamento del…",
+   "data": "2026-12-10",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Liceo",
+    "Napoli"
+   ],
+   "id": "71cffabdf02b",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/intelligenza-artificiale-contro-gli-sprechi-dacqua-valditara-le-sfide-del-futuro-le-professioni-del-futuro-passano-dallutilizzo-dellintelligenza-artificiale/",
+   "titolo": "Intelligenza artificiale contro gli sprechi d’acqua, Valditara: “Le sfide del futuro, le professioni del futuro passano dall’utilizzo dell’intelligenza artificiale”",
+   "abstract": "Meno sprechi d'acqua grazie all'intelligenza artificiale, e una scuola che insegni ai ragazzi a usarla anche per questo. È la strada indicata da Giuseppe Valditara davanti a una platea di studenti, a Roma, nel giorno in cui sono stati premiati i migliori video del contest Acea…",
+   "data": "2026-12-10",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Studenti"
+   ],
+   "id": "7710d6abd23a",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/gruppi-classe-come-fanno-i-docenti-a-saper-leggere-cio-che-accade-tra-i-banchi-il-metodo-lego-serious-play-3",
+   "titolo": "Gruppi classe: come fanno i docenti a saper leggere ciò che accade tra i banchi? Il metodo LEGO® Serious Play®",
+   "abstract": "Chi sono i punti di riferimento del gruppo? Ci sono studenti che restano ai margini, alleanze consolidate o tensioni che condizionano la vita quotidiana? Sono domande che ogni docente dovrebbe porsi, perché conoscere una classe significa anche saper leggere ciò che accade tra i…",
+   "data": "2026-12-10",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Classe"
+   ],
+   "id": "f7f15c4cb9b5",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/figlio-di-17-anni-attratto-dal-nazismo-galiano-risponde-a-una-madre-le-idee-che-esibiamo-con-piu-forza-sono-proprio-quelle-dietro-cui-cerchiamo-di-nascondere-le-nostre-paure/",
+   "titolo": "Figlio di 17 anni attratto dal nazismo, Galiano risponde a una madre: “Le idee che esibiamo con più forza sono proprio quelle dietro cui cerchiamo di nascondere le nostre paure”",
+   "abstract": "Una madre in pena scrive a Enrico Galiano. Il figlio di 17 anni ha cominciato a leggere testi che celebrano il nazismo, e lei vorrebbe un titolo da mettergli tra le mani per allontanarlo dall'estrema destra. Il professore e scrittore le dà un suggerimento diverso da quello che…",
+   "data": "2026-12-10",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "1a697b313244",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/esami-di-idoneita-e-istruzione-parentale-requisiti-annualita-commissioni-e-limiti-dopo-il-d-m-218-2025/",
+   "titolo": "Esami di idoneità e istruzione parentale: requisiti, annualità, commissioni e limiti dopo il D.M. 218/2025",
+   "abstract": "Quali sono le nuove regole per gli esami di idoneità? Quanti anni scolastici si possono recuperare in un’unica sessione? Quali requisiti devono possedere i candidati e quali verifiche spettano alle segreterie scolastiche? Come distinguere gli esami di idoneità dagli esami…",
+   "data": "2026-12-10",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Gestire la scuola"
+   ],
+   "id": "730e5191c1e3",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "esami"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/educazione-stradale-due-punti-in-piu-sulla-patente-per-gli-studenti-che-frequentano-con-profitto-i-corsi-extracurricolari",
+   "titolo": "Educazione stradale, due punti in più sulla patente per gli studenti che frequentano con profitto i corsi extracurricolari",
+   "abstract": "A partire dall’a.s. 2026/2027, gli studenti delle scuole secondarie di secondo grado che frequentano con profitto appositi corsi extracurricolari di educazione e sicurezza stradale potranno beneficiare dell’attribuzione di due punti aggiuntivi al momento del rilascio della…",
+   "data": "2026-12-10",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "educazione stradale"
+   ],
+   "id": "cfb60690f505",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "riforme",
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/educazione-stradale-a-scuola-corsi-di-15-ore-e-due-punti-in-piu-sulla-patente-indicazioni-operative-del-ministero-circolare/",
+   "titolo": "Educazione stradale a scuola, corsi di 15 ore e due punti in più sulla patente: indicazioni operative del Ministero. CIRCOLARE",
+   "abstract": "Con la nota n. 5868 del 9 dicembre, il Ministero dell’Istruzione e del Merito fornisce le indicazioni operative per l’attivazione dei corsi extracurricolari di educazione e sicurezza stradale nell’anno scolastico 2026/2027, in attuazione del Decreto interministeriale 5 giugno…",
+   "data": "2026-12-10",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Scuole",
+    "Studenti",
+    "educazione stradale"
+   ],
+   "id": "9740abd498c9",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "riforme",
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/educazione-al-rispetto-2-milioni-agli-usr-per-relazioni-sane-violenza-digitale-e-benessere-emotivo-le-cifre-per-regione-decreto-mim/",
+   "titolo": "Educazione al rispetto, 2 milioni agli USR per relazioni sane, violenza digitale e benessere emotivo. Le cifre per regione. Decreto MIM",
+   "abstract": "Ci sono 2 milioni di euro in arrivo per le scuole che lavorano sull'educazione al rispetto e sulla prevenzione della violenza di genere. Li ripartisce tra gli Uffici scolastici regionali un decreto del Ministero dell'Istruzione e del Merito, il n. 2650 del 18 novembre 2026…",
+   "data": "2026-12-10",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Scuole",
+    "Educazione di genere"
+   ],
+   "id": "bc7c7c2e9746",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/docenti-di-sostegno-elio-di-elio-e-le-storie-tese-troppi-non-specializzati-praticamente-mai-competenti-sullautismo-linchiesta-a-report",
+   "titolo": "Docenti di sostegno, Elio di Elio e le Storie Tese: troppi non specializzati, praticamente mai competenti sull’autismo. L’inchiesta a Report",
+   "abstract": "I docenti di sostegno non possono fare questo mestiere per ripiego: occorrono competenze specifiche per insegnare agli alunni con disabilità, che spesso gli insegnanti non possiedono. Questo il tema al centro della prossima puntata del programma di Rai3 Report, in onda domenica…",
+   "data": "2026-12-10",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Docenti di sostegno"
+   ],
+   "id": "adb0d37d5e0a",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-2805-del-1-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 2805 del 1 dicembre 2026",
+   "abstract": "Decreto di assegnazione fondi di bilancio in favore degli UU.SS.RR. di euro 3.000.000,00 - Cap. 1366 p.g. 2, E.F. 2026. Contributo in favore del potenziamento dei percorsi formativi e didattici nelle Istituzioni scolastiche in materia di educazione al rispetto, alle relazioni e…",
+   "data": "2026-12-10",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "70523ac1faa5",
+   "raccolto": "2026-12-11",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-2804-del-1-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 2804 del 1 dicembre 2026",
+   "abstract": "Decreto di assegnazione fondi di bilancio, in favore degli UUSSRR euro 4.000.000,00 Cap. 1361 p.g. 1 E.F. 2026. \"Fondo permanente per il contrasto del fenomeno del cyberbullismo\", ulteriore stanziamento previsto dall'articolo 4, commi 3 e 3bis del decreto-legge 30 settembre…",
+   "data": "2026-12-10",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "465022b56562",
+   "raccolto": "2026-12-11",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme",
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-2650-del-18-novembre-2026",
+   "titolo": "Decreto Direttoriale n. 2650 del 18 novembre 2026",
+   "abstract": "Decreto di assegnazione fondi di bilancio in favore degli UU.SS.RR. di euro 2.000.000,00 - Cap. 1366 p.g. 2, E.F. 2026. Contributo in favore del potenziamento dei percorsi formativi e didattici nelle Istituzioni scolastiche in materia di educazione al rispetto, alle relazioni e…",
+   "data": "2026-12-10",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "8eef6f5a991e",
+   "raccolto": "2026-12-11",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/competenze-non-cognitive-motivazione-empatia-e-perseveranza-per-il-successo-scolastico-e-il-contrasto-alla-dispersione/",
+   "titolo": "Competenze non cognitive: motivazione, empatia e perseveranza per il successo scolastico e il contrasto alla dispersione",
+   "abstract": "Il successo formativo degli studenti non dipende esclusivamente dalle conoscenze e dalle abilità disciplinari, ma anche dalle competenze personali, sociali ed emotive che influenzano il modo di affrontare l’apprendimento e partecipare alla vita scolastica. L'articolo Competenze…",
+   "data": "2026-12-10",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Studenti"
+   ],
+   "id": "5ea899e9183b",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/comparto-e-area-istruzione-e-ricerca-settore-scuola-pubblicazione-dei-dati-definitivi-di-adesione-allo-sciopero-dell-intera-giornata-del-4-dicembre-20",
+   "titolo": "Comparto e Area Istruzione e Ricerca - settore Scuola: pubblicazione dei dati definitivi di adesione allo sciopero dell'intera giornata del 4 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-10",
+   "fonte": "mim",
+   "tipo": "notizia",
+   "categorie": [
+    "Scuola"
+   ],
+   "id": "f02eb6c0108e",
+   "raccolto": "2026-12-11",
+   "abstract_tentato": true,
+   "sezioni": [
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/comparto-istruzione-e-ricerca-settore-scuola-sciopero-nazionale-proclamato-per-l-intera-giornata-del-18-dicembre-2026",
+   "titolo": "Comparto Istruzione e Ricerca, settore Scuola: sciopero nazionale proclamato per l'intera giornata del 18 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-10",
+   "fonte": "mim",
+   "tipo": "notizia",
+   "categorie": [
+    "Scuola"
+   ],
+   "id": "a74956ba97a5",
+   "raccolto": "2026-12-11",
+   "abstract_tentato": true,
+   "sezioni": [
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/10/26A06399/SG",
+   "titolo": "Comitato interministeriale per la programmazione economica e lo sviluppo sostenibile – Delibera 4 agosto 2026",
+   "abstract": "FSC 2014-2020. Assegnazione di risorse per il completamento dell'investimento relativo al Polo scolastico Alta Val Trebbia nel Comune di Bobbio, in provincia di Piacenza (articolo 28, comma 4, lettera b-bis), del decreto-legge 19 febbraio 2026, n. 19, convertito, con…",
+   "data": "2026-12-10",
+   "fonte": "gu",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "1564a33ef6cd",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/circolare-n-5868-del-09-dicembre-2026",
+   "titolo": "Circolare n. 5868 del 09 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-10",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "0e7ae190aeda",
+   "raccolto": "2026-12-11",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/circolare-n-5630-del-25-novembre-2026",
+   "titolo": "Circolare n. 5630 del 25 novembre 2026",
+   "abstract": "A.S. 2026/2027: Anno scolastico dedicato alla CULTURA del RISPETTO- Progetto \"Chi rispetta...vince\" Nell'ambito delle iniziative formative finalizzate alla diffusione della cultura del rispetto e dell'empatia e del contrasto ad ogni forma di violenza e discriminazione, volta a…",
+   "data": "2026-12-10",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "d45c9373851c",
+   "raccolto": "2026-12-11",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/caso-paolo-mendico-il-padre-dopo-le-indagini-sulle-docenti-e-troppo-poco-tutti-sapevano",
+   "titolo": "Caso Paolo Mendico, il padre dopo le indagini sulle docenti: “È troppo poco, tutti sapevano”",
+   "abstract": "A un anno e tre mesi dalla morte di Paolo Mendico, lo studente che l’11 settembre 2025 si è tolto la vita nel primo giorno del secondo anno di un istituto tecnologico di Santi Cosma e Damiano, l’inchiesta registra una svolta: risultano indagate la dirigente e due insegnanti, con…",
+   "data": "2026-12-10",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Bullismo"
+   ],
+   "id": "b09b7fec0137",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/bullismo-e-cyberbullismo-altri-4-milioni-di-euro-alle-scuole-attivita-finanziabili-e-assegnazione-delle-risorse-decreto/",
+   "titolo": "Bullismo e cyberbullismo, altri 4 milioni di euro alle scuole: attività finanziabili e assegnazione delle risorse. DECRETO",
+   "abstract": "Con il Decreto direttoriale n. 2804 del 1° dicembre 2026, il Ministero dell’Istruzione e del Merito assegna agli Uffici scolastici regionali ulteriori 4 milioni di euro a valere sul Fondo permanente per il contrasto del fenomeno del cyberbullismo. L'articolo Bullismo e…",
+   "data": "2026-12-10",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Scuole",
+    "bullismo",
+    "cyberbullismo"
+   ],
+   "id": "c2575ce18b98",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/avviso-n-68-del-10-dicembre-2026",
+   "titolo": "Avviso n. 68 del 10 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-10",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "634405a73feb",
+   "raccolto": "2026-12-11",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/avviso-n-67-del-10-dicembre-2026",
+   "titolo": "Avviso n. 67 del 10 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-10",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "21389a566ca4",
+   "raccolto": "2026-12-11",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/alunni-con-disabilita-essere-in-classe-non-significa-sempre-essere-inclusi/",
+   "titolo": "Alunni con disabilità, “Essere in classe non significa sempre essere inclusi”",
+   "abstract": "Condividere ogni giorno lo stesso spazio fisico non basta a garantire una reale inclusione scolastica: essere seduti nella stessa aula dei compagni, infatti, non equivale a sentirsi inclusi. Quando la differenziazione si trasforma in lavoro isolato su una scheda diversa, si…",
+   "data": "2026-12-10",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Sostegno - Disabilità"
+   ],
+   "id": "0ac9a437222f",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/abbandono-sportivo-e-dispersione-scolastica-spesso-vanno-di-pari-passo-secondo-silvia-salis-lo-sport-dovrebbe-essere-un-diritto-non-un-lusso/",
+   "titolo": "Abbandono sportivo e dispersione scolastica spesso vanno di pari passo secondo Silvia Salis: “Lo sport dovrebbe essere un diritto, non un lusso”",
+   "abstract": "L’abbandono dell’attività sportiva in età adolescenziale non riguarda soltanto la salute fisica, ma si intreccia strettamente con il benessere psicologico, la socialità e la dispersione scolastica. A richiamare l’attenzione su questa emergenza educativa e sociale è la sindaca di…",
+   "data": "2026-12-10",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "053809582c0c",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/abbandono-di-minore-e-omessa-vigilanza-quando-la-condotta-del-personale-scolastico-puo-assumere-rilevanza-penale/",
+   "titolo": "Abbandono di minore e omessa vigilanza: quando la condotta del personale scolastico può assumere rilevanza penale",
+   "abstract": "Quando l’omessa vigilanza sugli alunni può assumere rilevanza penale? In quali circostanze si configura il reato di abbandono di minore? Come comportarsi in caso di mancato ritiro dell’alunno da parte dei genitori? L'articolo Abbandono di minore e omessa vigilanza: quando la…",
+   "data": "2026-12-10",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Gestire la scuola"
+   ],
+   "id": "a03ea492bdeb",
+   "raccolto": "2026-12-11",
+   "sezioni": [
+    "riforme",
+    "studenti"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.orizzontescuola.it/semestre-filtro-medicina-oggi-il-primo-appello-per-quasi-55mila-studenti-tre-prove-da-31-domande-50-minuti-per-ciascuna-e-risultati-il-23-dicembre/",
    "titolo": "Semestre filtro Medicina, oggi il primo appello per quasi 55mila studenti: tre prove da 31 domande, 50 minuti per ciascuna e risultati il 23 dicembre",
