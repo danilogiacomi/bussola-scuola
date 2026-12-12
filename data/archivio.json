@@ -1,39 +1,324 @@
 {
- "aggiornato": "2026-12-11T21:58:45+00:00",
+ "aggiornato": "2026-12-12T20:45:09+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-11T21:58:45+00:00",
-   "ultimo_ok": "2026-12-11T21:58:45+00:00"
+   "controllato": "2026-12-12T20:45:09+00:00",
+   "ultimo_ok": "2026-12-12T20:45:09+00:00"
   },
   "gu": {
-   "esito": "errore",
-   "voci": 1,
-   "controllato": "2026-12-11T21:58:45+00:00",
-   "ultimo_ok": "2026-12-11T04:25:27+00:00",
-   "messaggio": "object has no attribute 'title'"
+   "esito": "ok",
+   "voci": 0,
+   "controllato": "2026-12-12T20:45:09+00:00",
+   "ultimo_ok": "2026-12-12T20:45:09+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-11T21:58:45+00:00",
-   "ultimo_ok": "2026-12-11T21:58:45+00:00"
+   "controllato": "2026-12-12T20:45:09+00:00",
+   "ultimo_ok": "2026-12-12T20:45:09+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 30,
-   "controllato": "2026-12-11T21:58:45+00:00",
-   "ultimo_ok": "2026-12-11T21:58:45+00:00"
+   "voci": 29,
+   "controllato": "2026-12-12T20:45:09+00:00",
+   "ultimo_ok": "2026-12-12T20:45:09+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
-   "voci": 30,
-   "controllato": "2026-12-11T21:58:45+00:00",
-   "ultimo_ok": "2026-12-11T21:58:45+00:00"
+   "voci": 28,
+   "controllato": "2026-12-12T20:45:09+00:00",
+   "ultimo_ok": "2026-12-12T20:45:09+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.orizzontescuola.it/vigilanza-sugli-alunni-con-disabilita-assistenza-individualizzata-responsabilita-concorrenti-e-gestione-delle-emergenze-sanitarie/",
+   "titolo": "Vigilanza sugli alunni con disabilità: assistenza individualizzata, responsabilità concorrenti e gestione delle emergenze sanitarie",
+   "abstract": "Quali responsabilità spettano al docente di sostegno, ai docenti curricolari e al personale ATA nella vigilanza degli alunni con disabilità? Come garantire la continuità dell’assistenza in caso di assenza del personale incaricato? Come gestire le emergenze sanitarie?…",
+   "data": "2026-12-12",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Gestire la scuola"
+   ],
+   "id": "579694bd1d9d",
+   "raccolto": "2026-12-12",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/studente-non-si-toglie-il-cappuccio-in-classe-il-prof-gli-mette-la-nota-e-il-papa-lo-aggredisce-chiesto-intervento-di-valditara",
+   "titolo": "Studente non si toglie il cappuccio in classe, il prof gli mette la nota e il papà lo aggredisce: chiesto intervento di Valditara",
+   "abstract": "Ancora violenza a scuola, ancora docenti aggrediti dai genitori. Stavolta è accaduto nel messinese, come riportato da La Sicilia. Un insegnante è stato aggredito dal padre di uno studente, a quanto sembra perché aveva inflitto una nota disciplinare al ragazzo. Il docente avrebbe…",
+   "data": "2026-12-12",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Giuseppe Valditara",
+    "violenza a scuola"
+   ],
+   "id": "e955def5dee2",
+   "raccolto": "2026-12-12",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/studente-accoltellato-il-15enne-aggressore-voleva-fare-una-strage-a-scuola-la-madre-non-chiamiamolo-ragazzo-particolare",
+   "titolo": "Studente accoltellato, il 15enne aggressore voleva fare una strage a scuola. La madre: “Non chiamiamolo ‘ragazzo particolare'”",
+   "abstract": "Ancora uno scintillare di lame in una scuola italiana. L’ultimo caso è arrivato ieri, 11 dicembre, dalla provincia di Pesaro e Urbino, dove uno studente di 15 anni ha ferito un compagno di classe di 14 anni, colpendolo con un coltello. Nella colluttazione è rimasta coinvolta…",
+   "data": "2026-12-12",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "violenza a scuola"
+   ],
+   "id": "4eff07908be6",
+   "raccolto": "2026-12-12",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/sostegno-cnddu-formazione-inclusiva-per-tutti-i-docenti-senza-ridimensionare-il-valore-della-specializzazione-valditara-intervenga-sui-percorsi-abilitanti/",
+   "titolo": "Sostegno, CNDDU: formazione inclusiva per tutti i docenti senza ridimensionare il valore della specializzazione. Valditara intervenga sui percorsi abilitanti",
+   "abstract": "Ripensare la formazione dei futuri insegnanti, rafforzare la collaborazione tra docenti curricolari e di sostegno e garantire organici adeguati alle effettive esigenze delle scuole. Sono le richieste avanzate dal Coordinamento Nazionale Docenti della disciplina dei Diritti Umani…",
+   "data": "2026-12-12",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "7271d761cb28",
+   "raccolto": "2026-12-12",
+   "sezioni": [
+    "riforme",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/sostegno-acampora-piu-insegnanti-adeguatamente-preparati-piu-i-nostri-figli-saranno-adulti-felici-in-una-scuola-di-torino-11-posti-scoperti-su-45-si-ricorre-agli-interpelli/",
+   "titolo": "Sostegno, Acampora: “Più insegnanti adeguatamente preparati, più i nostri figli saranno adulti felici”. In una scuola di Torino 11 posti scoperti su 45, si ricorre agli interpelli",
+   "abstract": "A sottolineare l'importanza del ruolo della scuola è Nico Acampora, fondatore di PizzAut e padre di un ragazzo autistico, che, durante una puntata di Report , richiama l'attenzione sulla necessità di garantire agli studenti insegnanti di sostegno adeguatamente preparati…",
+   "data": "2026-12-12",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Docenti"
+   ],
+   "id": "2f3877ef020a",
+   "raccolto": "2026-12-12",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/report-acampora-pizzaut-mio-figlio-ha-avuto-sia-pessimi-sia-preparatissimi-docenti-di-sostegno-e-allo-stato-costavano-lo-stesso-stipendio",
+   "titolo": "Report, Acampora (PizzAut): “Mio figlio ha avuto sia pessimi sia preparatissimi docenti di sostegno e allo Stato costavano lo stesso stipendio”",
+   "abstract": "I docenti di sostegno non possono fare questo mestiere per ripiego: occorrono competenze specifiche per insegnare agli alunni con disabilità, che spesso gli insegnanti non possiedono. Questo il tema al centro della prossima puntata del programma di Rai3 Report, in onda domenica…",
+   "data": "2026-12-12",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Docenti di sostegno",
+    "report"
+   ],
+   "id": "d594642623b8",
+   "raccolto": "2026-12-12",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/personale-ata-ferie-dufficio-durante-le-vacanze-di-natale-de-martino-la-sospensione-delle-lezioni-non-e-chiusura-della-scuola/",
+   "titolo": "Personale ATA, ferie d’ufficio durante le vacanze di Natale? De Martino: “La sospensione delle lezioni non è chiusura della scuola”",
+   "abstract": "A chiarirlo è stato l'avvocato Alessandro De Martino, intervenuto durante la rubrica Diritto in Cattedra di Orizzonte Scuola TV, condotta da Francesco Bunetto. L'articolo Personale ATA, ferie d’ufficio durante le vacanze di Natale? De Martino: “La sospensione delle lezioni non è…",
+   "data": "2026-12-12",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "ATA"
+   ],
+   "id": "2566de08864b",
+   "raccolto": "2026-12-12",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/natale-a-scuola-lusr-toscana-invita-gli-studenti-a-realizzare-un-presepe-per-lufficio-del-direttore-generale-una-storia-da-custodire-unoccasione-di-dialogo/",
+   "titolo": "Natale a scuola, l’USR Toscana invita gli studenti a realizzare un presepe per l’ufficio del Direttore generale: “Una storia da custodire, un’occasione di dialogo”",
+   "abstract": "Valorizzare le tradizioni natalizie come occasione di conoscenza reciproca, integrazione e dialogo tra culture diverse. È l’obiettivo dell’iniziativa “Un presepe per l’ufficio del Direttore Generale – Una storia da custodire, un’occasione di dialogo”, promossa dal direttore…",
+   "data": "2026-12-12",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Studenti"
+   ],
+   "id": "651688565906",
+   "raccolto": "2026-12-12",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/imparare-per-tutta-la-vita-novara-ce-sempre-la-possibilita-di-un-nuovo-inizio-di-ricominciare-una-nuova-scuola-finalmente-scelta-e-non-piu-subita/",
+   "titolo": "Imparare per tutta la vita, Novara: “C’è sempre la possibilità di un nuovo inizio, di ricominciare una nuova scuola, finalmente scelta e non più subita”",
+   "abstract": "L’apprendimento non si esaurisce con la conclusione del percorso scolastico o universitario, ma accompagna le persone durante tutto l’arco della vita. È il principio della lifelong education, o educazione permanente, che comprende non soltanto l’acquisizione di competenze…",
+   "data": "2026-12-12",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "85e564bcdbcd",
+   "raccolto": "2026-12-12",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/fumetto-sui-migranti-distribuito-agli-studenti-disposta-ispezione-ministeriale-scoppia-il-caso-in-una-scuola",
+   "titolo": "Fumetto sui migranti distribuito agli studenti: disposta ispezione ministeriale, scoppia il caso in una scuola",
+   "abstract": "Nuovo scontro politico che ha a che fare con una scuola, nuova ispezione ministeriale: il caso ha luogo a Piombino. Qui, in una scuola media, un fumetto sull’immigrazione è stato consegnato per un progetto educativo a un centinaio di alunni, come riporta Il Corriere della Sera…",
+   "data": "2026-12-12",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Immigrazione"
+   ],
+   "id": "83ccf0de55ec",
+   "raccolto": "2026-12-12",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/educazione-motoria-fin-dalla-scuola-dellinfanzia-emilia-romagna-investe-quasi-745mila-euro-coinvolte-oltre-730-classi-prime-della-primaria-e-fino-a-200-scuole-dellinfanzia/",
+   "titolo": "Educazione motoria fin dalla scuola dell’infanzia, Emilia-Romagna investe quasi 745mila euro: coinvolte oltre 730 classi prime della primaria e fino a 200 scuole dell’infanzia",
+   "abstract": "Prosegue per il quinto anno scolastico consecutivo il progetto “Scuola Attiva Kids per l’Emilia-Romagna inclusiva”, promosso dalla Regione in collaborazione con Sport e Salute e l’Ufficio scolastico regionale. L'articolo Educazione motoria fin dalla scuola dell’infanzia…",
+   "data": "2026-12-12",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori"
+   ],
+   "id": "240498e0a530",
+   "raccolto": "2026-12-12",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/dirigenti-scolastici-come-gestire-la-scuola-conoscere-la-normativa-non-basta-ecco-gli-strumenti-pratici",
+   "titolo": "Dirigenti scolastici: come gestire la scuola? Conoscere la normativa non basta, ecco gli strumenti pratici",
+   "abstract": "Gestire una scuola significa prendere decisioni ogni giorno, spesso in tempi rapidi, muovendosi tra norme in continua evoluzione, scadenze, responsabilità organizzative e relazioni con personale, studenti e famiglie. Per i dirigenti scolastici, ma anche per chi fa parte dello…",
+   "data": "2026-12-12",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Dirigenti"
+   ],
+   "id": "ddce5db93f6e",
+   "raccolto": "2026-12-12",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/dal-pdp-scolastico-alluniversita-diritti-a-macchia-di-leopardo-la-denuncia-dellassociazione-italiana-dislessia-e-le-testimonianze-degli-studenti/",
+   "titolo": "Dal PDP scolastico all’Università, diritti a macchia di leopardo: la denuncia dell’Associazione Italiana Dislessia e le testimonianze degli studenti",
+   "abstract": "Nonostante la Legge 170/2010 e le Linee guida del 2011, negli atenei italiani l’applicazione degli strumenti compensativi per gli studenti con DSA resta disomogenea: la presidente dell’AID Lucia Iacopini sollecita il Senato ad approvare il Disegno di legge 1508, mentre sui…",
+   "data": "2026-12-12",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Studenti",
+    "DSA"
+   ],
+   "id": "823ff69d6b79",
+   "raccolto": "2026-12-12",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/dagli-incendi-ai-rapimenti-strategia-del-terrore-per-negare-listruzione-ai-giovani",
+   "titolo": "Dagli incendi ai rapimenti: strategia del terrore per negare l’istruzione ai giovani",
+   "abstract": "C’è il caso del Mozambico, dove studenti e villaggi della provincia settentrionale di Cabo Delgado hanno subito l’assalto d’insorti legati allo Stato Islamico (oggi rete clandestina e insurrezionale, benché priva di territorio), i quali hanno distrutto scuole a centinaia. Ci…",
+   "data": "2026-12-12",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Estero",
+    "Istruzione"
+   ],
+   "id": "3d7b0fac3e9d",
+   "raccolto": "2026-12-12",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/alunna-12enne-picchiata-tirata-per-i-capelli-e-buttata-a-terra-da-tre-coetanee-fuori-da-scuola-salvata-dagli-operatori-dello-scuolabus",
+   "titolo": "Alunna 12enne picchiata, tirata per i capelli e buttata a terra da tre coetanee fuori da scuola: salvata dagli operatori dello scuolabus",
+   "abstract": "Ancora cieca violenza a scuola, con protagonisti dei giovanissimi. Una 12enne è stata picchiata brutalmente da alcune coetanee iscritte nello stesso istituto all’uscita da scuola nel modenese, mercoledì 9 dicembre, ed è finita in ospedale. L’atroce episodio L’episodio, riportato…",
+   "data": "2026-12-12",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Bullismo",
+    "violenza a scuola"
+   ],
+   "id": "1a28d35b99e5",
+   "raccolto": "2026-12-12",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.tecnicadellascuola.it/valditara-ad-atreju-no-ai-libri-che-spiegano-ai-bimbi-che-possono-essere-sia-mario-che-maria-basta-mettere-un-po-di-rossetto-o-una-gonna",
    "titolo": "Valditara ad Atreju: no ai libri che spiegano ai bimbi che possono essere sia Mario che Maria, basta mettere un po’ di rossetto o una gonna – VIDEO",
@@ -32259,25 +32544,6 @@
     "esami"
    ],
    "superiori": true,
-   "abstract_tentato": true
-  },
-  {
-   "url": "https://www.mim.gov.it/web/guest/-/xxiv-edizione-del-concorso-nazionale-i-giovani-ricordano-la-shoah-anno-scolastico-2025-2026",
-   "titolo": "Concorso “I giovani ricordano la Shoah”, iscrizioni fino al 5 dicembre",
-   "abstract": "Il Ministero dell'Istruzione e del Merito anche per quest'anno prosegue nell'impegno di promuovere e sviluppare progetti e iniziative didattiche finalizzate all'approfondimento e alla riflessione sulla Shoah, al fine di favorire la consapevolezza di quanto accaduto durante il…",
-   "data": "2025-11-06",
-   "fonte": "mim",
-   "tipo": "notizia",
-   "categorie": [
-    "Scuola"
-   ],
-   "id": "fb75c9974b1c",
-   "raccolto": "2026-11-05",
-   "sezioni": [
-    "studenti",
-    "personale"
-   ],
-   "superiori": false,
    "abstract_tentato": true
   }
  ]
