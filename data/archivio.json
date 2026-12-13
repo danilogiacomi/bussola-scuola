@@ -1,38 +1,275 @@
 {
- "aggiornato": "2026-12-12T20:45:09+00:00",
+ "aggiornato": "2026-12-13T19:57:01+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-12T20:45:09+00:00",
-   "ultimo_ok": "2026-12-12T20:45:09+00:00"
+   "controllato": "2026-12-13T19:57:01+00:00",
+   "ultimo_ok": "2026-12-13T19:57:01+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-12-12T20:45:09+00:00",
-   "ultimo_ok": "2026-12-12T20:45:09+00:00"
+   "controllato": "2026-12-13T19:57:01+00:00",
+   "ultimo_ok": "2026-12-13T19:57:01+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-12T20:45:09+00:00",
-   "ultimo_ok": "2026-12-12T20:45:09+00:00"
+   "controllato": "2026-12-13T19:57:01+00:00",
+   "ultimo_ok": "2026-12-13T19:57:01+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
    "voci": 29,
-   "controllato": "2026-12-12T20:45:09+00:00",
-   "ultimo_ok": "2026-12-12T20:45:09+00:00"
+   "controllato": "2026-12-13T19:57:01+00:00",
+   "ultimo_ok": "2026-12-13T19:57:01+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
-   "voci": 28,
-   "controllato": "2026-12-12T20:45:09+00:00",
-   "ultimo_ok": "2026-12-12T20:45:09+00:00"
+   "voci": 27,
+   "controllato": "2026-12-13T19:57:01+00:00",
+   "ultimo_ok": "2026-12-13T19:57:01+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.orizzontescuola.it/scuola-e-stress-alla-primaria-il-668-non-stacca-mai-il-777-alle-medie-soffoca-nella-burocrazia-alle-superiori-1-su-3-perde-entusiasmo/",
+   "titolo": "Scuola e stress, alla primaria il 66,8% non stacca mai, il 77,7% alle medie soffoca nella burocrazia, alle superiori 1 su 3 perde entusiasmo",
+   "abstract": "Il malessere nella scuola non è un fenomeno uniforme, ma assume caratteristiche profondamente diverse a seconda dell’età degli studenti e dell’organizzazione didattica. È quanto emerge dal Dossier Nazionale Burnout 2026 della UIL Scuola, basato su 27.862 questionari compilati da…",
+   "data": "2026-12-13",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Burnout"
+   ],
+   "id": "33411339b545",
+   "raccolto": "2026-12-13",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/personale-ata-ferie-permessi-e-malattia-quali-differenze-tra-dipendenti-di-ruolo-e-supplenti-al-30-giugno-e-31-agosto-il-punto-di-de-martino/",
+   "titolo": "Personale ATA, ferie, permessi e malattia: quali differenze tra dipendenti di ruolo e supplenti al 30 giugno e 31 agosto. Il Punto di De Martino",
+   "abstract": "A riepilogare le principali disposizioni è stato l'avvocato Alessandro De Martino, durante la rubrica Diritto in Cattedra di Orizzonte Scuola TV, condotta da Francesco Bunetto. L'articolo Personale ATA, ferie, permessi e malattia: quali differenze tra dipendenti di ruolo e…",
+   "data": "2026-12-13",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "ATA"
+   ],
+   "id": "4a10de5187cd",
+   "raccolto": "2026-12-13",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/natale-e-privacy-attenzione-a-falsi-messaggi-di-auguri-truffe-online-e-foto-dei-bambini-sui-social-i-consigli-del-garante/",
+   "titolo": "Natale e privacy, attenzione a falsi messaggi di auguri, truffe online e foto dei bambini sui social: i consigli del Garante",
+   "abstract": "In occasione delle festività natalizie, il Garante per la protezione dei dati personali fornisce una serie di raccomandazioni per tutelare la privacy e la sicurezza dei dati personali. Dai messaggi di auguri alle fotografie dei minori, dagli acquisti online alle connessioni…",
+   "data": "2026-12-13",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Natale",
+    "privacy"
+   ],
+   "id": "381f72331edb",
+   "raccolto": "2026-12-13",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/la-docente-nel-governo-meloni-uomini-forti-e-ignoranti-castellana-registrazioni-audio-armi-di-ricatto-sui-prof-perche-allora-non-si-mette-sui-social-loperato-degli-alunni",
+   "titolo": "La docente: nel Governo Meloni uomini forti e ignoranti. Castellana: registrazioni audio armi di ricatto sui prof, perché allora non mettiamo sui social l’operato degli alunni?",
+   "abstract": "Continua a creare tensioni il caso dell’audio delle parole di un docente di un istituto tecnico superiore di Andria, diffuso sui social, che lancia pesanti accuse al Governo Meloni: la prof avrebbe detto che “al Governo ci stanno uomini forti e idioti ignoranti” che oltretutto…",
+   "data": "2026-12-13",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Politica scolastica",
+    "Docenti",
+    "Governo Meloni"
+   ],
+   "id": "0ddb34dcace7",
+   "raccolto": "2026-12-13",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/dalla-penna-rossa-alla-penna-verde-perche-a-scuola-servirebbe-celebrare-i-successi/",
+   "titolo": "Dalla penna rossa alla penna verde: perché a scuola servirebbe celebrare i successi",
+   "abstract": "Nel sistema scolastico italiano la valutazione passa quasi esclusivamente attraverso la segnalazione dello sbaglio. A partire da questa osservazione, la scrittrice Aurora Dozio pone una domanda diretta che mette in discussione il metodo educativo tradizionale: \"Perché a scuola…",
+   "data": "2026-12-13",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "4b5340c3ba6d",
+   "raccolto": "2026-12-13",
+   "sezioni": [
+    "riforme",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/consegne-ai-bambini-ripetere-la-stessa-frase-a-voce-piu-alta-non-serve-lo-studio-sulle-regole-per-spiegare-le-attivita-in-classe/",
+   "titolo": "Consegne ai bambini, ripetere la stessa frase a voce più alta non serve: lo studio sulle regole per spiegare le attività in classe",
+   "abstract": "Quando i bambini non capiscono cosa devono fare, l'attività rischia di diventare caotica. Lo ricordano, citando ricerche precedenti, gli autori di uno studio pubblicato sulla rivista Learning and Instruction, convinti che dare istruzioni chiare sia una capacità da allenare…",
+   "data": "2026-12-13",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Studenti"
+   ],
+   "id": "f2bd0582ffca",
+   "raccolto": "2026-12-13",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/concorso-2027-mancano-lettere-lingue-ed-motoria-sostegno-secondaria-e-tante-altre-classi-di-concorso-a-cosa-e-servita-labilitazione-a-proprie-spese/",
+   "titolo": "Concorso 2027, mancano Lettere, Lingue, Ed. Motoria, sostegno secondaria e tante altre classi di concorso. A cosa è servita l’abilitazione (a proprie spese)?",
+   "abstract": "La riforma del reclutamento docenti rischia di incepparsi: quel meccanismo secondo il quale il candidato consegue (a proprie spese) il titolo di abilitazione o la specializzazione e supera un concorso confrontandosi con un numero di candidati che assicuri la selettività della…",
+   "data": "2026-12-13",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Diventare Insegnanti",
+    "reclutamento"
+   ],
+   "id": "c272626db461",
+   "raccolto": "2026-12-13",
+   "sezioni": [
+    "riforme",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/con-i-nuovi-programmi-si-studiera-ortografia-e-sintassi-ma-anche-lepica-e-la-bibbia-lo-assicura-la-sottosegretaria-frassinetti",
+   "titolo": "Con i nuovi programmi si studierà ortografia e sintassi, ma anche l’epica e la Bibbia: lo assicura la sottosegretaria Frassinetti",
+   "abstract": "Parlando ad Atreju, la sottosegretaria all’Istruzione Paola Frassinetti (FdI) ha esposto in estrema sintesi in che modo il Governo intende migliorare il sistema scolastico nazionale. “Con le nuove indicazioni nazionali il Governo sta attuando dei nuovi programmi a fronte de calo…",
+   "data": "2026-12-13",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Nuove Indicazioni Nazionali primo ciclo",
+    "nuove indicazioni nazionali secondo ciclo",
+    "Paola Frassinetti"
+   ],
+   "id": "c43d5a8ccf15",
+   "raccolto": "2026-12-13",
+   "sezioni": [
+    "riforme",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/come-insegnare-la-grammatica-valenziale",
+   "titolo": "Come insegnare la grammatica valenziale? Suggerimenti e materiale per docenti",
+   "abstract": "Come rendere la grammatica meno astratta e più vicina al modo in cui i bambini usano davvero la lingua? La grammatica valenziale offre una prospettiva diversa: anziché partire da regole e definizioni da memorizzare, invita gli alunni a osservare le frasi, ragionare sul ruolo del…",
+   "data": "2026-12-13",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Didattica",
+    "Grammatica valenziale"
+   ],
+   "id": "ebdc0824d6f4",
+   "raccolto": "2026-12-13",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/allegati-operativi-per-trasferimenti-mobilita-e-percorsi-scolastici-7-modelli-operativi/",
+   "titolo": "Allegati operativi per trasferimenti, mobilità e percorsi scolastici. 7 modelli operativi",
+   "abstract": "Come gestire i trasferimenti degli studenti, i cambi di indirizzo scolastico, l’inserimento degli alunni provenienti dall’estero e il rientro dalla mobilità internazionale? Quali documenti predisporre per gli esami di idoneità e l’istruzione parentale? Mettiamo a disposizione…",
+   "data": "2026-12-13",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Gestire la scuola"
+   ],
+   "id": "fc4c23d146ac",
+   "raccolto": "2026-12-13",
+   "sezioni": [
+    "esami",
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/a-scuola-una-nuova-categoria-sta-rovinando-tutto-quella-dei-genitori-sindacalisti-dei-figli-lex-ministro-fioroni-ha-incrinato-il-patto-coi-docenti",
+   "titolo": "A scuola una nuova categoria sta rovinando tutto: i genitori sindacalisti dei figli. L’ex ministro Fioroni: smontato il patto coi docenti, va ristabilito",
+   "abstract": "“La crisi della famiglia mette in crisi la scuola e si ripercuote negativamente sui giovani. Il patto educativo che lanciammo tra scuola e famiglia è importante“, quindi non bisogna farlo incrinare. A dirlo, l’11 dicembre, è stato Beppe Fioroni, ex ministro dell’Istruzione, al…",
+   "data": "2026-12-13",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Studenti e genitori",
+    "Famiglie",
+    "Genitori e figli",
+    "Genitori violenti",
+    "Giuseppe Fioroni",
+    "patto di corresponsabilità"
+   ],
+   "id": "2540b146cfdb",
+   "raccolto": "2026-12-13",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/-noisiamolescuole-in-provincia-di-parma-grazie-al-pnrr-una-nuova-scuola-nel-verde-e-campus-innovativi-per-la-formazione",
+   "titolo": "#NoiSiamoLeScuole: in provincia di Parma grazie al PNRR una nuova scuola nel verde e campus innovativi per la formazione",
+   "abstract": "Il video racconto del Ministero dell’Istruzione e del Merito questa settimana è dedicato alla Primaria “Cremonini Ongaro” di Fidenza e all’ISISS “Magnaghi Solari” di Salsomaggiore Terme, due interventi che valorizzano ambienti di qualità, sostenibilità e innovazione nella…",
+   "data": "2026-12-13",
+   "fonte": "mim",
+   "tipo": "notizia",
+   "categorie": [
+    "Comunicato"
+   ],
+   "id": "603c34ef260a",
+   "raccolto": "2026-12-13",
+   "abstract_tentato": true,
+   "sezioni": [
+    "innovazione"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.orizzontescuola.it/vigilanza-sugli-alunni-con-disabilita-assistenza-individualizzata-responsabilita-concorrenti-e-gestione-delle-emergenze-sanitarie/",
    "titolo": "Vigilanza sugli alunni con disabilità: assistenza individualizzata, responsabilità concorrenti e gestione delle emergenze sanitarie",
