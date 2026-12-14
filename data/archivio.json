@@ -1,38 +1,112 @@
 {
- "aggiornato": "2026-12-13T19:57:01+00:00",
+ "aggiornato": "2026-12-14T08:59:03+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-13T19:57:01+00:00",
-   "ultimo_ok": "2026-12-13T19:57:01+00:00"
+   "controllato": "2026-12-14T08:59:03+00:00",
+   "ultimo_ok": "2026-12-14T08:59:03+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-12-13T19:57:01+00:00",
-   "ultimo_ok": "2026-12-13T19:57:01+00:00"
+   "controllato": "2026-12-14T08:59:03+00:00",
+   "ultimo_ok": "2026-12-14T08:59:03+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-13T19:57:01+00:00",
-   "ultimo_ok": "2026-12-13T19:57:01+00:00"
+   "controllato": "2026-12-14T08:59:03+00:00",
+   "ultimo_ok": "2026-12-14T08:59:03+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 29,
-   "controllato": "2026-12-13T19:57:01+00:00",
-   "ultimo_ok": "2026-12-13T19:57:01+00:00"
+   "voci": 26,
+   "controllato": "2026-12-14T08:59:03+00:00",
+   "ultimo_ok": "2026-12-14T08:59:03+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 27,
-   "controllato": "2026-12-13T19:57:01+00:00",
-   "ultimo_ok": "2026-12-13T19:57:01+00:00"
+   "controllato": "2026-12-14T08:59:03+00:00",
+   "ultimo_ok": "2026-12-14T08:59:03+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.orizzontescuola.it/studenti-progettano-robot-sottomarini-per-ripristinare-coralli-e-praterie-di-posidonia-il-loro-docente-tra-i-50-finalisti-del-global-teacher-prize/",
+   "titolo": "Studenti progettano robot sottomarini per ripristinare coralli e praterie di Posidonia. Il loro docente tra i 50 finalisti del Global Teacher Prize",
+   "abstract": "Dalla robotica educativa alle competizioni internazionali, dalla collaborazione con le famiglie alla necessità di recuperare il riconoscimento sociale degli insegnanti. Marco Torella, docente di tecnologia all’Istituto comprensivo Frezzotti Corradini di Latina, selezionato tra i…",
+   "data": "2026-12-14",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "fe6c6c29daa8",
+   "raccolto": "2026-12-14",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/organo-di-garanzia-interno-e-regionale-composizione-competenze-ricorsi-disciplinari-e-responsabilita-del-dirigente-scolastico-alla-luce-del-dpr-134-2025-con-21-documenti-da-scaricare/",
+   "titolo": "Organo di garanzia interno e regionale: composizione, competenze, ricorsi disciplinari e responsabilità del dirigente scolastico alla luce del DPR 134/2025. Con 21 documenti da scaricare",
+   "abstract": "Come costituire l’Organo di garanzia nelle scuole secondarie di primo e secondo grado? Chi ne fa parte? Quali sono i termini per impugnare una sanzione disciplinare? Come gestire i ricorsi degli studenti e delle famiglie alla luce delle novità introdotte dal DPR 134/2025? La…",
+   "data": "2026-12-14",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Gestire la scuola"
+   ],
+   "id": "d6d4bdbdf78b",
+   "raccolto": "2026-12-14",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.indire.it/2026/12/14/indire-al-15-teacher-policy-dialogue-forum-di-addis-abeba-online-il-global-report-on-teachers-2026/",
+   "titolo": "INDIRE al 15° Teacher Policy Dialogue Forum di Addis Abeba: online il Global Report on Teachers 2026",
+   "abstract": "Dal 23 al 25 novembre si è svolto ad Addis Abeba, nella sede della Commissione dell’Unione Africana, il 15° Teacher Policy Dialogue Forum (TPDF). È il principale appuntamento di policy della International Task Force on Teachers for Education 2030 (Teacher Task Force). Il Forum è…",
+   "data": "2026-12-14",
+   "fonte": "indire",
+   "tipo": "notizia",
+   "categorie": [
+    "Indire",
+    "docenti"
+   ],
+   "id": "6d2a850519d0",
+   "raccolto": "2026-12-14",
+   "sezioni": [
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/bari-il-mim-al-salone-dello-studente-e-del-prof",
+   "titolo": "Bari, il MIM al Salone dello Studente e del Prof",
+   "abstract": "Il Ministero dell’Istruzione e del Merito parteciperà nelle giornate del 15, 16 e 17 dicembre al “Salone dello Studente e del Prof” di Bari, presso la Fiera del Levante, con uno spazio istituzionale aperto a studenti, docenti, famiglie, al mondo della scuola e all’innovazione…",
+   "data": "2026-12-14",
+   "fonte": "mim",
+   "tipo": "notizia",
+   "categorie": [
+    "Ministero"
+   ],
+   "id": "02a800570f2c",
+   "raccolto": "2026-12-14",
+   "abstract_tentato": true,
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.orizzontescuola.it/scuola-e-stress-alla-primaria-il-668-non-stacca-mai-il-777-alle-medie-soffoca-nella-burocrazia-alle-superiori-1-su-3-perde-entusiasmo/",
    "titolo": "Scuola e stress, alla primaria il 66,8% non stacca mai, il 77,7% alle medie soffoca nella burocrazia, alle superiori 1 su 3 perde entusiasmo",
