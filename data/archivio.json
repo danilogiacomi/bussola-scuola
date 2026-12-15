@@ -1,38 +1,565 @@
 {
- "aggiornato": "2026-12-14T08:59:03+00:00",
+ "aggiornato": "2026-12-15T08:40:44+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-14T08:59:03+00:00",
-   "ultimo_ok": "2026-12-14T08:59:03+00:00"
+   "controllato": "2026-12-15T08:40:44+00:00",
+   "ultimo_ok": "2026-12-15T08:40:44+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-12-14T08:59:03+00:00",
-   "ultimo_ok": "2026-12-14T08:59:03+00:00"
+   "controllato": "2026-12-15T08:40:44+00:00",
+   "ultimo_ok": "2026-12-15T08:40:44+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-14T08:59:03+00:00",
-   "ultimo_ok": "2026-12-14T08:59:03+00:00"
+   "controllato": "2026-12-15T08:40:44+00:00",
+   "ultimo_ok": "2026-12-15T08:40:44+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 26,
-   "controllato": "2026-12-14T08:59:03+00:00",
-   "ultimo_ok": "2026-12-14T08:59:03+00:00"
+   "voci": 30,
+   "controllato": "2026-12-15T08:40:44+00:00",
+   "ultimo_ok": "2026-12-15T08:40:44+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
-   "voci": 27,
-   "controllato": "2026-12-14T08:59:03+00:00",
-   "ultimo_ok": "2026-12-14T08:59:03+00:00"
+   "voci": 26,
+   "controllato": "2026-12-15T08:40:44+00:00",
+   "ultimo_ok": "2026-12-15T08:40:44+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.orizzontescuola.it/libri-di-testo-nuovi-fondi-alle-regioni-per-le-famiglie-con-redditi-bassi-21-milioni-in-piu-per-lanno-scolastico-2026-2027-decreto/",
+   "titolo": "Libri di testo, nuovi fondi alle Regioni per le famiglie con redditi bassi: 21 milioni in più per l’anno scolastico 2026/2027. Decreto",
+   "abstract": "Il ministero dell'Istruzione e del Merito assegna alle Regioni un ulteriore stanziamento di 21 milioni di euro per i libri di testo, in tutto o in parte gratuiti, degli alunni delle famiglie meno abbienti, per l'anno scolastico 2026/2027. L'articolo Libri di testo, nuovi fondi…",
+   "data": "2026-12-15",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti",
+    "libri di testo"
+   ],
+   "id": "c86dc9875258",
+   "raccolto": "2026-12-15",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/la-scuola-non-deve-soltanto-recuperare-le-insufficienze-ma-valorizzare-i-talenti-e-aiutare-gli-studenti-a-scoprire-quelli-che-ancora-non-conoscono-la-triplice-missione-secondo-rossi-doria/",
+   "titolo": "La scuola non deve soltanto recuperare le insufficienze, ma valorizzare i talenti e aiutare gli studenti a scoprire quelli che ancora non conoscono. La triplice missione secondo Rossi-Doria",
+   "abstract": "Sono le tre missioni che, secondo Marco Rossi-Doria, dovrebbero caratterizzare l'organizzazione della scuola. L'articolo La scuola non deve soltanto recuperare le insufficienze, ma valorizzare i talenti e aiutare gli studenti a scoprire quelli che ancora non conoscono. La…",
+   "data": "2026-12-15",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "cccd4077fce9",
+   "raccolto": "2026-12-15",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/iscrizioni-scolastiche-a-13-anni-non-si-puo-avere-lossessione-del-posto-di-lavoro-il-pedagogista-digennaro-open-day-come-centri-commerciali-sotto-natale-scuole-trasformate-in-bazar-logica-d/",
+   "titolo": "Iscrizioni scolastiche, a 13 anni non si può avere l’ossessione del posto di lavoro. Il pedagogista Digennaro: “Open day come centri commerciali sotto Natale, scuole trasformate in bazar”, logica da contestare. INTERVISTA",
+   "abstract": "A ridosso dell'apertura delle iscrizioni per il prossimo anno scolastico, la nota del ministro dell'Istruzione e del Merito Giuseppe Valditara alle famiglie rimette al centro il consiglio orientativo, la piattaforma Unica, la filiera \"4+2\", la ridenominazione in \"Liceo…",
+   "data": "2026-12-15",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "96d53e5d7d8f",
+   "raccolto": "2026-12-15",
+   "sezioni": [
+    "riforme",
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/filiera-tecnologico-professionale-42-validazione-dei-percorsi-iefp-prove-invalsi-rav-e-piano-di-miglioramento-nota/",
+   "titolo": "Filiera tecnologico-professionale 4+2, validazione dei percorsi IeFP: prove INVALSI, RAV e Piano di miglioramento. Nota",
+   "abstract": "La validazione consente agli studenti di accedere agli ITS Academy e di sostenere l’Esame di maturità beneficiando delle deroghe previste dalla normativa. Sistema di valutazione obbligatorio per le istituzioni formative Il decreto ministeriale n. 85 del 14 maggio 2026 ha…",
+   "data": "2026-12-15",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Scuole"
+   ],
+   "id": "17e815b29012",
+   "raccolto": "2026-12-15",
+   "sezioni": [
+    "esami",
+    "riforme",
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-2806-del-1-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 2806 del 1 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-15",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "45b9bd1bc369",
+   "raccolto": "2026-12-15",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-2795-del-30-novembre-2026",
+   "titolo": "Decreto Direttoriale n. 2795 del 30 novembre 2026",
+   "abstract": "Decreto di pagamento 30 novembre 2026, n. 2795, Cap. 1498/1_E.F. 2026, Bando di concorso, assegnazione di borse di studio in favore delle vittime del terrorismo e della criminalità organizzata, A.S. 2024/2025",
+   "data": "2026-12-15",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "2d31ffccf01c",
+   "raccolto": "2026-12-15",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme",
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/assicurazione-integrativa-di-alunni-e-personale-come-affidare-la-polizza-con-lassistenza-di-un-broker-con-6-allegati-da-scaricare/",
+   "titolo": "Assicurazione integrativa di alunni e personale: come affidare la polizza con l’assistenza di un broker. Con 6 allegati da scaricare",
+   "abstract": "L’estensione strutturale della copertura INAIL agli studenti e al personale scolastico rende superflua l’assicurazione integrativa? Come affidare il servizio di brokeraggio assicurativo? Quali atti predisporre, come calcolare il valore dell’affidamento e quali garanzie valutare…",
+   "data": "2026-12-15",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Gestire la scuola"
+   ],
+   "id": "343b534c604d",
+   "raccolto": "2026-12-15",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/youpol-sul-registro-elettronico-9-giovani-su-10-approvano-il-link-della-polizia",
+   "titolo": "YouPol sul registro elettronico, 9 giovani su 10 approvano il link della Polizia",
+   "abstract": "Il collegamento all’App antibullismo della Polizia di Stato dentro il registro ClasseViva divide il mondo della scuola. Ma tra gli studenti il verdetto è netto: secondo un sondaggio di Skuola.net su 1.196 giovani, il 92% non ci trova nulla di sbagliato. Classe Viva Spaggiari…",
+   "data": "2026-12-14",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Registro elettronico",
+    "spaggiari",
+    "youpol"
+   ],
+   "id": "0b2940b8b3b3",
+   "raccolto": "2026-12-15",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/youpol-su-classeviva-attivazione-solo-su-richiesta-delle-scuole-flc-cgil-un-primo-importante-passo",
+   "titolo": "YouPol su ClasseViva, attivazione solo su richiesta delle scuole. Flc Cgil: “Un primo importante passo”",
+   "abstract": "La Flc Cgil interviene sulla vicenda YouPol, l’app antibullismo della Polizia di Stato che non comparirà nel registro elettronico ClasseViva se la scuola non lo chiede espressamente. “Resta aperto il nodo del ruolo del MIM e serve un parere del Garante sulla tutela dei dati”…",
+   "data": "2026-12-14",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Flc Cgil",
+    "youpol"
+   ],
+   "id": "351e6a5fa1e0",
+   "raccolto": "2026-12-15",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/valditara-gli-accoltellamenti-e-il-bullismo-sono-fatti-gravi-ma-i-giornali-devono-raccontare-anche-i-ragazzi-che-si-impegnano",
+   "titolo": "Valditara: “Gli accoltellamenti e il bullismo sono fatti gravi ma i giornali devono raccontare anche i ragazzi che si impegnano”",
+   "abstract": "“I giornali devono raccontare anche i ragazzi che si impegnano, che dedicano ore a imparare come si salva una vita, che scelgono di rendersi utili agli altri. Gli accoltellamenti e il bullismo sono fatti gravi. Li contrastiamo con fermezza. Ma basta una pagina di cronaca per…",
+   "data": "2026-12-14",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Bullismo",
+    "Giuseppe Valditara"
+   ],
+   "id": "6f45201e113a",
+   "raccolto": "2026-12-15",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/valditara-ai-giornalisti-non-mettiamo-sempre-in-prima-pagina-le-brutte-notizie-non-tutti-i-nostri-ragazzi-assomigliano-a-chi-accoltella-e-a-chi-bullizza/",
+   "titolo": "Valditara ai giornalisti: “Non mettiamo sempre in prima pagina le brutte notizie. Non tutti i nostri ragazzi assomigliano a chi accoltella e a chi bullizza”",
+   "abstract": "È l’invito rivolto ai giornalisti dal ministro dell’Istruzione e del Merito, Giuseppe Valditara, durante una visita al liceo classico Gioia di Piacenza, come riferisce l’ANSA. L'articolo Valditara ai giornalisti: “Non mettiamo sempre in prima pagina le brutte notizie. Non tutti…",
+   "data": "2026-12-14",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "52654c89ba42",
+   "raccolto": "2026-12-15",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/studente-accoltellato-a-la-spezia-dal-compagno-di-scuola-chiesto-lergastolo-volevo-ucciderlo-ha-messo-sui-social-una-foto-con-la-mia-ragazza",
+   "titolo": "Studente accoltellato a La Spezia dal compagno di scuola, chiesto l’ergastolo: “Volevo ucciderlo, ha messo sui social una foto con la mia ragazza”",
+   "abstract": "Ci sono novità sul caso di Youssef Abanoub, lo studente di origini egiziane accoltellato in un istituto professionale de La Spezia a gennaio 2026: il ragazzo 18enne è morto in serata, a seguito del fendente inflitto al costato, con un coltello da cucina, da Zouhair Atif, 19…",
+   "data": "2026-12-14",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "violenza a scuola"
+   ],
+   "id": "cb315035e69b",
+   "raccolto": "2026-12-15",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/riforma-istituti-tecnici-cosa-cambia-col-decreto-scuola-incontro-al-mim-il-15-dicembre",
+   "titolo": "Riforma istituti tecnici, cosa cambia col decreto scuola? Incontro al Mim il 15 dicembre",
+   "abstract": "Riforma istituti tecnici, cosa è cambiato col Decreto Scuola? Domani, 15 dicembre, alle 16:15, si svolge al Mim un incontro sul decreto ministeriale concernente l’applicazione dell’articolo 9, comma 1 del Decreto-legge 170/2026, convertito con legge 26 novembre 2026, n. 219 (il…",
+   "data": "2026-12-14",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "riforma istituti tecnici"
+   ],
+   "id": "b792a259b250",
+   "raccolto": "2026-12-15",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/riforma-42-valditara-piace-molto-a-chi-fa-impresa-e-tra-i-giovani-bisogna-diffondere-la-passione-per-il-rischio-e-linnovazione/",
+   "titolo": "Riforma 4+2, Valditara: “piace molto a chi fa impresa”. E tra i giovani bisogna diffondere la passione per il rischio e l’innovazione",
+   "abstract": "Il modello 4+2 piace alle imprese. Ne è convinto il ministro dell'Istruzione e del Merito Giuseppe Valditara, che oggi era a Milano per una tappa del roadshow \"Connecting the Future\". L'articolo Riforma 4+2, Valditara: “piace molto a chi fa impresa”. E tra i giovani bisogna…",
+   "data": "2026-12-14",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "a9e876ca95d7",
+   "raccolto": "2026-12-15",
+   "sezioni": [
+    "riforme",
+    "innovazione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/registrazioni-in-classe-e-diffusione-sui-social-la-gilda-richiama-ai-rischi-legali-difendere-i-propri-figli-e-un-diritto-esporre-un-insegnante-alla-gogna-mediatica-non-lo-e",
+   "titolo": "Registrazioni in classe e diffusione sui social, la Gilda richiama ai rischi legali: “Difendere i propri figli è un diritto. Esporre un insegnante alla gogna mediatica non lo è”",
+   "abstract": "La vicenda del liceo di San Severo, dove la registrazione di una lezione ha dato origine a un caso mediatico, ha riportato al centro del dibattito il tema della tutela della reputazione degli insegnanti e dell’utilizzo delle registrazioni effettuate in classe. Sulla questione…",
+   "data": "2026-12-14",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "audio docente",
+    "Privacy"
+   ],
+   "id": "f10a94d8e0bd",
+   "raccolto": "2026-12-15",
+   "sezioni": [
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/recite-di-natale-attenzione-alla-diffusione-di-foto-e-video-dei-minori-anche-nelle-chat-dei-genitori-i-consigli-del-garante-privacy",
+   "titolo": "Recite di Natale, attenzione alla diffusione di foto e video dei minori anche nelle chat dei genitori: i consigli del Garante privacy",
+   "abstract": "Con l’avvicinarsi delle festività natalizie, molte scuole organizzano recite, concerti e spettacoli che vedono protagonisti bambini e ragazzi. Per genitori e nonni è naturale voler immortalare questi momenti attraverso fotografie e filmati, ma occorre prestare particolare…",
+   "data": "2026-12-14",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Recite di Natale"
+   ],
+   "id": "4067c56fd120",
+   "raccolto": "2026-12-15",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/pnrr-scuola-nuovo-avviso-da-167-milioni-per-armadietti-contenitori-modulari-e-dispositivi-per-lautonomia-degli-studenti-scadenza-22-dicembre",
+   "titolo": "PNRR Scuola, nuovo avviso da 16,7 milioni per armadietti, contenitori modulari e dispositivi per l’autonomia degli studenti: scadenza 22 dicembre",
+   "abstract": "Il Ministero dell’Istruzione e del Merito (Unità di missione PNRR) ha emanato l’Avviso pubblico prot. 298241 dell’11 dicembre 2026, in attuazione del decreto ministeriale 9 dicembre 2026, n. 242, firmato dal Direttore Generale Simona Montesarchio. La misura mette a disposizione…",
+   "data": "2026-12-14",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Dirigenti",
+    "PNRR",
+    "Scadenze 2026"
+   ],
+   "id": "e7b8cc41769a",
+   "raccolto": "2026-12-15",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.indire.it/2026/12/14/fare-storia-insieme-call-per-attivita-e-progetti-delle-scuole-alla-9a-conferenza-nazionale-aiph/",
+   "titolo": "Fare storia insieme! Call per attività e progetti delle scuole alla 9ª Conferenza Nazionale AIPH",
+   "abstract": "Sono aperte le candidature per partecipare alla sessione dedicata alle scuole nell’ambito della 9ª Conferenza Nazionale dell’Associazione Italiana di Public History (AIPH), in programma a Ravenna dall’8 all’11 giugno 2027. L’iniziativa è promossa da AIPH – Associazione Italiana…",
+   "data": "2026-12-14",
+   "fonte": "indire",
+   "tipo": "notizia",
+   "categorie": [
+    "Scuola",
+    "patrimonio"
+   ],
+   "id": "8600fc2da6ee",
+   "raccolto": "2026-12-15",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/educazione-e-sicurezza-stradale-dal-mim-un-avviso-da-35mila-euro-a-istituto-per-le-scuole-superiori-domande-entro-il-14-gennaio-2027",
+   "titolo": "Educazione e sicurezza stradale, dal MIM un avviso da 35mila euro a istituto per le scuole superiori: domande entro il 14 gennaio 2027",
+   "abstract": "Il Ministero dell’Istruzione e del Merito ha pubblicato l’avviso pubblico ufficiale per il finanziamento di progetti didattici volti a promuovere l’educazione e la sicurezza stradale nelle scuole. L’iniziativa è inserita all’interno del Programma Nazionale “PN Scuola e…",
+   "data": "2026-12-14",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Dirigenti",
+    "educazione stradale",
+    "PN 2021/2027",
+    "Scadenze 2026",
+    "sicurezza stradale"
+   ],
+   "id": "025f138c42f6",
+   "raccolto": "2026-12-15",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-90-del-3-novembre-2026",
+   "titolo": "Decreto Direttoriale n. 90 del 3 novembre 2026",
+   "abstract": "Indizione procedura di affidamento diretto per la fornitura di personal computer portatili per utilizzo professionale, ad alta portabilità. Link alla Banca dati ANAC",
+   "data": "2026-12-14",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "29ae3299043b",
+   "raccolto": "2026-12-15",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-53-del-5-novembre-2026",
+   "titolo": "Decreto Direttoriale n. 53 del 5 novembre 2026",
+   "abstract": "Autorizzazione all'affidamento diretto per la fornitura di 75 personal computer portatili Samsung Galaxy Book Pro 6. Link alla Banca dati ANAC",
+   "data": "2026-12-14",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "39ed67ee6f99",
+   "raccolto": "2026-12-15",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-1742-del-09-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 1742 del 09 dicembre 2026",
+   "abstract": "Avvio, si sensi dell'art. 50, comma 1, lett. b), d.lgs. n. 36/2023, delle procedure di acquisizione del servizio di rassegna stampa, periodo dal 01 gennaio 2027 al 31 dicembre 2027, per le sedi del Ministero dell'istruzione e del merito, sito in V.le Trastevere 76/A, Roma…",
+   "data": "2026-12-14",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "4502c1b2fcf4",
+   "raccolto": "2026-12-15",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-114-del-28-novembre-2026",
+   "titolo": "Decreto Direttoriale n. 114 del 28 novembre 2026",
+   "abstract": "Approvazione del contratto (C.I.G.: BDC9A52701) avente ad oggetto la fornitura di 75 personal computer portatili Samsung Galaxy Book Pro 6 e contestuale impegno di spesa. Link alla Banca dati ANAC",
+   "data": "2026-12-14",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "8fe3d307b1b8",
+   "raccolto": "2026-12-15",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/concorso-a-cattedra-2027-per-la-scuola-secondaria-ecco-quali-sono-gli-altri-titoli-valutabili-oltre-i-servizi-e-quelli-di-accesso",
+   "titolo": "Concorso a cattedra 2027 per la scuola secondaria: ecco quali sono gli altri titoli valutabili oltre i servizi e quelli di accesso",
+   "abstract": "Una domanda che ci viene posta da chi aspira a partecipare al concorso a cattedra per la scuola secondaria è la seguente: “Quali sono gli altri titoli valutabili oltr eil titolo di accesso e gli altri titoli?”. Altri titoli valutabili Dopo il titolo di accesos per partcipare al…",
+   "data": "2026-12-14",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Come diventare insegnante",
+    "Concorso a cattedra",
+    "tabelle valutazione titoli"
+   ],
+   "id": "1b570d4ebfc2",
+   "raccolto": "2026-12-15",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/avviso-n-37125-del-14-dicembre-2026",
+   "titolo": "Avviso n. 37125 del 14 dicembre 2026",
+   "abstract": "Apertura funzioni telematiche per la presentazione delle candidature a componente delle commissioni giudicatrici del Concorso per titoli ed esami per il personale docente della scuola secondaria, bandito con D.D.G. 10 dicembre 2026, n. 2865",
+   "data": "2026-12-14",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "ff7411fb4095",
+   "raccolto": "2026-12-15",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/avviso-n-37119-del-14-dicembre-2026",
+   "titolo": "Avviso n. 37119 del 14 dicembre 2026",
+   "abstract": "Apertura funzioni telematiche per la presentazione delle candidature a componente delle commissioni giudicatrici del Concorso per titoli ed esami per il personale docente della scuola dell'infanzia e primaria, bandito con D.D.G. 10 dicembre 2026, n. 2864",
+   "data": "2026-12-14",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "c8aac2defc11",
+   "raccolto": "2026-12-15",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/app-youpol-della-polizia-nel-registro-elettronico-solo-se-le-scuole-lo-vorranno-valditara-smorza-le-polemiche-tutela-i-ragazzi-bullizzati-qual-e-il-problema",
+   "titolo": "App YouPol della Polizia nel registro elettronico solo delle scuole che vorranno, Valditara smorza le polemiche: tutela i ragazzi bullizzati, qual è il problema?",
+   "abstract": "Ha fatto discutere l’inserimento dell’applicazione YouPol, che fa capo alla Polizia di Stato, all’interno dell’app ClasseViva, uno dei registri elettronici più utilizzati all’interno delle scuole italiane (in circa 3.000 istituti). Nelle ultime ore, da parte delle istituzioni…",
+   "data": "2026-12-14",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Bullismo a scuola",
+    "Bullismo",
+    "Giuseppe Valditara",
+    "youpol"
+   ],
+   "id": "fc38f5f1d885",
+   "raccolto": "2026-12-15",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/altro-audio-di-una-docente-contro-il-governo-valditara-condotta-che-se-accertata-denota-idoneita-allinsegnamento",
+   "titolo": "Altro audio di una docente contro il Governo, Valditara: “Condotta che, se accertata, denota inidoneità all’insegnamento”",
+   "abstract": "Continua a creare tensioni il caso dell’audio delle parole di un docente di un istituto tecnico superiore di Andria, diffuso sui social, che lancia pesanti accuse al Governo Meloni: la prof avrebbe detto che “al Governo ci stanno uomini forti e idioti ignoranti” che oltretutto…",
+   "data": "2026-12-14",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Giuseppe Valditara",
+    "Governo Meloni"
+   ],
+   "id": "ea8f2a3c0e12",
+   "raccolto": "2026-12-15",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/acri-scuole-chiuse-dopo-le-scosse-di-terremoto-il-sindaco-firma-lordinanza-anche-per-domani-stop-per-istituti-di-ogni-grado-asili-nido-e-segreterie/",
+   "titolo": "Acri, scuole chiuse dopo le scosse di terremoto: il sindaco firma l’ordinanza anche per domani. Stop per istituti di ogni grado, asili nido e segreterie",
+   "abstract": "Anche domani ad Acri, in provincia di Cosenza, gli studenti non torneranno in classe. L'articolo Acri, scuole chiuse dopo le scosse di terremoto: il sindaco firma l’ordinanza anche per domani. Stop per istituti di ogni grado, asili nido e segreterie sembra essere il primo su…",
+   "data": "2026-12-14",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "33b753f904b4",
+   "raccolto": "2026-12-15",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.orizzontescuola.it/studenti-progettano-robot-sottomarini-per-ripristinare-coralli-e-praterie-di-posidonia-il-loro-docente-tra-i-50-finalisti-del-global-teacher-prize/",
    "titolo": "Studenti progettano robot sottomarini per ripristinare coralli e praterie di Posidonia. Il loro docente tra i 50 finalisti del Global Teacher Prize",
