@@ -1,38 +1,821 @@
 {
- "aggiornato": "2026-12-15T08:40:44+00:00",
+ "aggiornato": "2026-12-16T05:03:01+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-15T08:40:44+00:00",
-   "ultimo_ok": "2026-12-15T08:40:44+00:00"
+   "controllato": "2026-12-16T05:03:01+00:00",
+   "ultimo_ok": "2026-12-16T05:03:01+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-12-15T08:40:44+00:00",
-   "ultimo_ok": "2026-12-15T08:40:44+00:00"
+   "controllato": "2026-12-16T05:03:01+00:00",
+   "ultimo_ok": "2026-12-16T05:03:01+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-15T08:40:44+00:00",
-   "ultimo_ok": "2026-12-15T08:40:44+00:00"
+   "controllato": "2026-12-16T05:03:01+00:00",
+   "ultimo_ok": "2026-12-16T05:03:01+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-12-15T08:40:44+00:00",
-   "ultimo_ok": "2026-12-15T08:40:44+00:00"
+   "controllato": "2026-12-16T05:03:01+00:00",
+   "ultimo_ok": "2026-12-16T05:03:01+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
-   "voci": 26,
-   "controllato": "2026-12-15T08:40:44+00:00",
-   "ultimo_ok": "2026-12-15T08:40:44+00:00"
+   "voci": 29,
+   "controllato": "2026-12-16T05:03:01+00:00",
+   "ultimo_ok": "2026-12-16T05:03:01+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.tecnicadellascuola.it/valditara-dora-in-poi-piu-grammatica-e-sintassi-perche-potenziando-litaliano-si-favorisce-lintegrazione-e-si-da-alle-imprese-manodopera-formata-sono-1-000-i-docenti-l2",
+   "titolo": "Valditara: d’ora in poi più grammatica e sintassi, potenziando l’italiano si favorisce anche l’integrazione e si dà alle imprese manodopera formata. Sono 1.000 i docenti L2",
+   "abstract": "“Abbiamo puntato molto sul rafforzamento della conoscenza della lingua italiana partendo da noi italiani, potenziando lo studio dell’italiano sin dalla scuola primaria con i nuovi programmi scolastici – più grammatica e più sintassi- e con il potenziamento dell’italiano per i…",
+   "data": "2026-12-16",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Giuseppe Valditara",
+    "Grammatica italiana",
+    "Integrazione alunni",
+    "Italiano L2"
+   ],
+   "id": "07ba2207c806",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/professore-conta-i-tuoi-giorni-le-minacce-di-una-12enne-e-un-14enne-al-via-indagini-loro-non-arretrano-e-il-nostro-pensiero",
+   "titolo": "“Professore, conta i tuoi giorni”, le minacce di una 12enne e un 14enne, al via indagini. Loro non arretrano: “È il nostro pensiero”",
+   "abstract": "Parole forti, quelle di due studenti, una 12enne e un 14enne di Vasto, rivolte ad un docente. Accanto al nome di quest’ultimo i due hanno scritto “count your days”, “conta i tuoi giorni”, parole che suonano come una minaccia. I riferimenti culturali dei due giovani Questa frase…",
+   "data": "2026-12-15",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "violenza a scuola"
+   ],
+   "id": "2e59ca60dfb1",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/video-bambino-bullizzato",
+   "titolo": "Video bambino bullizzato, preso a calci durante la recita di Natale. Le mamme influencer: “Dove sono le maestre? E i genitori?”",
+   "abstract": "Un concerto scolastico di Natale in Arkansas, negli Stati Uniti, si è trasformato in un caso che ha fatto il giro del mondo. Protagonista involontario è un bambino, ripreso in lacrime mentre si esibiva insieme ai compagni per la recita natalizia. Il filmato, diffuso sui social…",
+   "data": "2026-12-15",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Estero",
+    "Bullismo",
+    "Recita di Natale"
+   ],
+   "id": "b273277dd0e1",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/uto-ughi-agli-studenti-lo-strumento-piu-bello-e-la-voce-umana-studiare-uno-strumento-con-gioia-senza-forzature/",
+   "titolo": "Uto Ughi agli studenti: “Lo strumento più bello è la voce umana. Studiare uno strumento con gioia, senza forzature”",
+   "abstract": "\"Lo strumento più bello è la voce umana\". Così il maestro Uto Ughi ha risposto alle centinaia di ragazzi accorsi alla Fiera del Levante di Bari per la cerimonia inaugurale del Salone dello studente, dopo aver chiesto a sua volta alla platea quale fosse il loro strumento musicale…",
+   "data": "2026-12-15",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "2dfe53235b28",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/tristi-o-annoiati-4-ragazzi-su-10-prendono-subito-lo-smartphone-e-piu-di-uno-su-dieci-si-affida-allintelligenza-artificiale-per-le-difficolta-emotive/",
+   "titolo": "Tristi o annoiati, 4 ragazzi su 10 prendono subito lo smartphone. E più di uno su dieci si affida all’intelligenza artificiale per le difficoltà emotive",
+   "abstract": "Basta un momento di tristezza o di noia, e la mano corre al telefono. Succede, di frequente se non ogni volta, a 4 ragazzi su 10 tra gli 11 e i 16 anni. L'articolo Tristi o annoiati, 4 ragazzi su 10 prendono subito lo smartphone. E più di uno su dieci si affida all’intelligenza…",
+   "data": "2026-12-15",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Studenti"
+   ],
+   "id": "698108ab538d",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/sicurezza-stradale-il-mim-lancia-la-campagna-non-essere-il-prossimo-due-spot-su-tiktok-per-sensibilizzare-i-giovani/",
+   "titolo": "Sicurezza stradale, il MIM lancia la campagna “Non essere il prossimo”: due spot su TikTok per sensibilizzare i giovani",
+   "abstract": "Promuovere comportamenti responsabili sulla strada e sensibilizzare i giovani sui rischi legati alla circolazione stradale, con particolare attenzione all’utilizzo dello smartphone. È l’obiettivo della nuova campagna di comunicazione istituzionale “Non essere il prossimo”…",
+   "data": "2026-12-15",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti",
+    "educazione stradale"
+   ],
+   "id": "cd2aa28fc50b",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "riforme",
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/scuola-valditara-chi-aggredisce-un-docente-aggredisce-lo-stato-nessuna-tolleranza-verso-chi-usa-la-violenza-",
+   "titolo": "Scuola, Valditara: \"Chi aggredisce un docente aggredisce lo Stato. Nessuna tolleranza verso chi usa la violenza\"",
+   "abstract": "\"Chi aggredisce un docente aggredisce lo Stato\", dichiara il Ministro dell’Istruzione e del Merito, Giuseppe Valditara, in occasione della Giornata nazionale di educazione e prevenzione contro la violenza nei confronti del personale scolastico. \"Siamo e saremo sempre al fianco…",
+   "data": "2026-12-15",
+   "fonte": "mim",
+   "tipo": "notizia",
+   "categorie": [
+    "Comunicato"
+   ],
+   "id": "19bd9d1deee4",
+   "raccolto": "2026-12-16",
+   "abstract_tentato": true,
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.indire.it/2026/12/15/indire-partecipa-allultimo-tour-2026-del-salone-dello-studente-e-del-prof-di-bari/",
+   "titolo": "Salone dello Studente e del Prof, si conclude a Bari il tour del 2026 sull’orientamento post- diploma e universitario",
+   "abstract": "Dal 15 al 17 dicembre, alla Fiera del Levante di Bari, si conclude il tour 2026 del Salone dello Studente e del Prof, l’evento itinerante organizzato da Campus dedicato all’orientamento post-diploma e universitario. La manifestazione rappresenta un’occasione di incontro tra…",
+   "data": "2026-12-15",
+   "fonte": "indire",
+   "tipo": "notizia",
+   "categorie": [
+    "Indire",
+    "salone dello studente e del prof",
+    "campus",
+    "cittadinanza attiva"
+   ],
+   "id": "3073890fd9f7",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/riforma-istituti-tecnici-uil-scuola-garanzie-su-organici-e-titolarita-bene-i-primi-risultait-ma-servono-tutele-su-tutte-le-cattedre/",
+   "titolo": "Riforma istituti tecnici, UIL Scuola: “Garanzie su organici e titolarità. Bene i primi risultait, ma servono tutele su tutte le cattedre”",
+   "abstract": "Un primo passo avanti concreto grazie all'iniziativa politico-sindacale, ma la partita sulla riforma degli ex istituti tecnici — ora licei tecnologici — è tutt'altro che chiusa. È questa la linea espressa dalla Uil Scuola al termine dell'incontro odierno al Ministero…",
+   "data": "2026-12-15",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "1bdfcb966943",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "riforme",
+    "innovazione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/riforma-istituti-tecnici-anief-al-ministero-bene-il-recupero-delle-ore-nei-quadri-orari-ma-restano-nodi-cruciali-su-organici-e-risorse/",
+   "titolo": "Riforma istituti tecnici, ANIEF al Ministero: “Bene il recupero delle ore nei quadri orari, ma restano nodi cruciali su organici e risorse”",
+   "abstract": "La nuova bozza dei quadri orari per la riforma degli istituti tecnici (D.M. 29-BIS) accoglie diverse proposte avanzate da ANIEF rispetto al precedente D.M. 29, ma lascia ancora irrisolte questioni fondamentali per la salvaguardia del personale e la qualità didattica. È quanto…",
+   "data": "2026-12-15",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "c0e07bb1ac50",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/riforma-istituti-tecnici-330-ore-riassegnate-alle-materie-curricolari-invariato-il-monte-ore-settimanale-bozza-decreto/",
+   "titolo": "Riforma istituti tecnici, 330 ore riassegnate alle materie curricolari, invariato il monte ore settimanale. Nuovi quadri dal 2027-28. BOZZA Decreto",
+   "abstract": "Riduzione drastica della quota di flessibilità a disposizione delle singole scuole, rafforzamento delle materie d'indirizzo e applicazione immediata dal 2027/2028 anche per le classi che avranno già iniziato il percorso con le vecchie regole. L'articolo Riforma istituti tecnici…",
+   "data": "2026-12-15",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Scuole",
+    "Riforme"
+   ],
+   "id": "cde3f3ef2f26",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/riforma-tecnici-flc-cgil-liceizzazione-di-facciata-didattica-nel-caos-e-sicurezza-a-rischio",
+   "titolo": "Riforma Tecnici, Flc Cgil: «Liceizzazione di facciata, didattica nel caos e sicurezza a rischio»",
+   "abstract": "«Una controriforma a costo zero che trasforma gli Istituti Tecnici in “licei tecnologici” solo sulla carta, scaricando il caos organizzativo su scuole e docenti». Così la FLC CGIL boccia lo schema di decreto ministeriale sui nuovi quadri orari, arrivato a primo quadrimestre…",
+   "data": "2026-12-15",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Flc Cgil",
+    "Istituti tecnici",
+    "riforma istituti tecnici"
+   ],
+   "id": "e5b09937b14c",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "riforme",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/protocollo-dintesa-mim-maestri-del-lavoro-le-iniziative-di-testimonianza-formativa-per-il-2026-2027-nota/",
+   "titolo": "Protocollo d’intesa MIM – Maestri del Lavoro: le iniziative di Testimonianza Formativa per il 2026/2027. NOTA",
+   "abstract": "Prosegue anche per l'anno scolastico 2026/2027 la sinergia tra il mondo della scuola e quello delle professioni. Con una nota ufficiale diffusa agli Uffici scolastici regionali e alle istituzioni scolastiche del territorio nazionale, il Ministero dell’Istruzione e del Merito ha…",
+   "data": "2026-12-15",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Scuole",
+    "Studenti"
+   ],
+   "id": "298fe927c4a2",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/permessi-e-assenze-docenti-come-funzionano-la-guida-completa-con-gli-esempi",
+   "titolo": "Permessi e assenze docenti, come funzionano? La guida completa con gli esempi",
+   "abstract": "Richieste delle famiglie, dubbi sulle proprie responsabilità, decisioni da prendere in tempi rapidi: la vita scolastica mette spesso i docenti di fronte a situazioni complesse da gestire. Da questa esigenza nasce il Piano Diritti e doveri del docente, un servizio pensato per…",
+   "data": "2026-12-15",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Assenze",
+    "Permessi"
+   ],
+   "id": "2cb856bcdabf",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/nuove-indicazioni-nazionali-frassinetti-letteratura-epica-periodo-risorgimentale-e-geografia-saranno-rafforzate-e-incentivate-e-leducazione-musicale-va-potenziata-in-tutti-i-c/",
+   "titolo": "Nuove Indicazioni nazionali, Frassinetti: letteratura, epica, periodo risorgimentale e geografia “saranno rafforzate e incentivate”. E l’educazione musicale va potenziata in tutti i cicli",
+   "abstract": "Il Maestro Uto Ughi e la sottosegretaria all'Istruzione e al Merito Paola Frassinetti hanno parlato di musica a scuola nella prima giornata del Salone dello Studente e del Prof. L'articolo Nuove Indicazioni nazionali, Frassinetti: letteratura, epica, periodo risorgimentale e…",
+   "data": "2026-12-15",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Comunicati stampa"
+   ],
+   "id": "b495293ac869",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/libri-nelle-scuole-ioleggoperche-chiude-con-un-primato-in-arrivo-oltre-713mila-volumi/",
+   "titolo": "Libri nelle scuole, #ioleggoperché chiude con un primato: in arrivo oltre 713mila volumi",
+   "abstract": "Più di un libro donato ogni secondo e mezzo, per un totale che supera i 713mila nuovi volumi destinati ad arricchire le biblioteche scolastiche italiane. Si chiude con un nuovo primato l'undicesima edizione di #ioleggoperché, l'iniziativa sociale promossa dall'Associazione…",
+   "data": "2026-12-15",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Studenti"
+   ],
+   "id": "dfab6367d837",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/lezioni-e-scuole-aperte-in-estate-meno-alunni-in-classe-professione-docente-piu-attrattiva-superiori-brevi-le-idee-della-commissione-parlamentare-demografia-fanno-discutere",
+   "titolo": "Lezioni e scuole aperte in estate, meno alunni in classe, professione docente più attrattiva, superiori brevi: le idee della Commissione parlamentare Demografia fanno discutere",
+   "abstract": "Modificare il calendario scolastico, aprendo la scuola anche d’estate, ridurre il numero di alunni necessari a mantenere in vita le scuole autonome, quindi anche il numero di alunni per classe, allargare il tempo pieno, rivedere i cicli scolastici, garantire servizi educativi…",
+   "data": "2026-12-15",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "calendario scolastico",
+    "Parlamento",
+    "Riforme scolastiche"
+   ],
+   "id": "aa2b6e6aac3f",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/le-olimpiadi-della-chimica-tornano-in-italia-dopo-35-anni-nel-2028-levento-mondiale-a-messina/",
+   "titolo": "Le Olimpiadi della Chimica tornano in Italia dopo 35 anni: nel 2028 l’evento mondiale a Messina",
+   "abstract": "Dopo un'assenza lunga trentacinque anni, l'Italia torna ad ospitare le Olimpiadi Internazionali della Chimica. L'appuntamento è fissato per il 2028 a Messina, una vetrina mondiale che porterà in Sicilia circa 400 studenti provenienti da 98 Paesi. L'articolo Le Olimpiadi della…",
+   "data": "2026-12-15",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "645e9ab057b8",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/iscrizioni-scuola-2027-ecco-come-scegliere-il-ruolo-dellorientamento-tra-consiglio-orientativo-open-day-e-piattaforma-unica",
+   "titolo": "Iscrizioni scuola 2027, ecco come scegliere: il ruolo dell’orientamento tra consiglio orientativo, open day e Piattaforma Unica",
+   "abstract": "Con l’avvicinarsi del periodo delle iscrizioni scolastiche, la scelta dell’istituto superiore rappresenta uno dei passaggi più importanti nella crescita di uno studente. Troppo spesso, però, questa decisione viene presa in fretta, lasciandosi guidare dal passaparola, dalle mode…",
+   "data": "2026-12-15",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "iscrizioni 2027/2028",
+    "Open Day",
+    "Orientamento"
+   ],
+   "id": "5231a189594e",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/insulti-razzisti-e-frasi-a-sfondo-sessuale-sul-registro-elettronico-accesso-non-autorizzato-al-profilo-di-una-docente-di-tecnologia",
+   "titolo": "Insulti razzisti e frasi a sfondo sessuale sul registro elettronico: “Accesso non autorizzato al profilo di una docente di tecnologia”",
+   "abstract": "“Insulti razzisti e frasi a sfondo sessuale”. È quanto sarebbe stato inserito in un registro elettronico di una scuola secondaria di primo grado di Roma, a causa di un “accesso non autorizzato” sui profili consultabili dalle famiglie. A riferire i fatti è Tgr Lazio, secondo cui…",
+   "data": "2026-12-15",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Docenti",
+    "Studenti e genitori",
+    "Registro elettronico"
+   ],
+   "id": "f9c6156cbb54",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/inclusione-scolastica-il-muiss-chiede-di-rivedere-la-legge-219-2026-a-rischio-la-qualita-dei-percorsi-educativi",
+   "titolo": "Inclusione scolastica, il MUISS chiede di rivedere la legge 219/2026: “A rischio la qualità dei percorsi educativi”",
+   "abstract": "Il Movimento Unitario per l’Inclusione Scolastica e Sociale solleva sei criticità sul nuovo provvedimento: dal ruolo del GLO alla formazione dei docenti di sostegno, fino al tetto del 30% per gli alunni stranieri. Chiesto un confronto all’Osservatorio permanente del 18 dicembre…",
+   "data": "2026-12-15",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "docenti sostegno",
+    "inclusione"
+   ],
+   "id": "581dcd20aeef",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.indire.it/2026/12/15/indire-al-mim-per-presentare-i-dati-di-gradimento-degli-studenti-sul-modello-42/",
+   "titolo": "INDIRE al MIM per presentare i dati di gradimento degli studenti sul modello “4+2”",
+   "abstract": "Giovedì 17 dicembre 2026 a Roma presso la Sala Aldo Moro della sede del Ministero dell’Istruzione e del Merito si tiene “La filiera 4+2. Gradimento, competenze e futuro”, un incontro per fare il punto sull’andamento della riforma (entrata a regime nell’ordinamento scolastico…",
+   "data": "2026-12-15",
+   "fonte": "indire",
+   "tipo": "notizia",
+   "categorie": [
+    "Indire",
+    "its academy",
+    "modello 4+2",
+    "filiera formativa tecnologico-professionale"
+   ],
+   "id": "6dbc2095ac4d",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/educazione-finanziaria-a-scuola-valditara-prima-bisogna-formare-i-docenti-e-sul-42-sta-funzionando-i-dati-il-17-dicembre/",
+   "titolo": "Educazione finanziaria a scuola, Valditara: prima bisogna formare i docenti. E sul 4+2: “sta funzionando”, i dati il 17 dicembre",
+   "abstract": "Per insegnare ai ragazzi a muoversi tra risparmio, investimenti e rischi finanziari servono insegnanti preparati. È il messaggio del ministro dell'Istruzione e del Merito Giuseppe Valditara, intervistato da MilanoFinanza sull'educazione finanziaria e sulla riforma degli istituti…",
+   "data": "2026-12-15",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "56ee4e3ba0a9",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.indire.it/2026/12/15/educazione-alla-cittadinanza-a-scuola-in-europa-come-preparare-i-giovani-alla-vita-democratica/",
+   "titolo": "Educazione alla cittadinanza a scuola in Europa: come preparare i giovani alla vita democratica",
+   "abstract": "Come preparare i giovani a partecipare attivamente e responsabilmente alla vita democratica? Quali conoscenze e competenze vengono sviluppate a scuola? E quanto sono preparati gli insegnanti a promuovere il confronto su temi controversi e la partecipazione degli studenti? A…",
+   "data": "2026-12-15",
+   "fonte": "indire",
+   "tipo": "notizia",
+   "categorie": [
+    "Europa",
+    "eurydice"
+   ],
+   "id": "07670b3cabc5",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/disabilita-e-lavoro-perche-la-vera-inclusione-inizia-tra-i-banchi-una-scuola-che-funziona-bene-e-un-investimento-sul-futuro-della-nazione/",
+   "titolo": "Disabilità e lavoro, perché la vera inclusione inizia tra i banchi: “Una scuola che funziona bene è un investimento sul futuro della nazione”",
+   "abstract": "La puntata di Report di domenica 13 dicembre ha riacceso i riflettori sul tema dell'inclusione scolastica e lavorativa dei ragazzi con disabilità, partendo dall'esempio virtuoso di PizzAut, la realtà fondata nel 2017 da Nico Acampora, prima ancora che imprenditore, papà di un…",
+   "data": "2026-12-15",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Docenti",
+    "Genitori",
+    "Inclusione",
+    "Sostegno - Disabilità"
+   ],
+   "id": "4f696163b287",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-2796-del-30-novembre-2026",
+   "titolo": "Decreto Direttoriale n. 2796 del 30 novembre 2026",
+   "abstract": "",
+   "data": "2026-12-15",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "2f65583e1121",
+   "raccolto": "2026-12-16",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-2029-del-9-settembre-2026",
+   "titolo": "Decreto Direttoriale n. 2029 del 9 settembre 2026",
+   "abstract": "",
+   "data": "2026-12-15",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "34bc06e9f53d",
+   "raccolto": "2026-12-16",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dipartimentale-n-2841-del-9-dicembre-2026",
+   "titolo": "Decreto Dipartimentale n. 2841 del 9 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-15",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "57c8a3d10c30",
+   "raccolto": "2026-12-16",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dipartimentale-n-2840-del-9-dicembre-2026",
+   "titolo": "Decreto Dipartimentale n. 2840 del 9 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-15",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "00245ede8dec",
+   "raccolto": "2026-12-16",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dipartimentale-n-2839-del-9-dicembre-2026",
+   "titolo": "Decreto Dipartimentale n. 2839 del 9 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-15",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "84320a03f0da",
+   "raccolto": "2026-12-16",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dipartimentale-n-2838-del-9-dicembre-2026",
+   "titolo": "Decreto Dipartimentale n. 2838 del 9 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-15",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "0bc9c6571cd9",
+   "raccolto": "2026-12-16",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dipartimentale-n-2837-del-9-dicembre-2026",
+   "titolo": "Decreto Dipartimentale n. 2837 del 9 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-15",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "d06b69268e27",
+   "raccolto": "2026-12-16",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dipartimentale-n-2836-del-9-dicembre-2026",
+   "titolo": "Decreto Dipartimentale n. 2836 del 9 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-15",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "96826dff68d8",
+   "raccolto": "2026-12-16",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dipartimentale-n-2549-del-6-novembre-2026",
+   "titolo": "Decreto Dipartimentale n. 2549 del 6 novembre 2026",
+   "abstract": "",
+   "data": "2026-12-15",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "09bee020a753",
+   "raccolto": "2026-12-16",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dipartimentale-n-1020-del-1-giugno-2026",
+   "titolo": "Decreto Dipartimentale n. 1020 del 1 giugno 2026",
+   "abstract": "",
+   "data": "2026-12-15",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "57c06b309a47",
+   "raccolto": "2026-12-16",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/concorso-docenti-quando-spetta-il-punteggio-aggiuntivo-per-labilitazione-differenze-tra-percorsi-da-60-e-30-cfu-abilitazioni-conseguite-allestero-e-disposizioni-specifiche-per-gli-itp",
+   "titolo": "Concorso docenti, quando spetta il punteggio aggiuntivo per l’abilitazione: differenze tra percorsi da 60 e 30 CFU, abilitazioni conseguite all’estero e disposizioni specifiche per gli ITP",
+   "abstract": "Numerosi chiarimenti forniti dal MIM nelle FAQ relative al concorso per la scuola secondaria riguardano la valutazione delle abilitazioni all’insegnamento e, in particolare, il riconoscimento del punteggio aggiuntivo previsto dalla tabella di valutazione dei titoli. Abilitazione…",
+   "data": "2026-12-15",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "concorso docenti 2027"
+   ],
+   "id": "4c197c68f544",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/concorso-docenti-2027-scuola-secondaria-chi-accede-alla-prova-orale-come-si-svolge-il-colloquio-e-il-sistema-di-valutazione/",
+   "titolo": "Concorso docenti 2027 scuola secondaria: chi accede alla prova orale, come si svolge il colloquio e il sistema di valutazione",
+   "abstract": "La prova orale del concorso docenti 2027 per la prova secondaria segue una struttura ben delineata, indicata dall'art 7 del bando concorsuale: vediamo qui di seguito le regole su chi viene ammesso dopo lo scritto, come si svolgono le estrazioni delle domande e della traccia per…",
+   "data": "2026-12-15",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Diventare Insegnanti",
+    "Concorso secondaria"
+   ],
+   "id": "91a52bf902b7",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "esami",
+    "riforme",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/non-essere-il-prossimo",
+   "titolo": "Campagna di comunicazione sulla sicurezza stradale “Non essere il prossimo\"",
+   "abstract": "In occasione della conferenza stampa dell’11 dicembre 2026 tenutasi a Palazzo Chigi alla presenza del Ministro dell’istruzione e del merito Prof. Giuseppe Valditara è stata lanciata la campagna di comunicazione istituzionale “Non essere il prossimo” realizzata in collaborazione…",
+   "data": "2026-12-15",
+   "fonte": "mim",
+   "tipo": "notizia",
+   "categorie": [
+    "Ministero"
+   ],
+   "id": "994ec5810ad1",
+   "raccolto": "2026-12-16",
+   "abstract_tentato": true,
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/calendario-scolastico-tempo-pieno-e-cicli-da-rivedere-le-proposte-sulla-scuola-della-commissione-demografia/",
+   "titolo": "Calendario scolastico, tempo pieno e cicli da rivedere: le proposte sulla scuola della Commissione Demografia",
+   "abstract": "Un calendario scolastico diverso, per limitare quello che gli studenti perdono durante la lunga pausa estiva, e scuole adeguate a ospitare le attività anche nei mesi più caldi. L'articolo Calendario scolastico, tempo pieno e cicli da rivedere: le proposte sulla scuola della…",
+   "data": "2026-12-15",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "6e6a2a829859",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/audio-docenti-contro-il-governo-flc-cgil-puglia-colleghi-alla-gogna-mediatica-prima-dellistruttoria-il-ministro-richiami-le-regole-sulluso-dei-dispositivi-in-classe",
+   "titolo": "Audio docenti contro il Governo, Flc Cgil Puglia: “Colleghi alla gogna mediatica prima dell’istruttoria. Il Ministro richiami le regole sull’uso dei dispositivi in classe”",
+   "abstract": "Continua a creare tensioni il caso dell’audio delle parole di un docente di un istituto tecnico superiore di Andria, diffuso sui social, che lancia pesanti accuse al Governo Meloni: la prof avrebbe detto che “al Governo ci stanno uomini forti e idioti ignoranti” che oltretutto…",
+   "data": "2026-12-15",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "audio docente",
+    "Cellulari in classe",
+    "Flc Cgil"
+   ],
+   "id": "6814430f3326",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/accoltellamento-a-scuola-a-urbania-ora-i-ragazzi-chiedono-sistemi-di-sicurezza-allingresso-camminare-nei-corridoi-e-stato-pauroso",
+   "titolo": "Accoltellamento a scuola a Urbania, ora i ragazzi chiedono sistemi di sicurezza all’ingresso: “Camminare nei corridoi è stato pauroso”",
+   "abstract": "A quattro giorni di distanza dall’accoltellamento di Urbania – dove un quindicenne ha ferito un compagno nigeriano di 14 anni e una docente che aveva provato a separarli – la tensione nella scuola dove si è verificato l’episodio resta alta. E gli studenti non nascondono i lori…",
+   "data": "2026-12-15",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Docenti",
+    "Studenti e genitori",
+    "metal detector",
+    "Sicurezza a scuola"
+   ],
+   "id": "2366e087a759",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/a-scuola-ci-vorrebbe-piu-educazione-finanziaria-valditara-il-problema-e-formare-i-docenti-e-dotarli-di-testi-sui-quali-appoggiarsi",
+   "titolo": "A scuola ci vorrebbe più educazione finanziaria, Valditara: “Il problema è formare i docenti e dotarli di testi sui quali appoggiarsi”",
+   "abstract": "A scuola ci vuole più educazione finanziaria: a dirlo oggi, 15 dicembre, in una intervista a Milano Finanza, è stato il ministro dell’Istruzione e del Merito Giuseppe Valditara. “L’educazione finanziaria è uno dei pilastri delle nuove linee guida sull’educazione civica. Ma non…",
+   "data": "2026-12-15",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "educazione finanziaria",
+    "Giuseppe Valditara"
+   ],
+   "id": "f40a425119d4",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.orizzontescuola.it/libri-di-testo-nuovi-fondi-alle-regioni-per-le-famiglie-con-redditi-bassi-21-milioni-in-piu-per-lanno-scolastico-2026-2027-decreto/",
    "titolo": "Libri di testo, nuovi fondi alle Regioni per le famiglie con redditi bassi: 21 milioni in più per l’anno scolastico 2026/2027. Decreto",
@@ -33328,60 +34111,6 @@
     "personale"
    ],
    "superiori": false,
-   "abstract_tentato": true
-  },
-  {
-   "url": "https://www.mim.gov.it/web/guest/-/le-scuole-protagoniste-nella-lotta-contro-la-violenza-sulle-donne",
-   "titolo": "Pubblicata l’indagine del Ministero dell’istruzione e del merito sulle iniziative promosse dalle scuole secondarie di secondo grado per il contrasto alla violenza contro le donne e per l'educazione alle relazioni",
-   "abstract": "È stata pubblicata oggi l’indagine del Ministero dell’Istruzione e del Merito sulle iniziative promosse dalle scuole secondarie di secondo grado per il contrasto alla violenza contro le donne. L’indagine, svoltasi tra il 15 e il 29 maggio 2025, ha coinvolto le istituzioni…",
-   "data": "2025-11-10",
-   "fonte": "mim",
-   "tipo": "notizia",
-   "categorie": [
-    "Scuola"
-   ],
-   "id": "78b62e4b0a12",
-   "raccolto": "2026-11-05",
-   "sezioni": [
-    "altro"
-   ],
-   "superiori": true,
-   "abstract_tentato": true
-  },
-  {
-   "url": "https://www.mim.gov.it/web/guest/-/manifestazioni-ed-eventi-pubblici-all-interno-delle-istituzioni-scolastiche",
-   "titolo": "Manifestazioni ed eventi pubblici all'interno delle istituzioni scolastiche",
-   "abstract": "",
-   "data": "2025-11-10",
-   "fonte": "mim",
-   "tipo": "notizia",
-   "categorie": [
-    "Scuola"
-   ],
-   "id": "53dfb51a1ccf",
-   "raccolto": "2026-11-05",
-   "sezioni": [
-    "altro"
-   ],
-   "superiori": false,
-   "abstract_tentato": true
-  },
-  {
-   "url": "https://www.mim.gov.it/web/guest/-/esame-di-maturita-per-l-anno-scolastico-2025-2026-candidati-interni-ed-esterni-termini-e-modalita-di-presentazione-delle-domande-di-partecipazione",
-   "titolo": "Esame di maturità per l'anno scolastico 2025/2026. Candidati interni ed esterni: termini e modalità di presentazione delle domande di partecipazione",
-   "abstract": "Emanata la nota concernente i termini e le modalità di presentazione delle domande di partecipazione dei candidati interni ed esterni all'esame di maturità per l'anno scolastico 2025/2026.",
-   "data": "2025-11-10",
-   "fonte": "mim",
-   "tipo": "notizia",
-   "categorie": [
-    "Scuola"
-   ],
-   "id": "85806cc9fb36",
-   "raccolto": "2026-11-05",
-   "sezioni": [
-    "esami"
-   ],
-   "superiori": true,
    "abstract_tentato": true
   }
  ]
