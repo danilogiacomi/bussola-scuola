@@ -1,36 +1,35 @@
 {
- "aggiornato": "2026-12-16T15:59:10+00:00",
+ "aggiornato": "2026-12-16T23:26:20+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-16T15:59:10+00:00",
-   "ultimo_ok": "2026-12-16T15:59:10+00:00"
+   "controllato": "2026-12-16T23:26:20+00:00",
+   "ultimo_ok": "2026-12-16T23:26:20+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-12-16T15:59:10+00:00",
-   "ultimo_ok": "2026-12-16T15:59:10+00:00"
+   "controllato": "2026-12-16T23:26:20+00:00",
+   "ultimo_ok": "2026-12-16T23:26:20+00:00"
   },
   "indire": {
-   "esito": "errore",
+   "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-16T15:59:10+00:00",
-   "ultimo_ok": "2026-12-16T05:03:01+00:00",
-   "messaggio": "feed non raggiungibile (ConnectTimeout)"
+   "controllato": "2026-12-16T23:26:20+00:00",
+   "ultimo_ok": "2026-12-16T23:26:20+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 27,
-   "controllato": "2026-12-16T15:59:10+00:00",
-   "ultimo_ok": "2026-12-16T15:59:10+00:00"
+   "voci": 29,
+   "controllato": "2026-12-16T23:26:20+00:00",
+   "ultimo_ok": "2026-12-16T23:26:20+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
-   "voci": 30,
-   "controllato": "2026-12-16T15:59:10+00:00",
-   "ultimo_ok": "2026-12-16T15:59:10+00:00"
+   "voci": 29,
+   "controllato": "2026-12-16T23:26:20+00:00",
+   "ultimo_ok": "2026-12-16T23:26:20+00:00"
   }
  },
  "notizie": [
@@ -133,6 +132,42 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/social-vietati-sotto-i-15-anni-il-moige-sul-decreto-cortei-purtroppo-assenti-i-limiti-agli-algoritmi-predatori-e-le-responsabilita-economiche-delle-piattaforme/",
+   "titolo": "Social vietati sotto i 15 anni, il MOIGE sul decreto Cortei: “Purtroppo assenti i limiti agli algoritmi predatori e le responsabilità economiche delle piattaforme”",
+   "abstract": "Il MOIGE guarda con favore al decreto Cortei, ma avverte che per ora si tratta soprattutto di un annuncio. Dopo l'approvazione definitiva al Senato, l'associazione parla di un segnale politico positivo: il provvedimento porta a 15 anni l'età minima per aprire da soli un profilo…",
+   "data": "2026-12-16",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori"
+   ],
+   "id": "a5dc44012c10",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/social-vietati-sotto-i-13-anni-e-accesso-autonomo-dai-15-lo-psicologo-lavenia-bene-la-legge-ora-serve-il-patentino-digitale-a-punti/",
+   "titolo": "Social vietati sotto i 13 anni e accesso autonomo dai 15, lo psicologo Lavenia: bene la legge, ora serve il Patentino Digitale a punti",
+   "abstract": "Per Giuseppe Lavenia un compleanno non può bastare. \"Compiere quindici o sedici anni non significa, improvvisamente, essere in grado di riconoscere una manipolazione, gestire la pressione dei coetanei, difendersi da un algoritmo o comprendere le conseguenze della pubblicazione…",
+   "data": "2026-12-16",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "b1c2f2a73979",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.orizzontescuola.it/social-e-minori-bordignon-forum-famiglie-passo-storico-delle-istituzioni-ora-servono-regole-di-sistema-e-responsabilita-educativa/",
    "titolo": "Social e minori, Bordignon (Forum Famiglie): “Passo storico delle istituzioni, ora servono regole di sistema e responsabilità educativa”",
    "abstract": "\"Un grande risultato, che accogliamo con vera soddisfazione\". Così Adriano Bordignon, presidente del Forum delle Associazioni Familiari, commenta il via libera definitivo del Senato alla conversione in legge del decreto-legge n. 190/2026, soffermandosi sulle misure dedicate alla…",
@@ -147,6 +182,25 @@
    "sezioni": [
     "studenti",
     "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/smart-project-omron-2027-al-via-la-xx-edizione-del-concorso-per-studenti-e-docenti-iscrizioni-entro-il-31-gennaio/",
+   "titolo": "Smart Project Omron 2027, al via la XX edizione del concorso per studenti e docenti. Iscrizioni entro il 31 gennaio",
+   "abstract": "Il Ministero dell’Istruzione e del Merito comunica l’avvio della ventesima edizione del Trofeo “Smart Project Omron”, promosso da Omron Electronics S.p.A. per l’anno scolastico 2026/2027. L'articolo Smart Project Omron 2027, al via la XX edizione del concorso per studenti e…",
+   "data": "2026-12-16",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Studenti"
+   ],
+   "id": "c801746a91bb",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "studenti",
+    "personale"
    ],
    "superiori": false
   },
@@ -289,6 +343,63 @@
    "superiori": false
   },
   {
+   "url": "https://www.mim.gov.it/web/guest/-/made-in-mim-a-fiumicino-i-prodotti-e-le-eccellenze-enogastronomiche-delle-scuole-valditara-il-made-in-italy-nasce-a-scuola-",
+   "titolo": "Made in MIM, a Fiumicino i prodotti e le eccellenze enogastronomiche delle scuole. Valditara: “Il Made in Italy nasce a scuola”",
+   "abstract": "Si è svolto oggi, presso l’Aeroporto Leonardo da Vinci di Roma-Fiumicino, l’evento “Made in MIM – La filiera dei talenti”, dedicato ai prodotti e alle eccellenze enogastronomiche realizzate dalle studentesse e dagli studenti dei licei tecnologici e professionali a indirizzo…",
+   "data": "2026-12-16",
+   "fonte": "mim",
+   "tipo": "notizia",
+   "categorie": [
+    "Comunicato"
+   ],
+   "id": "42c7713c56c7",
+   "raccolto": "2026-12-16",
+   "abstract_tentato": true,
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/leducazione-civica-si-fa-con-le-testimonianze-degli-studenti-altrimenti-dopo-5-minuti-la-palpebra-cala-luca-valdiserri-parla-di-sicurezza-stradale-a-scuola-partendo-dal-figlio-travolto-da-u",
+   "titolo": "L’educazione civica si fa con le testimonianze degli studenti, altrimenti dopo 5 minuti la palpebra cala: Luca Valdiserri parla di sicurezza stradale a scuola partendo dal figlio travolto da un’auto a folle velocità",
+   "abstract": "A margine della presentazione a Palazzo Chigi della campagna di comunicazione “Non essere il prossimo”, ‘La Tecnica della Scuola’ ha incontrato Luca Valdiserri, il papà di Francesco, il ragazzo di 18 anni tragicamente venuto a mancare quattro anni fa lungo la via Cristoforo…",
+   "data": "2026-12-16",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "educazione stradale",
+    "Problemi e disagio giovanile",
+    "sicurezza stradale"
+   ],
+   "id": "ec73c2881c2f",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "riforme",
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/istruzione-e-universita-italia-tra-gli-ultimi-in-ue-il-4-del-pil-per-listruzione-e-solo-il-311-di-laureati-tra-i-25-e-i-34-anni/",
+   "titolo": "Istruzione e università, Italia tra gli ultimi in UE: il 4% del PIL per l’istruzione e solo il 31,1% di laureati tra i 25 e i 34 anni",
+   "abstract": "Pochi giovani laureati e poca spesa per la scuola: l'Italia resta fra gli ultimi Paesi d'Europa su entrambi i fronti. Nelle città e nei paesi, però, la quota di chi ha un titolo universitario sta crescendo quasi ovunque. L'articolo Istruzione e università, Italia tra gli ultimi…",
+   "data": "2026-12-16",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti"
+   ],
+   "id": "d79b8b46ec28",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.mim.gov.it/web/guest/-/segui-la-diretta-dalle-ore-15-00-il-ministro-valditara-all-evento-made-in-mim-la-filiera-dei-talenti-",
    "titolo": "Il Ministro Valditara all’evento “Made in MIM – La filiera dei talenti”",
    "abstract": "Oggi, mercoledì 16 dicembre, alle ore 15.00, il Ministro dell’Istruzione e del Merito, Giuseppe Valditara, interverrà all’evento “Made in MIM – La filiera dei talenti”, che si terrà presso l’Aeroporto Leonardo da Vinci di Roma-Fiumicino (Piazza T1). L’iniziativa, che vede il…",
@@ -303,6 +414,25 @@
    "abstract_tentato": true,
    "sezioni": [
     "altro"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/google-paghera-un-miliardo-di-dollari-per-aver-attivato-gemini-ai-bambini-senza-il-consenso-dei-genitori-scuole-e-famiglie-potranno-scegliere-la-ricerca-senza-chatbot/",
+   "titolo": "Google pagherà un miliardo di dollari per aver attivato Gemini ai bambini senza il consenso dei genitori: scuole e famiglie potranno scegliere la ricerca senza chatbot",
+   "abstract": "Google pagherà un miliardo di dollari per chiudere le accuse della Federal Trade Commission (FTC), l'autorità statunitense che tutela i consumatori. Secondo la FTC, l'azienda ha attivato in automatico il suo chatbot Gemini per i bambini sotto i 13 anni, senza avvisare…",
+   "data": "2026-12-16",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "c74c25b9355a",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "studenti"
    ],
    "superiori": false
   },
@@ -423,6 +553,26 @@
    "superiori": false
   },
   {
+   "url": "https://www.tecnicadellascuola.it/decreto-cortei-arriva-anche-in-italia-il-divieto-di-social-prima-dei-15-anni-ma-quando-entrera-in-vigore",
+   "titolo": "Decreto Cortei, arriva anche in Italia il divieto di social prima dei 15 anni. Ma quando entrerà in vigore?",
+   "abstract": "Il Decreto Cortei diventa Legge, pene più severe per chi trasforma un corteo in uno scontro, maggiori possibilità di arresto e più responsabilità per i genitori di minori. Il via libera è arrivato oggi, 16 dicembre, con il voto al Senato (106 sì, 62 no), dopo l’approvazione alla…",
+   "data": "2026-12-16",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Commissione Ue",
+    "minori",
+    "Social network"
+   ],
+   "id": "38f401396b51",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.orizzontescuola.it/decreto-cortei-e-legge-social-vietati-fino-a-15-anni-sui-danni-causati-da-minori-pagano-i-genitori-con-multe-fino-a-2mila-euro-giro-di-vite-su-violenza-di-piazza-e-criminalita/",
    "titolo": "Decreto Cortei è legge: social vietati fino a 15 anni, ma prima serve ok UE. Sui danni causati da minori pagano i genitori con multe fino a 2mila euro. Giro di vite su violenza di piazza e criminalità",
    "abstract": "È legge il decreto su sicurezza pubblica e contrasto alla criminalità minorile (d.l. 190/2026), ribattezzato \"decreto Cortei\". Con 106 voti favorevoli, 62 contrari e un astenuto, l’Aula del Senato ha approvato la questione di fiducia posta dal Governo sul testo già licenziato…",
@@ -433,6 +583,24 @@
     "Politica scolastica"
    ],
    "id": "de8e459f51c4",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/decreto-cortei-diventa-legge-pene-piu-severe-per-chi-commette-reati-nelle-manifestazioni-aumentano-le-responsabilita-per-i-genitori",
+   "titolo": "Decreto Cortei diventa legge, pene più severe per chi commette reati nelle manifestazioni. Aumentano le responsabilità per i genitori",
+   "abstract": "Il Decreto Cortei diventa Legge, pene più severe per chi trasforma un corteo in uno scontro, maggiori possibilità di arresto e più responsabilità per i genitori di minori. Il via libera è arrivato oggi, 16 dicembre, con il voto al Senato (106 sì, 62 no), dopo l’approvazione alla…",
+   "data": "2026-12-16",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Manifestazioni"
+   ],
+   "id": "10d17dbf39c2",
    "raccolto": "2026-12-16",
    "sezioni": [
     "studenti"
@@ -521,6 +689,27 @@
    "superiori": false
   },
   {
+   "url": "https://www.tecnicadellascuola.it/concorso-docenti-2027-scuola-secondaria-prove-previste-valutazione-dei-titoli-e-graduatoria-regionale",
+   "titolo": "Concorso docenti 2027, scuola secondaria: prove previste, valutazione dei titoli e graduatoria regionale",
+   "abstract": "Con la pubblicazione del bando ufficiale del Ministero dell’Istruzione e del Merito per il reclutamento degli insegnanti della secondaria di I e II grado, molti aspiranti si preparano ad affrontare la selezione per accedere a uno dei 6.200 posti comuni autorizzati. Anche per il…",
+   "data": "2026-12-16",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "concorso docenti 2027",
+    "Prove",
+    "valutazione titoli"
+   ],
+   "id": "8dea56fed658",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.tecnicadellascuola.it/canzoni-di-natale-per-bambini-scuola-infanzia-4",
    "titolo": "Canzoni di Natale per bambini scuola infanzia – SCARICA I TESTI",
    "abstract": "Nelle scuole italiane, il periodo natalizio coincide con la preparazione dei canti che tradizionalmente accompagnano saggi e attività di fine anno. Brani come “Bianco Natale”, “Astro del ciel”, “A Natale puoi” e classici internazionali come “So This Is Christmas” continuano a…",
@@ -598,6 +787,23 @@
    "sezioni": [
     "studenti",
     "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/bambini-zittiti-con-il-nastro-adesivo-sulla-bocca-dallassoluzione-alla-condanna-la-maestra-dovra-risarcire-6-alunni/",
+   "titolo": "Bambini zittiti con il nastro adesivo sulla bocca, dall’assoluzione alla condanna: la maestra dovrà risarcire 6 alunni",
+   "abstract": "Una maestra che chiudeva con il nastro adesivo la bocca dei suoi piccoli alunni, per tenere la classe in ordine, è stata condannata in Svezia. L'articolo Bambini zittiti con il nastro adesivo sulla bocca, dall’assoluzione alla condanna: la maestra dovrà risarcire 6 alunni sembra…",
+   "data": "2026-12-16",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "e1235d1f659f",
+   "raccolto": "2026-12-16",
+   "sezioni": [
+    "studenti"
    ],
    "superiori": false
   },
