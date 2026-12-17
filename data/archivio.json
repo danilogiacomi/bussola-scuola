@@ -1,35 +1,35 @@
 {
- "aggiornato": "2026-12-17T19:01:34+00:00",
+ "aggiornato": "2026-12-17T23:38:42+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-17T19:01:34+00:00",
-   "ultimo_ok": "2026-12-17T19:01:34+00:00"
+   "controllato": "2026-12-17T23:38:42+00:00",
+   "ultimo_ok": "2026-12-17T23:38:42+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-12-17T19:01:34+00:00",
-   "ultimo_ok": "2026-12-17T19:01:34+00:00"
+   "controllato": "2026-12-17T23:38:42+00:00",
+   "ultimo_ok": "2026-12-17T23:38:42+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-17T19:01:34+00:00",
-   "ultimo_ok": "2026-12-17T19:01:34+00:00"
+   "controllato": "2026-12-17T23:38:42+00:00",
+   "ultimo_ok": "2026-12-17T23:38:42+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 29,
-   "controllato": "2026-12-17T19:01:34+00:00",
-   "ultimo_ok": "2026-12-17T19:01:34+00:00"
+   "voci": 28,
+   "controllato": "2026-12-17T23:38:42+00:00",
+   "ultimo_ok": "2026-12-17T23:38:42+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-12-17T19:01:34+00:00",
-   "ultimo_ok": "2026-12-17T19:01:34+00:00"
+   "controllato": "2026-12-17T23:38:42+00:00",
+   "ultimo_ok": "2026-12-17T23:38:42+00:00"
   }
  },
  "notizie": [
@@ -415,6 +415,23 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/niente-scuolabus-per-gli-studenti-il-sindaco-fa-lautista-con-lambulanza-cosi-accompagniamo-i-ragazzi-a-scuola-e-risparmiamo-10mila-euro/",
+   "titolo": "Niente scuolabus per gli studenti? Il sindaco fa l’autista con l’ambulanza: “Così accompagniamo i ragazzi a scuola e risparmiamo 10mila euro”",
+   "abstract": "A Crocefieschi, comune dell'alta Valle Scrivia nell'area metropolitana di Genova, se le casse comunali non possono permettersi lo scuolabus gli alunni vanno a scuola in ambulanza, con un autista d'eccezione: il sindaco. Lo riferisce l'Ansa. L'articolo Niente scuolabus per gli…",
+   "data": "2026-12-17",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "9692711f523f",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.orizzontescuola.it/natale-a-scuola-attenzione-alle-collette-tra-genitori-gestite-dagli-insegnanti-lavvocato-evitate-di-gestire-i-soldi-personalmente/",
    "titolo": "Natale a scuola, attenzione alle collette tra genitori gestite dagli insegnanti. L’avvocato: “Evitate di gestire i soldi personalmente”",
    "abstract": "È la raccomandazione dell’avvocato Alessandro De Martino, intervenuto durante Diritto in cattedra, la rubrica di approfondimento giuridico di Orizzonte Scuola condotta da Francesco Bunetto. I rischi della gestione diretta del denaro Le raccolte informali di piccole somme…",
@@ -564,6 +581,26 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/intelligenza-artificiale-e-correzione-di-compiti-quiz-test-ed-esami-quando-lutilizzo-e-classificato-ad-alto-rischio/",
+   "titolo": "Intelligenza artificiale e correzione di compiti, quiz, test ed esami: quando l’utilizzo è classificato ad alto rischio",
+   "abstract": "Il Ministero dell'Istruzione e del Merito affronta la questione nell'Allegato tecnico al Decreto ministeriale n. 215 del 6 novembre 2026, adottato in attuazione delle Linee guida per l'introduzione dell'intelligenza artificiale nelle istituzioni scolastiche. L'articolo…",
+   "data": "2026-12-17",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Intelligenza artificiale"
+   ],
+   "id": "7d850eaf10de",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "riforme",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.orizzontescuola.it/in-emilia-romagna-aumentano-del-7-i-contributi-per-i-libri-di-testo-oltre-82-milioni-di-euro-e-copertura-totale-per-piu-di-50mila-studenti/",
    "titolo": "In Emilia-Romagna aumentano del 7% i contributi per i libri di testo: oltre 8,2 milioni di euro e copertura totale per più di 50mila studenti",
    "abstract": "Più risorse sul tavolo per alleggerire il peso dello zaino e del bilancio familiare. La Giunta regionale dell’Emilia-Romagna ha approvato il riparto dei contributi per i libri di testo destinati all’anno scolastico 2026-2027, mettendo a disposizione oltre 8,2 milioni di euro —…",
@@ -652,6 +689,25 @@
    "sezioni": [
     "studenti",
     "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/giovani-alla-guida-il-23-usa-spesso-o-sempre-lo-smartphone-in-mano-erano-il-15-un-anno-fa-e-chi-guida-dopo-alcol-o-droghe-sale-dal-6-all11-i-dati/",
+   "titolo": "Giovani alla guida, il 23% usa spesso o sempre lo smartphone in mano: erano il 15% un anno fa. E chi guida dopo alcol o droghe sale dal 6% all’11%. I dati",
+   "abstract": "Il 18% dei giovani alla guida dichiara di aver già provocato almeno un incidente per colpa propria, e un altro 34% dice di esserci andato vicino. In un anno, tra i conducenti di qualsiasi mezzo, chi guida spesso o sempre usando direttamente lo smartphone è passato dal 15% al…",
+   "data": "2026-12-17",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Studenti"
+   ],
+   "id": "e7252a123785",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "riforme",
+    "studenti"
    ],
    "superiori": false
   },
