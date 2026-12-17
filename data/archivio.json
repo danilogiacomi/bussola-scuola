@@ -1,38 +1,414 @@
 {
- "aggiornato": "2026-12-16T23:26:20+00:00",
+ "aggiornato": "2026-12-17T11:41:36+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-16T23:26:20+00:00",
-   "ultimo_ok": "2026-12-16T23:26:20+00:00"
+   "controllato": "2026-12-17T11:41:36+00:00",
+   "ultimo_ok": "2026-12-17T11:41:36+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-12-16T23:26:20+00:00",
-   "ultimo_ok": "2026-12-16T23:26:20+00:00"
+   "controllato": "2026-12-17T11:41:36+00:00",
+   "ultimo_ok": "2026-12-17T11:41:36+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-16T23:26:20+00:00",
-   "ultimo_ok": "2026-12-16T23:26:20+00:00"
+   "controllato": "2026-12-17T11:41:36+00:00",
+   "ultimo_ok": "2026-12-17T11:41:36+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 29,
-   "controllato": "2026-12-16T23:26:20+00:00",
-   "ultimo_ok": "2026-12-16T23:26:20+00:00"
+   "voci": 19,
+   "controllato": "2026-12-17T11:41:36+00:00",
+   "ultimo_ok": "2026-12-17T11:41:36+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
-   "voci": 29,
-   "controllato": "2026-12-16T23:26:20+00:00",
-   "ultimo_ok": "2026-12-16T23:26:20+00:00"
+   "voci": 28,
+   "controllato": "2026-12-17T11:41:36+00:00",
+   "ultimo_ok": "2026-12-17T11:41:36+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.tecnicadellascuola.it/violenza-sui-docenti-luca-abete-ai-genitori-quella-che-imparano-i-figli-e-la-lezione-sbagliata",
+   "titolo": "Violenza sui docenti, Luca Abete ai genitori: “Quella che imparano i figli è la lezione sbagliata”",
+   "abstract": "Dalle aggressioni fisiche agli insulti nelle chat di classe: in occasione della Giornata nazionale di educazione e prevenzione contro la violenza nei confronti del personale scolastico, Luca Abete ha dedicato un video a un fenomeno che chiama in causa anche le famiglie…",
+   "data": "2026-12-17",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "docenti aggrediti",
+    "Genitori e figli",
+    "luca abete"
+   ],
+   "id": "23f75f520823",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/vacanze-di-natale-lultima-campanella-suona-il-23-o-il-24-dicembre-le-date-di-tutte-le-regioni-e-il-giorno-del-rientro-in-classe/",
+   "titolo": "Vacanze di Natale, l’ultima campanella suona il 22 o il 23 dicembre? Le date di tutte le regioni e il giorno del rientro in classe",
+   "abstract": "Mancano pochi giorni e per milioni di studenti arriva la pausa più attesa dell'anno. Le vacanze di Natale 2026 non cominciano però per tutti nello stesso giorno: secondo i calendari scolastici regionali, in gran parte d'Italia le lezioni si fermano mercoledì 23 dicembre, mentre…",
+   "data": "2026-12-17",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Scuole",
+    "Studenti",
+    "calendario scolastico"
+   ],
+   "id": "e153c6ede057",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/spese-scolastiche-nella-precompilata-mensa-scuolabus-e-pre-e-post-scuola-comunicati-dagli-enti-locali-facoltativo-per-il-2026-obbligatorio-dal-2027/",
+   "titolo": "Spese scolastiche nella precompilata, mensa, scuolabus e pre e post scuola comunicati dagli enti locali. Facoltativo per il 2026, obbligatorio dal 2027",
+   "abstract": "Mensa, trasporto scolastico, pre e post scuola: queste spese stanno per entrare nella dichiarazione dei redditi precompilata. A comunicarle all'Agenzia delle entrate saranno gli enti locali, come Comuni e Province. L'articolo Spese scolastiche nella precompilata, mensa…",
+   "data": "2026-12-17",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Scuole",
+    "mense scolastiche",
+    "privacy"
+   ],
+   "id": "f8bcaa065142",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/segui-la-diretta-dalle-ore-10-00-la-filiera-4-2-gradimento-competenze-e-futuro-oggi-l-evento-al-mim-con-il-ministro-valditara",
+   "titolo": "Segui la diretta dalle ore 10.00 - “La filiera 4+2. Gradimento, competenze e futuro”. Oggi l’evento al MIM con il Ministro Valditara",
+   "abstract": "Oggi, giovedì 17 dicembre, alle ore 10.00, il Ministro dell’Istruzione e del Merito, Giuseppe Valditara, interverrà all’evento “La filiera 4+2. Gradimento, competenze e futuro”, dedicato alla presentazione delle evidenze scientifiche, dei risultati e delle prospettive di…",
+   "data": "2026-12-17",
+   "fonte": "mim",
+   "tipo": "notizia",
+   "categorie": [
+    "Notizia"
+   ],
+   "id": "7499dac6c155",
+   "raccolto": "2026-12-17",
+   "abstract_tentato": true,
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/roma-al-liceo-arriva-la-reggente-mentre-gli-ispettori-indagano-sul-preside-avrebbe-spinto-per-sanzioni-severe-dopo-loccupazione",
+   "titolo": "Roma, al liceo arriva la reggente mentre gli ispettori indagano sul preside: avrebbe spinto per sanzioni severe dopo l’occupazione",
+   "abstract": "Cambio temporaneo al vertice di un liceo di Roma. Da mercoledì 16 dicembre la scuola è affidata a una preside reggente, che sostituisce per un periodo non ancora definito il dirigente titolare. Quest’ultimo, secondo quanto riportato da Repubblica, avrebbe preso alcuni giorni di…",
+   "data": "2026-12-17",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Dirigenti",
+    "reggenze",
+    "sanzioni"
+   ],
+   "id": "aa80ba95d80e",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/riforma-istituti-tecnici-quadri-orari-classi-di-concorso-e-criticita-speciale-con-basili-gilda-live-venerdi-18-dicembre-alle-1600/",
+   "titolo": "Riforma istituti tecnici: quadri orari, classi di concorso e criticità. SPECIALE con Basili (Gilda) LIVE Venerdì 18 dicembre alle 16:00",
+   "abstract": "Martedì 15 dicembre è stato presentato il decreto ministeriale sull'ordinamento dei percorsi di istruzione tecnica, destinato a essere sottoposto al parere del CSPI. Il provvedimento sostituisce il D.M. 29/2026 sui quadri orari e il D.M. 71/2026 sulle classi di concorso…",
+   "data": "2026-12-17",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Chiedilo a Lalla"
+   ],
+   "id": "62ea4103f713",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/recite-natalizie-fotografie-e-video-a-scuola-cosa-possono-fare-i-genitori-e-quali-disposizioni-deve-adottare-il-dirigente-scolastico-con-14-documenti-da-scaricare/",
+   "titolo": "Recite natalizie, fotografie e video a scuola: cosa possono fare i genitori e quali disposizioni deve adottare il dirigente scolastico. Con 14 documenti da scaricare",
+   "abstract": "I genitori possono fotografare e filmare i bambini durante le recite natalizie? È possibile condividere le immagini sui social network o nelle chat di classe? Il dirigente scolastico può vietare le riprese? Quali responsabilità assume la scuola quando pubblica fotografie e video…",
+   "data": "2026-12-17",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Gestire la scuola"
+   ],
+   "id": "9ba52393489e",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/mancata-predisposizione-del-pei-scuola-paritaria-condannata-a-restituire-oltre-10mila-euro-delle-rette-pagate",
+   "titolo": "Mancata predisposizione del PEI, scuola paritaria condannata a restituire oltre 10mila euro delle rette pagate",
+   "abstract": "La mancata predisposizione del Piano educativo individualizzato (PEI) e l’inadeguata assegnazione delle ore di sostegno possono comportare la responsabilità contrattuale della scuola paritaria, con conseguente obbligo di restituzione delle rette scolastiche e delle quote di…",
+   "data": "2026-12-17",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "PEI",
+    "Tar"
+   ],
+   "id": "2077e61c1207",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/in-emilia-romagna-aumentano-del-7-i-contributi-per-i-libri-di-testo-oltre-82-milioni-di-euro-e-copertura-totale-per-piu-di-50mila-studenti/",
+   "titolo": "In Emilia-Romagna aumentano del 7% i contributi per i libri di testo: oltre 8,2 milioni di euro e copertura totale per più di 50mila studenti",
+   "abstract": "Più risorse sul tavolo per alleggerire il peso dello zaino e del bilancio familiare. La Giunta regionale dell’Emilia-Romagna ha approvato il riparto dei contributi per i libri di testo destinati all’anno scolastico 2026-2027, mettendo a disposizione oltre 8,2 milioni di euro —…",
+   "data": "2026-12-17",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "f65742256dca",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.indire.it/2026/12/17/il-piano-estate-come-leva-per-le-competenze-non-cognitive-il-racconto-di-due-scuole/",
+   "titolo": "Il Piano Estate come leva per le competenze non cognitive: il racconto di due scuole",
+   "abstract": "Martedì 12 gennaio alle ore 15:00 il gruppo di lavoro INDIRE per il ‘PN Scuola e Competenze’ organizza un webinar dedicato alla progettazione integrata degli avvisi del Piano Estate per esplorare in che modo le attività proposte abbiano sostenuto la costruzione di esperienze di…",
+   "data": "2026-12-17",
+   "fonte": "indire",
+   "tipo": "notizia",
+   "categorie": [
+    "Indire",
+    "PN Scuola e Competenze 21 – 27"
+   ],
+   "id": "b1a75c30b287",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/il-liceo-di-partinico-come-luogo-di-incontro-cultura-e-futuro-che-celebra-il-merito-e-accoglie-le-nuove-generazioni/",
+   "titolo": "Il Liceo di PARTINICO come luogo di incontro, cultura e futuro, che celebra il merito e accoglie le nuove generazioni",
+   "abstract": "Ci sono pomeriggi nei quali una scuola riesce a raccontare, forse meglio che attraverso qualsiasi documento programmatico, la propria identità più autentica: una comunità che accoglie, educa, accompagna, valorizza e, soprattutto, sa guardare al futuro senza smarrire la…",
+   "data": "2026-12-17",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "4a3557fc138b",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/i-90-anni-di-papa-francesco-il-pontefice-che-amava-la-scuola-il-messsaggio-ai-docenti-amate-di-piu-gli-studenti-difficili",
+   "titolo": "I 90 anni di papa Francesco, il pontefice che amava la scuola. Il messaggio ai docenti: “Amate di più gli studenti difficili”",
+   "abstract": "Avrebbe compiuto novant’anni oggi Papa Francesco, 266esimo pontefice della Chiesa cattolica, in carica dal 13 marzo 2013 fino alla morte, avvenuta il 21 aprile 2025. Figura amata e riconosciuta in tutto il mondo, anche oltre i confini religiosi e culturali della fede cattolica…",
+   "data": "2026-12-17",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Papa Francesco"
+   ],
+   "id": "014a553b96cd",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/filiera-42-prove-invalsi-2025-26-studenti-con-punteggi-piu-alti-in-italiano-e-matematica-rispetto-a-quelli-di-scuole-simili-non-aderenti-ricci-risultati-decisamente-positivi/",
+   "titolo": "Filiera 4+2, prove INVALSI 2025/26: studenti con punteggi più alti in italiano e matematica rispetto a quelli di scuole simili non aderenti. Ricci: risultati “decisamente positivi”",
+   "abstract": "Gli studenti della filiera 4+2 ottengono risultati migliori, in italiano e in matematica, rispetto ai compagni di scuole con caratteristiche simili che non fanno parte della filiera. Negli istituti tecnici, in italiano, la differenza supera i quattro punti. L'articolo Filiera…",
+   "data": "2026-12-17",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Studenti"
+   ],
+   "id": "0c1204081a49",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "esami",
+    "riforme",
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/filiera-42-valditara-soddisfacente-per-l89-degli-alunni-piu-dei-licei-ds-e-docenti-coraggiosi-finalmente-si-fa-formazione-concreta",
+   "titolo": "Filiera 4+2, Valditara: soddisfacente per l’89% degli alunni, più dei licei. Ds e docenti coraggiosi, finalmente si fa formazione concreta",
+   "abstract": "Oggi, giovedì 17 dicembre, alle ore 10.00, il Ministro dell’Istruzione e del Merito, Giuseppe Valditara, interviene all’evento “La filiera 4+2. Gradimento, competenze e futuro”, dedicato alla presentazione delle evidenze scientifiche, dei risultati e delle prospettive di…",
+   "data": "2026-12-17",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "4+2",
+    "Giuseppe Valditara"
+   ],
+   "id": "0167208f0cf7",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/filiera-42-valditara-alle-prove-invalsi-nei-tecnici-435-punti-in-italiano-e-253-in-matematica-nei-professionali-337-e-373-qui-ce-futuro/",
+   "titolo": "Filiera 4+2, Valditara: alle prove INVALSI nei tecnici +4,35 punti in italiano e +2,53 in matematica, nei professionali +3,37 e +3,73. “Qui c’è futuro”",
+   "abstract": "Sono quasi 22 mila gli studenti iscritti alla filiera 4+2, e quest'anno tante altre scuole hanno aderito, in tutte le regioni. L'articolo Filiera 4+2, Valditara: alle prove INVALSI nei tecnici +4,35 punti in italiano e +2,53 in matematica, nei professionali +3,37 e +3,73. “Qui…",
+   "data": "2026-12-17",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Studenti"
+   ],
+   "id": "cb07c8e39847",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "esami",
+    "riforme",
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-interministeriale-n-239-del-3-dicembre-2026",
+   "titolo": "Decreto Interministeriale n. 239 del 3 dicembre 2026",
+   "abstract": "Decreto interministeriale del Ministro dell'istruzione e del merito, di concerto con il Ministro della cultura e con il Ministro dell'università e della ricerca, del 3 dicembre 2026, n. 239, recante \"Piano delle arti 2026-2028, ai sensi dell'articolo 5, comma 1, del decreto…",
+   "data": "2026-12-17",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "615ac5d82e98",
+   "raccolto": "2026-12-17",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/avviso-n-38274-del-17-dicembre-2026",
+   "titolo": "Avviso n. 38274 del 17 dicembre 2026",
+   "abstract": "Concorsi ordinari personale docente - Apertura funzioni per la presentazione telematica delle istanze di scioglimento della riserva.",
+   "data": "2026-12-17",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "2e9d12b705bb",
+   "raccolto": "2026-12-17",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/anzio-occupate-gran-parte-delle-scuole-superiori-gli-studenti-chiedono-fondi-per-ledilizia",
+   "titolo": "Anzio, occupate gran parte delle scuole superiori: gli studenti chiedono fondi per l’edilizia",
+   "abstract": "Ad Anzio la protesta studentesca coinvolge la maggior parte delle scuole superiori. Nel corso di questa settimana ragazze e ragazzi hanno occupato diversi istituti per denunciare lo stato fatiscente degli edifici scolastici. La mobilitazione ha il pieno sostegno della Rete degli…",
+   "data": "2026-12-17",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Occupazione",
+    "Rete degli studenti medi"
+   ],
+   "id": "bab8dd3b3330",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/ansia-scolastica-quando-non-e-piu-una-normale-preoccupazione-i-segnali-che-genitori-e-insegnanti-devono-osservare/",
+   "titolo": "Ansia scolastica, quando non è più una normale preoccupazione? I segnali che genitori e insegnanti devono osservare",
+   "abstract": "Ne ha parlato Elisabetta Rita Pasqualetto, psicologa e psicoterapeuta , esperta di disagio psicologico, adolescenza e relazioni familiari, durante Scuola in ascolto , il format di Orizzonte Scuola dedicato al benessere psicologico nell'ambiente scolastico, condotto da Francesco…",
+   "data": "2026-12-17",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori"
+   ],
+   "id": "830c70cc41cb",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/addio-grembiule-in-classe-arriva-la-divisa-con-felpa-e-polo-ma-le-famiglie-fanno-ricorso-il-tar-da-ragione-alla-scuola-perche-abbatte-le-differenze-e-non-svuota-il-portafogli/",
+   "titolo": "Addio grembiule, in classe arriva la divisa con felpa e polo, ma le famiglie fanno ricorso: il TAR dà ragione alla scuola perché “abbatte le differenze e non svuota il portafogli”",
+   "abstract": "Addio grembiule, si va in classe in felpa grigia e polo bianca. Dopo quattro anni di carte bollate, il Tribunale amministrativo regionale per le Marche ha respinto il ricorso di un gruppo di genitori contro l’introduzione della divisa scolastica in un istituto comprensivo della…",
+   "data": "2026-12-17",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Sentenze"
+   ],
+   "id": "ff93183c79e3",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.orizzontescuola.it/made-in-mim-la-filiera-dei-talenti-le-eccellenze-enogastronomiche-delle-scuole-italiane-in-vetrina-allaeroporto-di-fiumicino/",
    "titolo": "“Made in MIM – La filiera dei talenti”, le eccellenze enogastronomiche delle scuole italiane in vetrina all’aeroporto di Fiumicino",
