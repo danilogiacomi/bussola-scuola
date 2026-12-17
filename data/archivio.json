@@ -1,38 +1,97 @@
 {
- "aggiornato": "2026-12-17T11:41:36+00:00",
+ "aggiornato": "2026-12-17T19:01:34+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-17T11:41:36+00:00",
-   "ultimo_ok": "2026-12-17T11:41:36+00:00"
+   "controllato": "2026-12-17T19:01:34+00:00",
+   "ultimo_ok": "2026-12-17T19:01:34+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-12-17T11:41:36+00:00",
-   "ultimo_ok": "2026-12-17T11:41:36+00:00"
+   "controllato": "2026-12-17T19:01:34+00:00",
+   "ultimo_ok": "2026-12-17T19:01:34+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-17T11:41:36+00:00",
-   "ultimo_ok": "2026-12-17T11:41:36+00:00"
+   "controllato": "2026-12-17T19:01:34+00:00",
+   "ultimo_ok": "2026-12-17T19:01:34+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 19,
-   "controllato": "2026-12-17T11:41:36+00:00",
-   "ultimo_ok": "2026-12-17T11:41:36+00:00"
+   "voci": 29,
+   "controllato": "2026-12-17T19:01:34+00:00",
+   "ultimo_ok": "2026-12-17T19:01:34+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
-   "voci": 28,
-   "controllato": "2026-12-17T11:41:36+00:00",
-   "ultimo_ok": "2026-12-17T11:41:36+00:00"
+   "voci": 30,
+   "controllato": "2026-12-17T19:01:34+00:00",
+   "ultimo_ok": "2026-12-17T19:01:34+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.tecnicadellascuola.it/il-grande-gatsby-in-dono-a-7-000-studenti-e-il-progetto-del-salone-internazionale-del-libro-di-torino",
+   "titolo": "“Il grande Gatsby” in dono a 7.000 studenti: è il progetto del Salone Internazionale del Libro di Torino",
+   "abstract": "Sarà “Il grande Gatsby” di Francis Scott Fitzgerald il libro di “Un libro tante scuole” 2027, il progetto nazionale di lettura condivisa del Salone Internazionale del Libro di Torino. Giunta alla settima edizione, l’iniziativa porterà il romanzo in dono a 7.000 studenti di tutta…",
+   "data": "2026-12-17",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "salone del libro"
+   ],
+   "id": "1ea0ff9f11f4",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/aura-e-la-parola-giovanile-del-2026-significa-fascino-e-carisma-seguono-flexare-e-malessere/",
+   "titolo": "“Aura” è la parola giovanile del 2026: significa fascino e carisma. Seguono “flexare” e “malessere”",
+   "abstract": "Dopo “chill”, vincitrice nel 2025, è “aura” la parola giovanile del 2026. A decretarlo è la seconda edizione dell’iniziativa ideata dal linguista Massimo Arcangeli, realizzata in collaborazione con l’Accademia della Crusca e con le case editrici Zanichelli e Mondadori Edu…",
+   "data": "2026-12-17",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "7d0311bbc377",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/voto-studenti-docenti-e-ata-fuori-sede-2027-domanda-entro-il-31-dicembre-modello-e-circolare-con-le-istruzioni/",
+   "titolo": "Voto studenti, docenti e ATA fuori sede 2027: domanda entro il 31 dicembre. Modello e circolare con le istruzioni",
+   "abstract": "Scade il 31 dicembre il termine per presentare la domanda di iscrizione nell’elenco degli elettori fuori sede per gli studenti e i lavoratori, compresi docenti e ATA, che già si trovano nelle condizioni previste dalla legge. L'articolo Voto studenti, docenti e ATA fuori sede…",
+   "data": "2026-12-17",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "ATA",
+    "Docenti",
+    "Studenti",
+    "elezioni"
+   ],
+   "id": "2a2909f8a9d2",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.tecnicadellascuola.it/violenza-sui-docenti-luca-abete-ai-genitori-quella-che-imparano-i-figli-e-la-lezione-sbagliata",
    "titolo": "Violenza sui docenti, Luca Abete ai genitori: “Quella che imparano i figli è la lezione sbagliata”",
@@ -68,6 +127,82 @@
     "calendario scolastico"
    ],
    "id": "e153c6ede057",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/tetto-stranieri-come-insegnare-in-una-classe-con-livelli-di-italiano-diversi-il-progetto-erasmus-teach-with-purpose-e-il-backward-design",
+   "titolo": "Tetto stranieri: come insegnare in una classe con livelli di italiano diversi? Il progetto Erasmus+ Teach with Purpose! e il Backward Design",
+   "abstract": "Mentre il dibattito sulla scuola italiana si concentra sul tetto del 30% di alunni stranieri per classe, misura rilanciata dal ministro dell’Istruzione e del Merito Giuseppe Valditara con il Decreto Scuola diventato legge a fine novembre, nelle aule si pone quotidianamente il…",
+   "data": "2026-12-17",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "erasmus +"
+   ],
+   "id": "d7599c3a44b3",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/stop-al-grembiule-via-libera-alla-divisa-con-polo-e-felpa-della-scuola-il-tar-conferma-la-legittimita-dellabbigliamento-distituto-alla-primaria",
+   "titolo": "Stop al grembiule, via libera alla divisa con polo e felpa della scuola: il TAR conferma la legittimità dell’abbigliamento d’istituto alla primaria",
+   "abstract": "Il Tribunale Amministrativo Regionale per le Marche, con sentenza n. 1311 del 2 novembre 2026, ha respinto il ricorso presentato da un gruppo di venti genitori contro l’introduzione dell’obbligo della divisa scolastica alla scuola primaria. La sentenza della Sezione Prima ha…",
+   "data": "2026-12-17",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Divisa",
+    "Grembiule",
+    "Tar"
+   ],
+   "id": "2c91b1367ec8",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/spray-al-peperoncino-a-scuola-nuovo-caso-in-un-istituto-lombardo-quindici-persone-intossicate-la-meta-sono-studenti",
+   "titolo": "Spray al peperoncino a scuola, nuovo caso in un istituto lombardo: quindici persone intossicate, la metà sono studenti",
+   "abstract": "Ancora un caso di spay al peperoncino a scuola. L’episodio, riferisce Il Giorno, è avvenuto questa mattina in un istituto di Monza. “Una quindicina di persone, la metà studenti di 13 e 14 anni e il resto insegnanti e personale scolastico, sono rimasti lievemente intossicati…",
+   "data": "2026-12-17",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "evacuazione",
+    "Spray urticante"
+   ],
+   "id": "d5a8cb7073d6",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/spray-al-peperoncino-a-scuola-intossicate-una-quindicina-di-persone-meta-sono-studenti-di-13-e-14-anni/",
+   "titolo": "Spray al peperoncino a scuola, intossicate una quindicina di persone: metà sono studenti di 13 e 14 anni",
+   "abstract": "Quasi tutti se la sono cavata senza bisogno di andare in ospedale. Questa mattina, 17 dicembre, una quindicina di persone sono rimaste intossicate in una scuola della provincia di Monza e Brianza, dove qualcuno ha spruzzato dello spray al peperoncino. L'articolo Spray al…",
+   "data": "2026-12-17",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "fbff3511bbce",
    "raccolto": "2026-12-17",
    "sezioni": [
     "studenti"
@@ -113,6 +248,25 @@
    "superiori": true
   },
   {
+   "url": "https://www.tecnicadellascuola.it/russia-nelle-scuole-pubbliche-lezioni-per-studentesse-per-essere-brave-mogli-e-piu-femminili",
+   "titolo": "Russia, nelle scuole pubbliche lezioni per studentesse per essere brave mogli e più femminili",
+   "abstract": "In Russia alcune scuole pubbliche hanno introdotto un percorso che prepara le ragazze al matrimonio e alla maternità. La notizia, diffusa dal quotidiano indipendente russo Verstka, ripresa dal Times e rilanciata in Italia da Fanpage, riguarda un progetto che si inserisce nella…",
+   "data": "2026-12-17",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Estero",
+    "Russia",
+    "studentesse"
+   ],
+   "id": "250d83c89bb8",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.tecnicadellascuola.it/roma-al-liceo-arriva-la-reggente-mentre-gli-ispettori-indagano-sul-preside-avrebbe-spinto-per-sanzioni-severe-dopo-loccupazione",
    "titolo": "Roma, al liceo arriva la reggente mentre gli ispettori indagano sul preside: avrebbe spinto per sanzioni severe dopo l’occupazione",
    "abstract": "Cambio temporaneo al vertice di un liceo di Roma. Da mercoledì 16 dicembre la scuola è affidata a una preside reggente, che sostituisce per un periodo non ancora definito il dirigente titolare. Quest’ultimo, secondo quanto riportato da Repubblica, avrebbe preso alcuni giorni di…",
@@ -130,6 +284,25 @@
     "altro"
    ],
    "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/rivalutazione-pensioni-2027-2",
+   "titolo": "Rivalutazione pensioni 2027, il Governo riduce il taglio in Manovra: le fasce e quanto si perde",
+   "abstract": "Il Governo ha attenuato il taglio alla rivalutazione degli assegni previsto dalla legge di Bilancio 2027. Si parla di ventisei centesimi lordi al giorno, ancora meno, 13 centesimi, per chi ha una pensione di 2.500 euro (considerando un mese di 30 giorni). Come riporta Il…",
+   "data": "2026-12-17",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Legge di Bilancio 2027",
+    "Pensioni"
+   ],
+   "id": "e7973af5f145",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": false
   },
   {
    "url": "https://www.orizzontescuola.it/riforma-istituti-tecnici-quadri-orari-classi-di-concorso-e-criticita-speciale-con-basili-gilda-live-venerdi-18-dicembre-alle-1600/",
@@ -150,6 +323,26 @@
    "superiori": true
   },
   {
+   "url": "https://www.tecnicadellascuola.it/riforma-istituti-tecnici-meno-italiano-nonostante-i-poco-incoraggianti-dati-invalsi-e-scienze-sperimentali-in-ununica-materia",
+   "titolo": "Riforma istituti tecnici, meno italiano nonostante i poco incoraggianti dati Invalsi e scienze sperimentali in un’unica materia",
+   "abstract": "Gli istituti tecnici continuano ad essere pensati esclusivamente come scuole professionalizzanti e basta. È quanto affermano Gianna Fregonara e Orsola Riva nel ‘Corriere della Sera’ commentando la bozza di riforma del percorso presentata dal ministro Valditara ai sindacati. In…",
+   "data": "2026-12-17",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Istituti tecnici",
+    "riforma istituti tecnici"
+   ],
+   "id": "1613f14671d3",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "esami",
+    "riforme"
+   ],
+   "superiori": true
+  },
+  {
    "url": "https://www.orizzontescuola.it/recite-natalizie-fotografie-e-video-a-scuola-cosa-possono-fare-i-genitori-e-quali-disposizioni-deve-adottare-il-dirigente-scolastico-con-14-documenti-da-scaricare/",
    "titolo": "Recite natalizie, fotografie e video a scuola: cosa possono fare i genitori e quali disposizioni deve adottare il dirigente scolastico. Con 14 documenti da scaricare",
    "abstract": "I genitori possono fotografare e filmare i bambini durante le recite natalizie? È possibile condividere le immagini sui social network o nelle chat di classe? Il dirigente scolastico può vietare le riprese? Quali responsabilità assume la scuola quando pubblica fotografie e video…",
@@ -160,6 +353,98 @@
     "Gestire la scuola"
    ],
    "id": "9ba52393489e",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/recite-natalizie-a-scuola-i-docenti-possono-rifiutarsi-di-partecipare-fuori-orario-quando-devono-essere-retribuite-4040-ore-giorno-libero-e-festivi-i-chiarimenti-dellavvocato/",
+   "titolo": "Recite natalizie a scuola, i docenti possono rifiutarsi di partecipare fuori orario? Quando devono essere retribuite, 40+40 ore, giorno libero e festivi. I chiarimenti dell’avvocato",
+   "abstract": "A chiarirlo è stato l'avvocato Alessandro De Martino durante una puntata di Diritto in cattedra , la rubrica di Orizzonte Scuola dedicata ai diritti, ai doveri e alle responsabilità del personale scolastico, condotta da Francesco Bunetto. L'articolo Recite natalizie a scuola, i…",
+   "data": "2026-12-17",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "6fadc2e06fb0",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.indire.it/2026/12/17/paths-e-peace-dalla-pratica-filosofica-a-nuove-forme-di-cooperazione/",
+   "titolo": "PATHS e PEACE+: dalla pratica filosofica a nuove forme di cooperazione",
+   "abstract": "La filosofia e la democrazia hanno molto in comune: entrambe si nutrono di pluralità, vivono del confronto e traggono beneficio dalla possibilità di mettere in discussione ciò che appare ovvio. Questa affinità ha trovato espressione nell’ultimo appuntamento di PEACE+…",
+   "data": "2026-12-17",
+   "fonte": "indire",
+   "tipo": "notizia",
+   "categorie": [
+    "Europa",
+    "Peace+",
+    "paths"
+   ],
+   "id": "7795be426d73",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.indire.it/2026/12/17/olimpiadi-dei-dilemmi-etici-di-paths-iscrizioni-prorogate-al-20-gennaio-2027/",
+   "titolo": "Olimpiadi dei Dilemmi Etici di PATHS, iscrizioni prorogate al 20 gennaio 2027",
+   "abstract": "C’è ancora tempo per partecipare alla seconda edizione delle Olimpiadi dei Dilemmi Etici di PATHS! Per consentire alle scuole interessate di prendere parte agli ultimi incontri di presentazione dell’iniziativa, il termine per le candidature è stato prorogato al 20 gennaio 2027…",
+   "data": "2026-12-17",
+   "fonte": "indire",
+   "tipo": "notizia",
+   "categorie": [
+    "Indire",
+    "paths"
+   ],
+   "id": "2d0d7fd15034",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/natale-a-scuola-attenzione-alle-collette-tra-genitori-gestite-dagli-insegnanti-lavvocato-evitate-di-gestire-i-soldi-personalmente/",
+   "titolo": "Natale a scuola, attenzione alle collette tra genitori gestite dagli insegnanti. L’avvocato: “Evitate di gestire i soldi personalmente”",
+   "abstract": "È la raccomandazione dell’avvocato Alessandro De Martino, intervenuto durante Diritto in cattedra, la rubrica di approfondimento giuridico di Orizzonte Scuola condotta da Francesco Bunetto. I rischi della gestione diretta del denaro Le raccolte informali di piccole somme…",
+   "data": "2026-12-17",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "3c572b3923af",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/musei-nel-2025-1408-milioni-di-visitatori-ci-va-piu-della-meta-dei-giovani-tra-6-e-24-anni-colosseo-oltre-i-155-milioni/",
+   "titolo": "Musei, nel 2025 140,8 milioni di visitatori: ci va più della metà dei giovani tra 6 e 24 anni. Colosseo oltre i 15,5 milioni",
+   "abstract": "Tra i giovani la quota di chi va al museo è la più alta. Nel 2025 più della metà delle persone tra i 6 e i 24 anni ha visitato almeno una volta un museo o una mostra. L'articolo Musei, nel 2025 140,8 milioni di visitatori: ci va più della metà dei giovani tra 6 e 24 anni…",
+   "data": "2026-12-17",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Studenti"
+   ],
+   "id": "11cf32c74cb6",
    "raccolto": "2026-12-17",
    "sezioni": [
     "studenti"
@@ -183,6 +468,98 @@
    "sezioni": [
     "studenti",
     "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/made-in-italy-concorso-nazionale-per-le-scuole-secondarie-di-secondo-grado-elaborati-entro-il-19-febbraio-bando/",
+   "titolo": "Made in Italy, concorso nazionale per le scuole secondarie di secondo grado: elaborati entro il 19 febbraio. BANDO",
+   "abstract": "In occasione della Giornata nazionale del Made in Italy, prevista per il 15 aprile 2027, il Ministero dell’Istruzione e del Merito, in collaborazione con la Fondazione Imprese e Competenze, indice la seconda edizione del concorso nazionale “Il mio territorio: radici d’eccellenza…",
+   "data": "2026-12-17",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Studenti"
+   ],
+   "id": "cb38fd20afbd",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/lo-scuolabus-costa-troppo-il-comune-trasporta-quattro-studenti-a-scuola-a-bordo-dellambulanza",
+   "titolo": "Lo scuolabus costa troppo: il Comune trasporta quattro studenti a scuola a bordo dell’ambulanza",
+   "abstract": "A Crocefieschi, comune dell’entroterra ligure, i costi per lo scuolabus sono diventati insostenibili per le casse comunali, spingendo l’amministrazione a un’alternativa inusuale: trasportare gli studenti a scuola a bordo dell’ambulanza. Lo riporta Ansa. L’iniziativa L’iniziativa…",
+   "data": "2026-12-17",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "scuolabus"
+   ],
+   "id": "0b77b7ab3dd7",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/libri-nel-2025-legge-il-416-degli-italiani-e-le-donne-superano-gli-uomini-469-contro-361-per-i-quotidiani-109-milioni-di-lettori-al-giorno/",
+   "titolo": "Libri, nel 2025 legge il 41,6% degli italiani e le donne superano gli uomini, 46,9% contro 36,1%. Per i quotidiani 10,9 milioni di lettori al giorno",
+   "abstract": "I lettori di libri aumentano, mentre i quotidiani continuano a perdere copie. Nel 2025 il 41,6% degli italiani dai 6 anni in su ha letto almeno un libro per motivi diversi dalla scuola o dal lavoro, contro il 40,1% del 2023. L'articolo Libri, nel 2025 legge il 41,6% degli…",
+   "data": "2026-12-17",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Studenti"
+   ],
+   "id": "c283d0a0d0a8",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/la-mappa-della-scuola-che-scompare-meno-36mila-abitanti-in-un-anno-mezzogiorno-e-piccoli-comuni-in-allarme-tagli-inevitabili-o-occasione-storica-per-salvare-la-qualit/",
+   "titolo": "La mappa della scuola che scompare: meno 36mila abitanti in un anno, Mezzogiorno e piccoli Comuni in allarme. Tagli inevitabili o occasione storica per salvare la qualit",
+   "abstract": "L’Italia continua a rimpicciolirsi e, guardando tra le righe dell'ultimo report Istat sulla popolazione al 31 dicembre 2025, la fotografia che emerge non riguarda solo la demografia, ma disegna un futuro sempre più complesso per il sistema scolastico. L'articolo La mappa della…",
+   "data": "2026-12-17",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Politica scolastica",
+    "Studenti"
+   ],
+   "id": "a8017a34ef19",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/la-citta-ideale-progettata-dai-bambini-di-mestre-si-chiama-felicilandia",
+   "titolo": "La città ideale progettata dai bambini di Mestre si chiama Felicilandia",
+   "abstract": "Come pensano e come vorrebbero la propria città i bambini e le bambine di oggi? La risposta non arriva dai manuali degli adulti, ma dalla visione d’insieme e dalla creatività di 150 alunni delle scuole primarie di Mestre. In occasione di un affollato incontro pubblico al Centro…",
+   "data": "2026-12-17",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità"
+   ],
+   "id": "98e088333112",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "studenti"
    ],
    "superiori": false
   },
@@ -235,6 +612,27 @@
    "raccolto": "2026-12-17",
    "sezioni": [
     "altro"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/invalsi-2026-27-percorsi-quadriennali-iefp-della-filiera-tecnologico-professionale-iscrizioni-entro-il-31-gennaio-prove-dal-10-al-31-maggio-nota/",
+   "titolo": "INVALSI 2026/27, percorsi quadriennali IeFP della filiera tecnologico-professionale: iscrizioni entro il 31 gennaio. Prove dal 10 al 31 maggio. NOTA",
+   "abstract": "Il Ministero dell’Istruzione e del Merito, con nota del 17 dicembre, fornisce indicazioni alle istituzioni formative accreditate dalle Regioni e aderenti alla filiera formativa tecnologico-professionale per lo svolgimento delle prove INVALSI relative all’anno scolastico 2026/27…",
+   "data": "2026-12-17",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Scuole",
+    "invalsi"
+   ],
+   "id": "1eb586944438",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "esami",
+    "riforme",
+    "studenti",
+    "innovazione"
    ],
    "superiori": true
   },
@@ -319,6 +717,25 @@
    "superiori": true
   },
   {
+   "url": "https://www.tecnicadellascuola.it/edilizia-scolastica-e-sicurezza-dopo-i-crolli-a-roma-online-la-piattaforma-del-ministero-con-i-dati-la-lettera-di-valditara-pdf",
+   "titolo": "Edilizia scolastica e sicurezza: dopo i crolli a Roma, online la piattaforma del Ministero con i dati. La lettera di Valditara – PDF",
+   "abstract": "Dopo i recenti episodi di caduta di calcinacci e cedimenti di controsoffitti registrati in alcune scuole di Roma, a partire dai casi dell’ITIS Galileo Galilei all’Esquilino e del liceo Plinio Seniore, che hanno innescato un vivace confronto e un rimpallo di responsabilità tra…",
+   "data": "2026-12-17",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Edilizia scolastica",
+    "Giuseppe Valditara"
+   ],
+   "id": "96b247f47dc7",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
+  },
+  {
    "url": "https://www.mim.gov.it/web/guest/-/decreto-interministeriale-n-239-del-3-dicembre-2026",
    "titolo": "Decreto Interministeriale n. 239 del 3 dicembre 2026",
    "abstract": "Decreto interministeriale del Ministro dell'istruzione e del merito, di concerto con il Ministro della cultura e con il Ministro dell'università e della ricerca, del 3 dicembre 2026, n. 239, recante \"Piano delle arti 2026-2028, ai sensi dell'articolo 5, comma 1, del decreto…",
@@ -327,6 +744,122 @@
    "tipo": "atto",
    "categorie": [],
    "id": "615ac5d82e98",
+   "raccolto": "2026-12-17",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-2876-dell-11-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 2876 dell'11 dicembre 2026",
+   "abstract": "Decreto direttoriale 11 dicembre 2026, n. 2876, di assegnazione di cassa di euro 148.000,00 (centoquarantottomila/00) in favore dell'Ufficio scolastico regionale per la Puglia. Cap. 3020 p.g. 1 E.F. 2026, residui 2025. Risorse finalizzate a promuovere e incentivare, nel rispetto…",
+   "data": "2026-12-17",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "b747c0a2647a",
+   "raccolto": "2026-12-17",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-2875-dell-11-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 2875 dell'11 dicembre 2026",
+   "abstract": "Decreto direttoriale 11 dicembre 2026, n. 2875, di assegnazione di cassa per complessivi euro 234.681,80 (duecentotrentaquattromilaseicentoottantuno/80) in favore degli Uffici scolastici regionali per la Basilicata, il Friuli Venezia Giulia, il Lazio e la Sicilia. Cap. 2331 p.g…",
+   "data": "2026-12-17",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "b5a24e0c8b74",
+   "raccolto": "2026-12-17",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-2874-dell-11-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 2874 dell'11 dicembre 2026",
+   "abstract": "Decreto direttoriale 11 dicembre 2026, n. 2874, di assegnazione di cassa di euro 57.024,66 (cinquantasettemilaventiquattro/66) in favore dell'Ufficio scolastico regionale per la Toscana, Cap. 1361 p.g. 1 E.F. 2026, residui 2024. Risorse finalizzate a consentire il pagamento dei…",
+   "data": "2026-12-17",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "8f950a157412",
+   "raccolto": "2026-12-17",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-2631-del-16-novembre-2026",
+   "titolo": "Decreto Direttoriale n. 2631 del 16 novembre 2026",
+   "abstract": "Decreto di approvazione convenzione tra il MIM e l'IISS di Gaeta (LT) e impegno della spesa per il progetto Quali.For.Ma. Esercizio finanziario 2026.",
+   "data": "2026-12-17",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "d0300f92d086",
+   "raccolto": "2026-12-17",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-2564-del-10-novembre-2026",
+   "titolo": "Decreto Direttoriale n. 2564 del 10 novembre 2026",
+   "abstract": "Decreto direttoriale di impegno per il progetto \"Prodotti e servizi made in Italy degli istituti tecnici e professionali\"",
+   "data": "2026-12-17",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "335924e074a7",
+   "raccolto": "2026-12-17",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme",
+    "riforme"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/crepet-la-scuola-che-promuove-tutti-e-un-disastro-cosi-tra-chat-e-assenza-di-ascolto-si-e-rotto-il-patto-con-le-famiglie-genitori-ascoltate-i-figli-invece-di-scrivere-ai-prof/",
+   "titolo": "Crepet: “La scuola che promuove tutti è un disastro”. Così tra chat e assenza di ascolto si è rotto il patto con le famiglie: “Genitori, ascoltate i figli invece di scrivere ai prof”",
+   "abstract": "Lo smartphone vibra sul tavolo di cucina. È la notifica del registro elettronico: un cinque in matematica, arrivato ancora prima che il ragazzo abbia varcato la soglia di casa con lo zaino in spalla. Nemmeno il tempo di chiedergli come sia andata la giornata, e sulla chat di…",
+   "data": "2026-12-17",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Genitori"
+   ],
+   "id": "944ae0fd301a",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "riforme",
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/avviso-prot-n-639-del-17-dicembre-2026",
+   "titolo": "Avviso prot. n. 639 del 17 dicembre 2026",
+   "abstract": "Allegato 2 - Avviso prot. n. 639 del 17 dicembre 2026.docx",
+   "data": "2026-12-17",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "1b0228468861",
    "raccolto": "2026-12-17",
    "abstract_tentato": true,
    "sezioni": [
@@ -403,6 +936,23 @@
     "Sentenze"
    ],
    "id": "ff93183c79e3",
+   "raccolto": "2026-12-17",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/a-scuola-per-diventare-mogli-e-madri-premurose-400-ragazze-tra-i-10-e-i-16-anni-in-classi-separate-con-abito-blu-obbligatorio-e-pantaloni-vietati/",
+   "titolo": "A scuola per diventare “mogli e madri premurose”: 400 ragazze tra i 10 e i 16 anni in classi separate, con abito blu obbligatorio e pantaloni vietati",
+   "abstract": "Abito blu scuro, colletto bianco, calze bianche e scarpe nere. Niente pantaloni, e nemmeno capelli sciolti. Si presentano così in classe le studentesse iscritte al corso di \"educazione tradizionale delle ragazze\": secondo gli organizzatori sono circa 400, tutte tra i 10 e i 16…",
+   "data": "2026-12-17",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "ee110811bdff",
    "raccolto": "2026-12-17",
    "sezioni": [
     "studenti"
