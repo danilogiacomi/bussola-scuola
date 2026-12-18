@@ -1,38 +1,376 @@
 {
- "aggiornato": "2026-12-17T23:38:42+00:00",
+ "aggiornato": "2026-12-18T11:20:32+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-17T23:38:42+00:00",
-   "ultimo_ok": "2026-12-17T23:38:42+00:00"
+   "controllato": "2026-12-18T11:20:32+00:00",
+   "ultimo_ok": "2026-12-18T11:20:32+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-12-17T23:38:42+00:00",
-   "ultimo_ok": "2026-12-17T23:38:42+00:00"
+   "controllato": "2026-12-18T11:20:32+00:00",
+   "ultimo_ok": "2026-12-18T11:20:32+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-17T23:38:42+00:00",
-   "ultimo_ok": "2026-12-17T23:38:42+00:00"
+   "controllato": "2026-12-18T11:20:32+00:00",
+   "ultimo_ok": "2026-12-18T11:20:32+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 28,
-   "controllato": "2026-12-17T23:38:42+00:00",
-   "ultimo_ok": "2026-12-17T23:38:42+00:00"
+   "voci": 24,
+   "controllato": "2026-12-18T11:20:32+00:00",
+   "ultimo_ok": "2026-12-18T11:20:32+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-12-17T23:38:42+00:00",
-   "ultimo_ok": "2026-12-17T23:38:42+00:00"
+   "controllato": "2026-12-18T11:20:32+00:00",
+   "ultimo_ok": "2026-12-18T11:20:32+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.tecnicadellascuola.it/violenza-sessuale-su-unalunna-collaboratore-scolastico-condannato-a-versare-51mila-euro-alla-scuola-per-violazione-dei-doveri-di-custodia",
+   "titolo": "Violenza sessuale su un’alunna, collaboratore scolastico condannato a versare 51mila euro alla scuola per violazione dei doveri di custodia",
+   "abstract": "Un collaboratore scolastico è stato condannato a risarcire oltre 51 mila euro all’istituzione scolastica presso la quale prestava servizio, per le somme corrisposte dalla scuola a un’alunna vittima di violenza sessuale e ai suoi genitori. Lo ha stabilito la Corte dei conti…",
+   "data": "2026-12-18",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Personale della scuola",
+    "Collaboratore scolastico",
+    "Corte dei Conti",
+    "Violenza sessuale"
+   ],
+   "id": "859aa73c246c",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/topi-in-unaula-di-un-liceo-la-rete-degli-studenti-medi-i-soldi-devono-andare-alla-scuola-non-alla-guerra-video",
+   "titolo": "Topi in un’aula di un liceo. La Rete degli Studenti Medi: “I soldi devono andare alla scuola, non alla guerra” – VIDEO",
+   "abstract": "Topi in un’aula del liceo Plinio Seniore di Roma. A segnalarlo è la Rete degli Studenti Medi del Lazio, che parla di una situazione inaccettabile e chiede interventi immediati, dopo i recenti crolli che hanno già riportato l’attenzione sulle scuole della Capitale. La denuncia…",
+   "data": "2026-12-18",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Rete degli studenti medi",
+    "Roma"
+   ],
+   "id": "4474c22be43b",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/studente-con-un-coltello-nel-borsello-a-scuola-scatta-la-segnalazione",
+   "titolo": "Studente con un coltello nel borsello a scuola: scatta la segnalazione",
+   "abstract": "Un coltello da punta e da taglio con una lama lunga sette centimetri, nascosto nel borsello: è quanto è stato trovato addosso a uno studente minorenne fermato nella mattinata di venerdì 18 dicembre a Faenza, in provincia di Ravenna, dagli agenti del Commissariato di Pubblica…",
+   "data": "2026-12-18",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Aggressioni"
+   ],
+   "id": "32008fad66bf",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "esami"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/social-vietati-sotto-i-13-anni-e-accesso-autonomo-dai-15-anche-whatsapp-sara-vietato-cosa-dice-la-normativa-europea-richiamata-dalla-legge-e-il-nodo-dei-canali-pubblici/",
+   "titolo": "Social vietati sotto i 13 anni e accesso autonomo dai 15: anche WhatsApp sarà vietato? Cosa dice la normativa europea richiamata dalla legge e il nodo dei canali pubblici",
+   "abstract": "Il divieto di accesso ai social network introdotto con l'approvazione definitiva del decreto Cortei riguarda anche WhatsApp? La risposta richiede un'analisi delle disposizioni europee espressamente richiamate dalla nuova legge italiana. L'articolo Social vietati sotto i 13 anni…",
+   "data": "2026-12-18",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "0065bcbe74bb",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/presepe-e-recite-sulla-nativita-nella-scuola-pubblica-sono-incompatibili-con-il-principio-di-laicita-lavvocato-nessuna-norma-li-vieta/",
+   "titolo": "Presepe e recite sulla Natività nella scuola pubblica, sono incompatibili con il principio di laicità? L’avvocato: nessuna norma li vieta",
+   "abstract": "Il tema è stato affrontato durante Diritto in cattedra , la rubrica di Orizzonte Scuola condotta da Francesco Bunetto, in una puntata dedicata alle iniziative organizzate in occasione del Natale. L'articolo Presepe e recite sulla Natività nella scuola pubblica, sono…",
+   "data": "2026-12-18",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "8f017fb25ae7",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/nata-a-gibuti-da-genitori-etiopi-arrivata-in-italia-a-cinque-anni-tezeta-abraham-racconta-ai-bambini-come-sentirsi-parte-di-una-comunita-senza-rinunciare-alle-proprie-radici-intervista/",
+   "titolo": "Nata a Gibuti da genitori etiopi, arrivata in Italia a cinque anni. Tezeta Abraham racconta ai bambini come sentirsi parte di una comunità senza rinunciare alle proprie radici. INTERVISTA",
+   "abstract": "Le classi italiane sono oggi laboratori quotidiani di convivenza, dove lingue, storie familiari e abitudini diverse si incontrano fin dai primi anni di scuola, spesso tra entusiasmi, domande dei più piccoli e resistenze del mondo adulto. In un tempo segnato da narrazioni…",
+   "data": "2026-12-18",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "afadeae8fec1",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/licei-tecnologici-nuovi-quadri-orari-dal-2027-28-anche-per-le-classi-seconde-azzerata-la-quota-di-autonomia-nel-primo-biennio-anp-serve-stabilita/",
+   "titolo": "Licei tecnologici, nuovi quadri orari dal 2027/28 anche per le classi seconde. Azzerata la quota di autonomia nel primo biennio. ANP: “Serve stabilità”",
+   "abstract": "Nuovi quadri orari per i licei tecnologici a partire dall’anno scolastico 2027/28, con modifiche che interesseranno sia le classi prime sia le seconde. È quanto emerso nel corso dell’incontro di informativa del 15 dicembre tra il Ministero dell’Istruzione e del Merito e le…",
+   "data": "2026-12-18",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Dirigenti scolastici"
+   ],
+   "id": "f769bb7abda6",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "riforme",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/le-ore-di-sostegno-degli-alunni-con-disabilita-vanno-adeguate-ai-loro-bisogni-il-tar-campania-ordina-di-rivedere-il-pei",
+   "titolo": "Le ore di sostegno degli alunni con disabilità vanno adeguate ai loro bisogni: il TAR Campania ordina di rivedere il PEI",
+   "abstract": "Il TAR della Campania, con decreto cautelare n. 3642 del 16 dicembre 2026, ha ordinato alla scuola il riesame immediato del PEI (Piano Educativo Individualizzato) e di rendere coerente alla gravità certificata il monte ore assegnato (22 su 34) al fine di rispondere ai bisogni…",
+   "data": "2026-12-18",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Alunni disabili",
+    "glo",
+    "inclusione",
+    "PEI"
+   ],
+   "id": "a0f1d4b24f25",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/filiera-tecnologico-professionale-la-flc-cgil-replica-a-valditara-un-5-1-una-sottrazione-di-scuola",
+   "titolo": "Filiera tecnologico-professionale, la FLC CGIL replica a Valditara: “Un 5-1, una sottrazione di scuola”",
+   "abstract": "Nuovo affondo della FLC CGIL contro la filiera tecnologico-professionale. Con un comunicato diffuso il 17 dicembre, il sindacato ha replicato all’intervento del Ministro Valditara all’evento “La filiera 4+2. Gradimento, competenze e futuro”, ribadendo la propria contrarietà a un…",
+   "data": "2026-12-18",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Flc Cgil",
+    "Riforma 4+2"
+   ],
+   "id": "d8f2357b83db",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "riforme",
+    "innovazione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/favole-al-cellulare-a-9-10-anni-ce-chi-ne-possiede-gia-uno-chi-sta-per-riceverlo-e-chi-e-gia-consapevole-dei-rischi-le-esperienze-dei-bambini-in-un-documentario/",
+   "titolo": "Favole al cellulare: a 9-10 anni c’è chi ne possiede già uno, chi sta per riceverlo e chi è già consapevole dei rischi. Le esperienze dei bambini in un documentario",
+   "abstract": "In occasione della XXVII edizione del Sotto18+ Film Festival, che si terrà nel capoluogo piemontese, Lunedì 21 dicembre sarà presentato in anteprima come Evento Speciale il Film Documentario del regista torinese Stefano Di Polito “Favole al cellulare”. L'articolo Favole al…",
+   "data": "2026-12-18",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "27a04d199db6",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-1838-del-17-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 1838 del 17 dicembre 2026",
+   "abstract": "Procedura di mobilità volontaria per l'inquadramento nei ruoli del Ministero dell'istruzione e del merito di personale del Comparto Funzioni Centrali in servizio in posizione di comando presso le sedi del Ministero - anno 2026. Posti disponibili: n. 1 posto area funzionari - n…",
+   "data": "2026-12-18",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "3b411b8fa2e4",
+   "raccolto": "2026-12-18",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/concorso-docenti-bolzano-2027-bandi-per-6-posti-nella-primaria-e-secondaria-di-secondo-grado-domande-entro-il-5-gennaio/",
+   "titolo": "Concorso docenti Bolzano 2027, bandi per 6 posti nella primaria e secondaria di secondo grado. Domande entro il 5 gennaio",
+   "abstract": "Sono stati pubblicati il 16 dicembre sul Bollettino Ufficiale della Regione due bandi di concorso per titoli ed esami per il reclutamento di personale docente nelle scuole in lingua italiana della provincia di Bolzano. L'articolo Concorso docenti Bolzano 2027, bandi per 6 posti…",
+   "data": "2026-12-18",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Diventare Insegnanti",
+    "Concorso secondaria"
+   ],
+   "id": "5ffa06b36439",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/compiti-dei-figli-e-genitori-che-perdono-la-pazienza-enrico-galiano-e-il-rischio-di-fare-il-gradgrind-di-dickens-come-accorgersene-e-rimediare/",
+   "titolo": "Compiti dei figli e genitori che perdono la pazienza, Enrico Galiano e il rischio di “fare il Gradgrind” di Dickens: come accorgersene e rimediare",
+   "abstract": "A scuola è un'insegnante paziente, capace di spiegare una cosa anche dieci volte senza arrabbiarsi. A casa, quando aiuta il figlio con i compiti, lui si distrae, lei si innervosisce e finiscono per litigare. Si sente inadeguata, e lo ha scritto a Enrico Galiano: come può…",
+   "data": "2026-12-18",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori"
+   ],
+   "id": "bc500f9a5a61",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/coltello-di-7-centimetri-nel-borsello-studente-minorenne-fermato-dalla-polizia-su-segnalazione-del-personale-scolastico/",
+   "titolo": "Coltello di 7 centimetri nel borsello, studente minorenne fermato dalla polizia su segnalazione del personale scolastico",
+   "abstract": "Un coltello con una lama di sette centimetri, a punta e affilato, nascosto nel borsello. Lo aveva con sé uno studente minorenne fermato oggi 18 dicembre a Faenza dagli agenti del Commissariato di Pubblica Sicurezza. L'articolo Coltello di 7 centimetri nel borsello, studente…",
+   "data": "2026-12-18",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "ad14c3d01724",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "esami"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/avviso-prot-n-3241-del-14-dicembre-2026",
+   "titolo": "Avviso prot. n. 3241 del 14 dicembre 2026",
+   "abstract": "Competizione nazionale \"School Tech Awards\" Siemens S.p.A. - XVIII Edizione - Anno Scolastico, 2026/2027 La Siemens S.p.A. ha indetto la diciottesima edizione del concorso \"School Tech Awards - Edizione 2027\", un'iniziativa rivolta a docenti e studenti di Licei Tecnologici…",
+   "data": "2026-12-18",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "074545c9d82b",
+   "raccolto": "2026-12-18",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme",
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/avviso-prot-n-3240-del-14-dicembre-2026",
+   "titolo": "Avviso prot. n. 3240 del 14 dicembre 2026",
+   "abstract": "Competizione nazionale Trofeo \"Smart Project Omron\" -XX Edizione - Anno Scolastico, 2026/2027 La Omron Electronics S.p.A. ha indetto la ventesima edizione del Trofeo \"Smart Project Omron\",un'iniziativa riservata a docenti e studenti delle classi quarte e quinte delle Scuole…",
+   "data": "2026-12-18",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "f5ed13007051",
+   "raccolto": "2026-12-18",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme",
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/audio-docenti-contro-il-governo-giannelli-anp-il-docente-non-deve-condizionare-gli-alunni-ma-aiutarli-a-pensare-autonomamente-intervista",
+   "titolo": "Audio docenti contro il Governo, Giannelli (Anp): “Il docente non deve condizionare gli alunni ma aiutarli a pensare autonomamente” – INTERVISTA",
+   "abstract": "Hanno fatto discutere e non poco le vicende relative alle docenti di due scuole pugliesi che hanno detto la loro in classe sulla politica, criticando l’attuale Governo Meloni. Le insegnanti, sono finite nell’occhio del ciclone, oltre che al centro di indagini interne, volte a…",
+   "data": "2026-12-18",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Anp",
+    "Antonello Giannelli",
+    "audio docente",
+    "Governo"
+   ],
+   "id": "5e742fcb3890",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/a-natale-lasciamo-riposare-gli-studenti-i-dati-ocse-oltre-due-ore-di-compiti-al-giorno-si-osservano-risultati-mediamente-inferiori/",
+   "titolo": "A Natale lasciamo riposare gli studenti. I dati OCSE: oltre due ore di compiti al giorno si osservano risultati mediamente inferiori",
+   "abstract": "Si avvicina il Natale e milioni di studenti e studentesse italiani si preparano a lasciare temporaneamente le aule scolastiche. Una pausa attesa, necessaria, preziosa, che dovrebbe consentire il recupero delle energie psicofisiche, la riscoperta delle relazioni familiari, il…",
+   "data": "2026-12-18",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "439dc4f2c859",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.tecnicadellascuola.it/il-grande-gatsby-in-dono-a-7-000-studenti-e-il-progetto-del-salone-internazionale-del-libro-di-torino",
    "titolo": "“Il grande Gatsby” in dono a 7.000 studenti: è il progetto del Salone Internazionale del Libro di Torino",
@@ -35858,24 +36196,6 @@
    "raccolto": "2026-11-05",
    "sezioni": [
     "altro"
-   ],
-   "superiori": false,
-   "abstract_tentato": true
-  },
-  {
-   "url": "https://www.mim.gov.it/web/guest/-/concorso-pubblico-per-titoli-ed-esami-per-l-assunzione-a-tempo-indeterminato-di-n-145-dirigenti-tecnici-di-seconda-fascia-con-funzioni-ispettive-avv-3",
-   "titolo": "Concorso pubblico, per titoli ed esami, per l’assunzione a tempo indeterminato di n. 145 dirigenti tecnici di seconda fascia con funzioni ispettive. Avviso data prova asincrona.",
-   "abstract": "Si comunica che sul portale InPA e sulla piattaforma reclutamento, nella sezione info bando relativa a \"Concorso pubblico, per titoli ed esami, per l’assunzione a tempo indeterminato di n. 145 dirigenti tecnici per le esigenze dell’Amministrazione centrale e periferica del…",
-   "data": "2025-11-12",
-   "fonte": "mim",
-   "tipo": "notizia",
-   "categorie": [
-    "Ministero"
-   ],
-   "id": "e8e5222aeab4",
-   "raccolto": "2026-11-05",
-   "sezioni": [
-    "personale"
    ],
    "superiori": false,
    "abstract_tentato": true
