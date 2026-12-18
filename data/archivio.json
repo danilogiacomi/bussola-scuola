@@ -1,38 +1,57 @@
 {
- "aggiornato": "2026-12-18T11:20:32+00:00",
+ "aggiornato": "2026-12-18T18:56:22+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-18T11:20:32+00:00",
-   "ultimo_ok": "2026-12-18T11:20:32+00:00"
+   "controllato": "2026-12-18T18:56:22+00:00",
+   "ultimo_ok": "2026-12-18T18:56:22+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-12-18T11:20:32+00:00",
-   "ultimo_ok": "2026-12-18T11:20:32+00:00"
+   "controllato": "2026-12-18T18:56:22+00:00",
+   "ultimo_ok": "2026-12-18T18:56:22+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-18T11:20:32+00:00",
-   "ultimo_ok": "2026-12-18T11:20:32+00:00"
+   "controllato": "2026-12-18T18:56:22+00:00",
+   "ultimo_ok": "2026-12-18T18:56:22+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 24,
-   "controllato": "2026-12-18T11:20:32+00:00",
-   "ultimo_ok": "2026-12-18T11:20:32+00:00"
+   "voci": 28,
+   "controllato": "2026-12-18T18:56:22+00:00",
+   "ultimo_ok": "2026-12-18T18:56:22+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-12-18T11:20:32+00:00",
-   "ultimo_ok": "2026-12-18T11:20:32+00:00"
+   "controllato": "2026-12-18T18:56:22+00:00",
+   "ultimo_ok": "2026-12-18T18:56:22+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.orizzontescuola.it/voto-fuori-sede-dal-29-dicembre-i-comuni-inviano-al-viminale-i-dati-sugli-elettori-ammessi-circolare/",
+   "titolo": "Voto fuori sede, dal 29 dicembre i Comuni inviano al Viminale i dati sugli elettori ammessi. Circolare",
+   "abstract": "I Comuni hanno ora le istruzioni per comunicare al Ministero dell'Interno i dati degli elenchi degli elettori fuori sede. Le contiene la circolare n. 74/2026 del 18 dicembre della Direzione centrale per i servizi elettorali. L'articolo Voto fuori sede, dal 29 dicembre i Comuni…",
+   "data": "2026-12-18",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Studenti",
+    "elezioni"
+   ],
+   "id": "0aecdccc368e",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.tecnicadellascuola.it/violenza-sessuale-su-unalunna-collaboratore-scolastico-condannato-a-versare-51mila-euro-alla-scuola-per-violazione-dei-doveri-di-custodia",
    "titolo": "Violenza sessuale su un’alunna, collaboratore scolastico condannato a versare 51mila euro alla scuola per violazione dei doveri di custodia",
@@ -54,6 +73,25 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/viaggi-di-istruzione-il-cnddu-chiede-lo-stop-al-fumo-per-docenti-e-studenti-estendere-divieto-di-fumo-ed-e-cig-a-gite-e-uscite-didattiche/",
+   "titolo": "Viaggi di istruzione, il Cnddu chiede lo stop al fumo per docenti e studenti: “Estendere divieto di fumo ed e-cig a gite e uscite didattiche”",
+   "abstract": "Il Coordinamento Nazionale Docenti della disciplina dei Diritti Umani sollecita un intervento normativo per estendere espressamente il divieto di fumo e di utilizzo delle sigarette elettroniche a docenti e studenti durante le uscite didattiche e i viaggi di istruzione, compresi…",
+   "data": "2026-12-18",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "7a9654ae7a2e",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.tecnicadellascuola.it/topi-in-unaula-di-un-liceo-la-rete-degli-studenti-medi-i-soldi-devono-andare-alla-scuola-non-alla-guerra-video",
    "titolo": "Topi in un’aula di un liceo. La Rete degli Studenti Medi: “I soldi devono andare alla scuola, non alla guerra” – VIDEO",
    "abstract": "Topi in un’aula del liceo Plinio Seniore di Roma. A segnalarlo è la Rete degli Studenti Medi del Lazio, che parla di una situazione inaccettabile e chiede interventi immediati, dopo i recenti crolli che hanno già riportato l’attenzione sulle scuole della Capitale. La denuncia…",
@@ -66,6 +104,23 @@
     "Roma"
    ],
    "id": "4474c22be43b",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/topi-in-una-scuola-a-roma-la-rete-degli-studenti-medi-chiede-investimenti-nelledilizia-scolastica-valditara-la-manutenzione-spetta-alla-citta-metropolitana/",
+   "titolo": "Topi in una scuola a Roma, botta e risposta tra Valditara e la Rete degli Studenti Medi: il ministro chiama in causa la Città metropolitana, gli studenti chiedono un piano straordinario",
+   "abstract": "Per gli studenti è il segno di anni di scarsi investimenti nella scuola pubblica, per il ministro una questione che riguarda la Città metropolitana di Roma. Tutto parte da un'aula di un liceo, dove è stata segnalata la presenza di topi. L'articolo Topi in una scuola a Roma…",
+   "data": "2026-12-18",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "91e65d0d7127",
    "raccolto": "2026-12-18",
    "sezioni": [
     "studenti"
@@ -111,6 +166,66 @@
    "superiori": false
   },
   {
+   "url": "https://www.tecnicadellascuola.it/riforma-disabilita-dal-1-gennaio-2027-i-docenti-faranno-parte-delluvm-anief-a-valditara-le-ore-in-piu-vanno-riconosciute",
+   "titolo": "Riforma disabilità dal 1° gennaio 2027, i docenti faranno parte dell’Uvm. Anief a Valditara: le ore in più vanno riconosciute",
+   "abstract": "Non solo nuovo Pei: si parla da mesi della cosiddetta “riforma della disabilità” che dovrebbe partire dal 1° gennaio 2027. Il sindacato Anief, a meno di un mese dall’entrata in vigore, ha sollevato alcune problematiche. Tra le novità, si ricorda che un rappresentante della…",
+   "data": "2026-12-18",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Marcello Pacifico",
+    "riforma disabilità 2027"
+   ],
+   "id": "c1098e8316a0",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "riforme",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/rete-studenti-lazio-valditara-fa-scaricabarile-per-topi-al-liceo-plinio-si-assuma-le-proprie-responsabilita-subito-un-piano-straordinario",
+   "titolo": "Rete Studenti Lazio: «Valditara fa scaricabarile per topi al liceo Plinio. Si assuma le proprie responsabilità, subito un piano straordinario»",
+   "abstract": "In risposta alle dichiarazioni del Ministro dell’istruzione e del merito Valditara sulla presenza di topi al liceo Plinio Seniore di Roma, la Rete degli Studenti Medi del Lazio respinge al mittente l’accusa di propaganda e richiama il Governo alle proprie responsabilità…",
+   "data": "2026-12-18",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Giuseppe Valditara",
+    "Rete degli studenti medi",
+    "Topi a scuola"
+   ],
+   "id": "03e0e5fd6aff",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/recita-di-natale-rissa-tra-quattro-mamme-una-viene-trasportata-in-ospedale-a-causa-di-ferite-ed-escoriazioni",
+   "titolo": "Recita di Natale, rissa tra quattro mamme: una viene trasportata in ospedale a causa di ferite ed escoriazioni",
+   "abstract": "Mentre il video di una recita scolastica di Natale in Arkansas, negli Stati Uniti, ha fatto il giro del mondo, con le immagini di un bambino, ripreso in lacrime mentre si è esibito insieme ai compagni mentre una compagnetta dietro di lui lo ha preso ripetutamente a calci, anche…",
+   "data": "2026-12-18",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Bullismo",
+    "Recita di Natale"
+   ],
+   "id": "ec78f7538c8e",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.orizzontescuola.it/presepe-e-recite-sulla-nativita-nella-scuola-pubblica-sono-incompatibili-con-il-principio-di-laicita-lavvocato-nessuna-norma-li-vieta/",
    "titolo": "Presepe e recite sulla Natività nella scuola pubblica, sono incompatibili con il principio di laicità? L’avvocato: nessuna norma li vieta",
    "abstract": "Il tema è stato affrontato durante Diritto in cattedra , la rubrica di Orizzonte Scuola condotta da Francesco Bunetto, in una puntata dedicata alle iniziative organizzate in occasione del Natale. L'articolo Presepe e recite sulla Natività nella scuola pubblica, sono…",
@@ -125,6 +240,45 @@
    "sezioni": [
     "riforme",
     "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/open-day-a-scuola-raimo-docenti-volontari-e-alunni-testimonial-vanno-aboliti-sono-pubblicita-che-tolgono-tempo-e-soldi-alla-didattica",
+   "titolo": "Open Day a scuola, Raimo: “Docenti volontari e alunni testimonial, vanno aboliti. Sono pubblicità che tolgono tempo e soldi alla didattica”",
+   "abstract": "Siamo a dicembre, l’ultimo mese prima che si aprano le iscrizioni al nuovo anno scolastico, tradizionalmente a gennaio. Le scuole sono in fermento e ognuna sta organizzando giornate di open day per “attirare” nuovi iscritti o comunque per presentare la scuola a papabili futuri…",
+   "data": "2026-12-18",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Christian Raimo",
+    "Open Day"
+   ],
+   "id": "5d8b08232a45",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/novara-i-genitori-non-devono-essere-la-segreteria-personale-dei-propri-figli-e-la-scuola-non-devessere-gestita-da-mamma-e-papa-attraverso-uno-schermo",
+   "titolo": "Novara: “I genitori non devono essere la segreteria personale dei propri figli e la scuola non dev’essere gestita da mamma e papà attraverso uno schermo”",
+   "abstract": "Attraverso un post sui social, il pedagogista Daniele Novara ha risposto ad un genitore che ha posto una questione riguardo al rapporto con la propria figlia. ??? ?????? ?? 7 ???? ? ???? ?????????? ????????????? ?????: ????????? ?? ?????, ??????? ? ????? ?? ??????, ???????? ??…",
+   "data": "2026-12-18",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Daniele Novara",
+    "Genitori e figli"
+   ],
+   "id": "195897ecf5e7",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "studenti"
    ],
    "superiori": false
   },
@@ -144,6 +298,23 @@
     "studenti",
     "personale",
     "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/lite-tra-4-mamme-durante-la-festa-di-natale-della-scuola-tuo-figlio-bullizza-mio-figlio-una-donna-al-pronto-soccorso/",
+   "titolo": "Lite tra 4 mamme durante la festa di Natale della scuola: “Tuo figlio bullizza mio figlio”. Una donna al pronto soccorso",
+   "abstract": "Una discussione tra 4 madri di alunni di una scuola elementare si è trasformata in un'aggressione fisica. L'articolo Lite tra 4 mamme durante la festa di Natale della scuola: “Tuo figlio bullizza mio figlio”. Una donna al pronto soccorso sembra essere il primo su Orizzonte…",
+   "data": "2026-12-18",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "948a1a571be5",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "studenti"
    ],
    "superiori": false
   },
@@ -189,6 +360,46 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/intelligenza-artificiale-per-controllare-gli-studenti-durante-gli-esami-e-individuare-comportamenti-fraudolenti-quali-rischi/",
+   "titolo": "Intelligenza artificiale per controllare gli studenti durante gli esami e individuare comportamenti fraudolenti: quali rischi",
+   "abstract": "Il Ministero dell'Istruzione e del Merito prende in considerazione questi strumenti nell'Allegato tecnico al Decreto ministeriale n. 215 del 6 novembre 2026, contenente le indicazioni per l'utilizzo dell'intelligenza artificiale nelle istituzioni scolastiche. L'articolo…",
+   "data": "2026-12-18",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Intelligenza artificiale"
+   ],
+   "id": "c5597b6ec199",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/gite-scolastiche-a-volte-non-serve-andare-lontano-il-parco-dei-miti-di-zafferana-etnea-e-lesperienza-sulla-storia-della-sicilia",
+   "titolo": "Gite scolastiche, a volte non serve andare lontano: il Parco dei Miti di Zafferana Etnea e l’esperienza sulla storia della Sicilia",
+   "abstract": "Le gite scolastiche non si organizzano dall’oggi al domani, soprattutto quando si vuole offrire agli studenti un’esperienza che abbia davvero un valore didattico. Aspettare l’ultimo momento significa spesso dover rinunciare alle mete più interessanti o accontentarsi di ciò che…",
+   "data": "2026-12-18",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "La Tecnica consiglia",
+    "Gita scolastica",
+    "Sicilia"
+   ],
+   "id": "d8f2568a8cce",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.tecnicadellascuola.it/filiera-tecnologico-professionale-la-flc-cgil-replica-a-valditara-un-5-1-una-sottrazione-di-scuola",
    "titolo": "Filiera tecnologico-professionale, la FLC CGIL replica a Valditara: “Un 5-1, una sottrazione di scuola”",
    "abstract": "Nuovo affondo della FLC CGIL contro la filiera tecnologico-professionale. Con un comunicato diffuso il 17 dicembre, il sindacato ha replicato all’intervento del Ministro Valditara all’evento “La filiera 4+2. Gradimento, competenze e futuro”, ribadendo la propria contrarietà a un…",
@@ -205,6 +416,26 @@
    "sezioni": [
     "riforme",
     "innovazione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.indire.it/2026/12/18/filiera-42-indire-presenta-lindagine-sulla-soddisfazione-degli-studenti/",
+   "titolo": "Filiera 4+2, INDIRE presenta l’indagine sulla soddisfazione degli studenti",
+   "abstract": "Lo scorso 17 dicembre, si è svolto a Roma, presso la Sala Aldo Moro del Ministero dell’Istruzione, un importante incontro per fare il punto sull’andamento della riforma (entrata a regime nell’ordinamento scolastico dall’anno scolastico 2026/2027), analizzando i dati su…",
+   "data": "2026-12-18",
+   "fonte": "indire",
+   "tipo": "notizia",
+   "categorie": [
+    "Indire",
+    "its academy",
+    "modello 4+2"
+   ],
+   "id": "d1d9d688ad93",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "riforme",
+    "studenti"
    ],
    "superiori": true
   },
@@ -226,6 +457,127 @@
    "superiori": false
   },
   {
+   "url": "https://www.tecnicadellascuola.it/educazione-stradale-quando-ce-lascia-il-segno-giovani-sempre-piu-consapevoli",
+   "titolo": "Educazione stradale, quando c’è lascia il segno: giovani sempre più consapevoli",
+   "abstract": "Smartphone, velocità e stanchezza eccessiva alla guida: aumentano lentamente ma costantemente i giovani che dicono no a questi comportamenti a rischio. Infatti, oltre 1 conducente su 2 afferma di evitare di utilizzare il telefono senza ausilio di auricolari o dispositivi di…",
+   "data": "2026-12-18",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "educazione stradale"
+   ],
+   "id": "5c1bef0e211c",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/disabilita-dal-1-gennaio-2027-entra-a-regime-la-riforma-nuovi-compiti-per-i-docenti-lallarme-dellanief/",
+   "titolo": "Disabilità, dal 1° gennaio 2027 entra a regime la riforma: nuovi compiti per i docenti, l’allarme dell’Anief",
+   "abstract": "Dal 1° gennaio 2027 la riforma della disabilità introdotta dal decreto legislativo n. 62/2024 diventa operativa su tutto il territorio nazionale. L'articolo Disabilità, dal 1° gennaio 2027 entra a regime la riforma: nuovi compiti per i docenti, l’allarme dell’Anief sembra essere…",
+   "data": "2026-12-18",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "0d91dc0fe42d",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "riforme",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/dipendenze-giovanili-4-milioni-della-regione-per-portare-i-centri-di-ascolto-nelle-scuole-in-sicilia/",
+   "titolo": "Dipendenze giovanili, 4 milioni della Regione per portare i centri di ascolto nelle scuole in Sicilia",
+   "abstract": "Più spazi dedicati al benessere emotivo degli adolescenti direttamente tra i banchi di scuola. L'articolo Dipendenze giovanili, 4 milioni della Regione per portare i centri di ascolto nelle scuole in Sicilia sembra essere il primo su Orizzonte Scuola Notizie .",
+   "data": "2026-12-18",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "5ad9af63299e",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-ministeriale-n-227-dell-1-dicembre-2026",
+   "titolo": "Decreto Ministeriale n. 227 dell'1 dicembre 2026",
+   "abstract": "Disciplina dei requisiti e delle modalità di iscrizione nell'elenco degli enti certificatori delle competenze linguistico-comunicative in lingua straniera del personale scolastico.",
+   "data": "2026-12-18",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "d94857aea7fa",
+   "raccolto": "2026-12-18",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/decreto-milleproroghe-slitta-al-2028-il-nuovo-ordinamento-ata-proroghe-assunzione-docenti-irc-valide-fino-a-dicembre-2027-le-carte-didentita-cartacee-bozza/",
+   "titolo": "Decreto Milleproroghe, slitta al 2028 il nuovo ordinamento ATA, proroghe assunzione docenti IRC, valide fino a dicembre 2027 le carte d’identità cartacee. BOZZA",
+   "abstract": "Come ogni fine anno torna il decreto Milleproroghe, il tradizionale provvedimento \"omnibus\" pensato per rinviare scadenze imminenti e garantire la continuità amministrativa. La bozza, composta da 17 articoli e attesa in Consiglio dei ministri per il 22 dicembre, tocca settori…",
+   "data": "2026-12-18",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica",
+    "milleproroghe"
+   ],
+   "id": "f1a219260c04",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dirigenziale-n-23692-del-17-dicembre-2026",
+   "titolo": "Decreto Dirigenziale n. 23692 del 17 dicembre 2026",
+   "abstract": "DGRUF - Decreto Dirigenziale n. 23692 del 17 dicembre 2026 - società Media Press S.r.l. Determina di affidare, ai sensi dell'art. 50 comma 1 , lett. b), d.lgs. n. 36/2023, il servizio di rassegna stampa, per il periodo dal 01/01/2027 al 31/12/2027, all'operatore economico Media…",
+   "data": "2026-12-18",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "575eec97a13e",
+   "raccolto": "2026-12-18",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dirigenziale-n-219669-del-15-dicembre-2026",
+   "titolo": "Decreto Dirigenziale n. 219669 del 15 dicembre 2026",
+   "abstract": "Assegnazione fondi USR Friuli Venezia Giulia L.23-2-2001 n.38 Contributo a favore dell Ufficio scolastico regionale per il Friuli Venezia Giulia tutela minoranze linguistiche lingua slovena ANNO 2026.",
+   "data": "2026-12-18",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "f7fb54e91da8",
+   "raccolto": "2026-12-18",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-1838-del-17-dicembre-2026",
    "titolo": "Decreto Direttoriale n. 1838 del 17 dicembre 2026",
    "abstract": "Procedura di mobilità volontaria per l'inquadramento nei ruoli del Ministero dell'istruzione e del merito di personale del Comparto Funzioni Centrali in servizio in posizione di comando presso le sedi del Ministero - anno 2026. Posti disponibili: n. 1 posto area funzionari - n…",
@@ -234,6 +586,23 @@
    "tipo": "atto",
    "categorie": [],
    "id": "3b411b8fa2e4",
+   "raccolto": "2026-12-18",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dipartimentale-n-185-del-17-dicembre-2026",
+   "titolo": "Decreto Dipartimentale n. 185 del 17 dicembre 2026",
+   "abstract": "DGRUF - Decreto Dipartimentale n. 185 del 17 dicembre 2026 -LU.DA Impianti Teknologici S.r.l.s. È approvato il contratto n. 43 del 03/12/2026, controfirmato dall'amministratore unico della LU.DA Impianti Teknologici S.r.l.s. in data 03/12/2026, relativo alla Trattiva Diretta n…",
+   "data": "2026-12-18",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "230f34c314b2",
    "raccolto": "2026-12-18",
    "abstract_tentato": true,
    "sezioni": [
@@ -291,6 +660,44 @@
    "raccolto": "2026-12-18",
    "sezioni": [
     "esami"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/bambino-preso-a-calci-alla-recita-di-natale-roberta-bruzzone-la-prevenzione-della-violenza-comincia-anche-da-un-adulto-capace-di-fermare-una-recita-quando-un-bambino-sta-soffrendo/",
+   "titolo": "Bambino preso a calci alla recita di Natale, Roberta Bruzzone: “La prevenzione della violenza comincia anche da un adulto capace di fermare una recita quando un bambino sta soffrendo”",
+   "abstract": "Piange, ma continua a cantare. Alle sue spalle, sul palco della recita di Natale, una compagna sembra prenderlo ripetutamente a calci, e lui non smette. Il video arriva dall'Arkansas, negli Stati Uniti: lo ha pubblicato su TikTok la madre del bambino e da lì ha fatto il giro dei…",
+   "data": "2026-12-18",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Genitori"
+   ],
+   "id": "6f44540099ab",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/bambino-bullizzato-durante-la-recita",
+   "titolo": "Bambino bullizzato durante la recita, Bruzzone: mancata risposta di docenti e genitori, il loro compito è interrompere la violenza",
+   "abstract": "Un concerto scolastico di Natale in Arkansas, negli Stati Uniti, si è trasformato in un caso che ha fatto il giro del mondo. Protagonista involontario è un bambino, ripreso in lacrime mentre si esibiva insieme ai compagni per la recita natalizia. Il filmato, diffuso sui social…",
+   "data": "2026-12-18",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Bullismo",
+    "Recita di Natale"
+   ],
+   "id": "9a499fda85a3",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "studenti",
+    "personale"
    ],
    "superiori": false
   },
@@ -354,6 +761,27 @@
    "superiori": false
   },
   {
+   "url": "https://www.tecnicadellascuola.it/anno-di-prova-2026-2027-laboratori-formativi-in-presenza-dalle-nuove-indicazioni-nazionali-allia-le-tematiche-prioritarie-individuate-dal-mim",
+   "titolo": "Anno di prova 2026/2027, laboratori formativi in presenza: dalle nuove Indicazioni nazionali all’IA, le tematiche prioritarie individuate dal MIM",
+   "abstract": "Per l’a.s. 2026/2027 i laboratori formativi destinati ai docenti in periodo di formazione e prova saranno organizzati, di norma, in quattro incontri in presenza della durata di tre ore ciascuno. La nota MIM prot. n. 219837 del 15 dicembre 2026 conferma il monte ore complessivo…",
+   "data": "2026-12-18",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "anno di prova",
+    "Docenti neoassunti"
+   ],
+   "id": "91ca8f4557a9",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "riforme",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.orizzontescuola.it/a-natale-lasciamo-riposare-gli-studenti-i-dati-ocse-oltre-due-ore-di-compiti-al-giorno-si-osservano-risultati-mediamente-inferiori/",
    "titolo": "A Natale lasciamo riposare gli studenti. I dati OCSE: oltre due ore di compiti al giorno si osservano risultati mediamente inferiori",
    "abstract": "Si avvicina il Natale e milioni di studenti e studentesse italiani si preparano a lasciare temporaneamente le aule scolastiche. Una pausa attesa, necessaria, preziosa, che dovrebbe consentire il recupero delle energie psicofisiche, la riscoperta delle relazioni familiari, il…",
@@ -370,6 +798,24 @@
     "personale"
    ],
    "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/10-mestieri-richiesti-che-si-imparano-nei-corsi-iefp-ancora-scelti-da-pochissimi-studenti-elettricisti-meccanici-e-muratori-qualificati-che-le-imprese-faticano-a-trovare/",
+   "titolo": "10 mestieri richiesti che si imparano nei corsi IeFP, ancora scelti da pochissimi studenti: elettricisti, meccanici e muratori qualificati che le imprese faticano a trovare",
+   "abstract": "Le aziende hanno bisogno di loro, ma i ragazzi che scelgono i corsi dove si imparano sono pochi. In vista delle iscrizioni alle superiori, che riguardano circa mezzo milione di famiglie, Skuola.net ha raccolto in una guida dieci tra i mestieri più richiesti dal mercato del…",
+   "data": "2026-12-18",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "7a2876b571ce",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
   },
   {
    "url": "https://www.tecnicadellascuola.it/il-grande-gatsby-in-dono-a-7-000-studenti-e-il-progetto-del-salone-internazionale-del-libro-di-torino",
