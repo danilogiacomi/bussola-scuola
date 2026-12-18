@@ -1,38 +1,73 @@
 {
- "aggiornato": "2026-12-18T18:56:22+00:00",
+ "aggiornato": "2026-12-18T23:42:53+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-18T18:56:22+00:00",
-   "ultimo_ok": "2026-12-18T18:56:22+00:00"
+   "controllato": "2026-12-18T23:42:53+00:00",
+   "ultimo_ok": "2026-12-18T23:42:53+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-12-18T18:56:22+00:00",
-   "ultimo_ok": "2026-12-18T18:56:22+00:00"
+   "controllato": "2026-12-18T23:42:53+00:00",
+   "ultimo_ok": "2026-12-18T23:42:53+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-18T18:56:22+00:00",
-   "ultimo_ok": "2026-12-18T18:56:22+00:00"
+   "controllato": "2026-12-18T23:42:53+00:00",
+   "ultimo_ok": "2026-12-18T23:42:53+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
    "voci": 28,
-   "controllato": "2026-12-18T18:56:22+00:00",
-   "ultimo_ok": "2026-12-18T18:56:22+00:00"
+   "controllato": "2026-12-18T23:42:53+00:00",
+   "ultimo_ok": "2026-12-18T23:42:53+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-12-18T18:56:22+00:00",
-   "ultimo_ok": "2026-12-18T18:56:22+00:00"
+   "controllato": "2026-12-18T23:42:53+00:00",
+   "ultimo_ok": "2026-12-18T23:42:53+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.orizzontescuola.it/bocciatura-legittima-con-4-in-italiano-greco-latino-e-scienze-il-tar-dice-no-al-ricorso-della-famiglia-lo-scrutinio-si-basa-sulle-insufficienze-e-non-sulle-carenze-del-pdp/",
+   "titolo": "“Bocciatura legittima con 4 in italiano, greco, latino e scienze”, il TAR dice no al ricorso della famiglia: “Lo scrutinio si basa sulle insufficienze e non sulle carenze del PDP”",
+   "abstract": "Il Tribunale amministrativo regionale della Lombardia, sezione staccata di Brescia (Sezione Seconda), ha respinto il ricorso presentato dai genitori di una studentessa del primo anno di liceo classico contro la mancata ammissione alla classe seconda. Con la sentenza n…",
+   "data": "2026-12-18",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Sentenze"
+   ],
+   "id": "9a46aa4bb23d",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/zaino-giacca-e-quaderni-preparati-da-mamma-e-papa-daniele-novara-il-genitore-deve-fare-da-regista-non-da-esecutore/",
+   "titolo": "Zaino, giacca e quaderni preparati da mamma e papà, Daniele Novara: “Il genitore deve fare da regista, non da esecutore”",
+   "abstract": "Lo zaino da preparare, le scarpe da rimettere a posto, la giacca, i quaderni. Un genitore ha scritto al pedagogista Daniele Novara che con la figlia di sette anni deve ricordare tutto, sempre: basta non seguirla passo dopo passo e qualcosa le sfugge. Da qui il dubbio. È ancora…",
+   "data": "2026-12-18",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori"
+   ],
+   "id": "83d5635e2332",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.orizzontescuola.it/voto-fuori-sede-dal-29-dicembre-i-comuni-inviano-al-viminale-i-dati-sugli-elettori-ammessi-circolare/",
    "titolo": "Voto fuori sede, dal 29 dicembre i Comuni inviano al Viminale i dati sugli elettori ammessi. Circolare",
@@ -162,6 +197,40 @@
    "sezioni": [
     "studenti",
     "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/sicilia-express-delle-feste-domani-il-via-da-torino-biglietti-da-2990-euro-2-200-posti-e-intrattenimento-a-bordo/",
+   "titolo": "Sicilia Express delle feste, domani il via da Torino: biglietti da 29,90 euro, 2.200 posti e intrattenimento a bordo",
+   "abstract": "Tutto pronto per il ritorno a casa dei fuorisede siciliani per le festività natalizie. Domani, sabato 19 dicembre, partirà da Torino il primo Sicilia Express delle feste, il treno straordinario promosso dalla Regione Siciliana per rispondere al caro-voli e permettere a studenti…",
+   "data": "2026-12-18",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "b3cd4b406a06",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/scuola-lallarme-demografico-persi-800mila-alunni-e-chiuse-1-571-sedi-anief-stop-ai-tagli-si-investa-in-classi-meno-numerose-e-nei-piccoli-comuni/",
+   "titolo": "Scuola, l’allarme demografico: persi 800mila alunni e chiuse 1.571 sedi. Anief: “Stop ai tagli, si investa in classi meno numerose e nei piccoli comuni”",
+   "abstract": "Il calo demografico sta ridisegnando la geografia dell'istruzione in Italia, con effetti particolarmente pesanti nel Mezzogiorno e nelle aree interne. L'articolo Scuola, l’allarme demografico: persi 800mila alunni e chiuse 1.571 sedi. Anief: “Stop ai tagli, si investa in classi…",
+   "data": "2026-12-18",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "67ecc54d76ee",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "studenti"
    ],
    "superiori": false
   },
@@ -360,6 +429,31 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/invalidita-civile-e-legge-104-dal-1-gennaio-nuova-procedura-per-le-prestazioni-economiche-non-basta-il-certificato-medico-necessari-anche-i-dati-socioeconomici-chiarimento-inps/",
+   "titolo": "Invalidità civile e legge 104, dal 1° gennaio nuova procedura: per pensioni e indennità non basta il certificato medico, necessari anche i dati socioeconomici. Chiarimento INPS",
+   "abstract": "Dal 1° gennaio 2027 la nuova modalità di accertamento della condizione di disabilità sarà operativa sull’intero territorio nazionale, comprese le province non ancora coinvolte nella fase di sperimentazione. L'articolo Invalidità civile e legge 104, dal 1° gennaio nuova…",
+   "data": "2026-12-18",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "ATA",
+    "Cronaca",
+    "Docenti",
+    "Genitori",
+    "Inps",
+    "invalidità",
+    "legge 104/92"
+   ],
+   "id": "8daa5fa98364",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.orizzontescuola.it/intelligenza-artificiale-per-controllare-gli-studenti-durante-gli-esami-e-individuare-comportamenti-fraudolenti-quali-rischi/",
    "titolo": "Intelligenza artificiale per controllare gli studenti durante gli esami e individuare comportamenti fraudolenti: quali rischi",
    "abstract": "Il Ministero dell'Istruzione e del Merito prende in considerazione questi strumenti nell'Allegato tecnico al Decreto ministeriale n. 215 del 6 novembre 2026, contenente le indicazioni per l'utilizzo dell'intelligenza artificiale nelle istituzioni scolastiche. L'articolo…",
@@ -471,6 +565,24 @@
    "raccolto": "2026-12-18",
    "sezioni": [
     "riforme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/educazione-finanziaria-a-scuola-lapidge-chiarisce-in-cattedra-solo-i-docenti-gli-esperti-esterni-a-supporto-e-a-titolo-gratuito/",
+   "titolo": "Educazione finanziaria a scuola, l’APIDGE chiarisce: “In cattedra solo i docenti, gli esperti esterni a supporto e a titolo gratuito”",
+   "abstract": "Con l'introduzione dell'educazione finanziaria all'interno dei percorsi di Educazione civica — prevista dalla Legge 92/2019 e dalla Legge Capitali del 2024 — si rende necessario tracciare un confine chiaro sui ruoli all'interno degli istituti scolastici. L'articolo Educazione…",
+   "data": "2026-12-18",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "2091a6b6d39e",
+   "raccolto": "2026-12-18",
+   "sezioni": [
+    "riforme",
+    "personale"
    ],
    "superiori": false
   },
@@ -816,6 +928,24 @@
     "studenti"
    ],
    "superiori": true
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/-noisiamolescuole-a-donnas-ao-e-avigliana-to-due-nuove-scuole-aperte-a-tutti",
+   "titolo": "#NoiSiamoLeScuole: a Donnas (AO) e Avigliana (TO) due nuove scuole aperte a tutti",
+   "abstract": "Il video racconto del Ministero dell’Istruzione e del Merito questa settimana è dedicato alla scuola di Grand Vert, nel Comune di Donnas (AO), e all’ITCG “Galileo Galilei” di Avigliana (TO). Due interventi realizzati grazie ai fondi PNRR per offrire ambienti di apprendimento…",
+   "data": "2026-12-18",
+   "fonte": "mim",
+   "tipo": "notizia",
+   "categorie": [
+    "Comunicato"
+   ],
+   "id": "94a1e52663a1",
+   "raccolto": "2026-12-18",
+   "abstract_tentato": true,
+   "sezioni": [
+    "innovazione"
+   ],
+   "superiori": false
   },
   {
    "url": "https://www.tecnicadellascuola.it/il-grande-gatsby-in-dono-a-7-000-studenti-e-il-progetto-del-salone-internazionale-del-libro-di-torino",
