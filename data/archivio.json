@@ -1,38 +1,152 @@
 {
- "aggiornato": "2026-12-18T23:42:53+00:00",
+ "aggiornato": "2026-12-19T10:47:26+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-18T23:42:53+00:00",
-   "ultimo_ok": "2026-12-18T23:42:53+00:00"
+   "controllato": "2026-12-19T10:47:26+00:00",
+   "ultimo_ok": "2026-12-19T10:47:26+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-12-18T23:42:53+00:00",
-   "ultimo_ok": "2026-12-18T23:42:53+00:00"
+   "controllato": "2026-12-19T10:47:26+00:00",
+   "ultimo_ok": "2026-12-19T10:47:26+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-18T23:42:53+00:00",
-   "ultimo_ok": "2026-12-18T23:42:53+00:00"
+   "controllato": "2026-12-19T10:47:26+00:00",
+   "ultimo_ok": "2026-12-19T10:47:26+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 28,
-   "controllato": "2026-12-18T23:42:53+00:00",
-   "ultimo_ok": "2026-12-18T23:42:53+00:00"
+   "voci": 26,
+   "controllato": "2026-12-19T10:47:26+00:00",
+   "ultimo_ok": "2026-12-19T10:47:26+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-12-18T23:42:53+00:00",
-   "ultimo_ok": "2026-12-18T23:42:53+00:00"
+   "controllato": "2026-12-19T10:47:26+00:00",
+   "ultimo_ok": "2026-12-19T10:47:26+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.orizzontescuola.it/un-genitore-non-direbbe-mai-questo-a-un-figlio-ma-lia-lha-fatto-la-campagna-che-fa-recitare-ai-genitori-le-vere-risposte-dei-chatbot-ai-ragazzi/",
+   "titolo": "“Un genitore non direbbe mai questo a un figlio. Ma l’IA l’ha fatto”: la campagna che fa recitare ai genitori le vere risposte dei chatbot ai ragazzi",
+   "abstract": "Tre scene di vita familiare, tre figli che fanno una domanda delicata, tre genitori che rispondono nel modo peggiore possibile. Le battute, però, non le ha scritte uno sceneggiatore: sono risposte che i chatbot hanno dato davvero a dei minori. L'articolo “Un genitore non direbbe…",
+   "data": "2026-12-19",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori"
+   ],
+   "id": "504d8eb3b467",
+   "raccolto": "2026-12-19",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/manovra-manzi-pd-bene-piu-risorse-per-il-sostegno-psicologico-nelle-scuole-ma-servono-professionisti-stabili-dentro-le-scuole-non-basta-unapp",
+   "titolo": "Manovra, Manzi (Pd): bene più risorse per il sostegno psicologico nelle scuole, ma servono professionisti stabili dentro le scuole, non basta un’app",
+   "abstract": "Bene le risorse del Fondo per il sostegno psicologico degli studenti, ma non può essere un’app a gestire il benessere psicologico dei giovani. A dirlo Irene Manzi, responsabile nazionale scuola del Pd. Ecco la sua nota: “Il governo, con una riformulazione ad un emendamento di…",
+   "data": "2026-12-19",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Irene Manzi (Pd)",
+    "psicologo a scuola"
+   ],
+   "id": "24c6b607b70c",
+   "raccolto": "2026-12-19",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/famiglia-nel-bosco-i-bambini-mostrano-segni-di-regressione-dopo-gli-incontri-coi-genitori-lo-dicono-gli-assistenti-sociali",
+   "titolo": "Famiglia nel bosco, i bambini mostrano segni di regressione dopo gli incontri coi genitori: lo dicono gli assistenti sociali",
+   "abstract": "Si torna a parlare della cosiddetta “famiglia del bosco”. Le ultime notizie riguardano la nuova relazione degli assistenti sociali che parlano di segni di “regressione” mostrati dai tre figli in seguito al loro graduale rientro dai genitori che il tribunale ha disposto. Lo…",
+   "data": "2026-12-19",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "famiglia nel bosco",
+    "Genitori e figli"
+   ],
+   "id": "6e3d3a814b2f",
+   "raccolto": "2026-12-19",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/cose-ladhd-non-centra-la-svogliatezza-ecco-cosa-succede-nel-cervello-di-alcuni-studenti",
+   "titolo": "Cos’è l’Adhd? Non c’entra la svogliatezza: ecco cosa succede nel cervello di alcuni studenti",
+   "abstract": "L’ADHD non si manifesta allo stesso modo in tutti gli studenti e non sempre è facile riconoscerne i segnali. Dietro un’apparente svogliatezza, una continua irrequietezza o la difficoltà a seguire le attività possono nascondersi bisogni che meritano di essere compresi, non…",
+   "data": "2026-12-19",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Disturbi dell'apprendimento"
+   ],
+   "id": "a7b7848493e2",
+   "raccolto": "2026-12-19",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/come-si-insegna-la-grammatica-valenziale-nella-scuola-primaria-il-corso-e-learning-per-i-docenti",
+   "titolo": "Come si insegna la grammatica valenziale nella scuola primaria? Il corso e-learning per i docenti",
+   "abstract": "La grammatica è spesso percepita dagli alunni come un insieme di regole da imparare e applicare, non sempre facili da comprendere. Eppure, esiste un modo diverso di affrontarla, partendo da come funzionano le frasi e dal ruolo centrale del verbo. È il principio alla base della…",
+   "data": "2026-12-19",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Didattica",
+    "Grammatica valenziale"
+   ],
+   "id": "98c29ce19caa",
+   "raccolto": "2026-12-19",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/bocciatura-alla-scuola-media-anche-il-docente-che-assegna-la-sufficienza-puo-votare-per-la-non-ammissione-alla-classe-successiva",
+   "titolo": "Bocciatura alla scuola media, anche il docente che assegna la sufficienza può votare per la non ammissione alla classe successiva",
+   "abstract": "La presenza di numerose insufficienze, anche non particolarmente gravi se considerate singolarmente, può giustificare la non ammissione alla classe successiva quando le lacune sono diffuse e persistenti e compromettono la possibilità di affrontare proficuamente il successivo…",
+   "data": "2026-12-19",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Bocciatura",
+    "Tar"
+   ],
+   "id": "3fffdf697e3b",
+   "raccolto": "2026-12-19",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.orizzontescuola.it/bocciatura-legittima-con-4-in-italiano-greco-latino-e-scienze-il-tar-dice-no-al-ricorso-della-famiglia-lo-scrutinio-si-basa-sulle-insufficienze-e-non-sulle-carenze-del-pdp/",
    "titolo": "“Bocciatura legittima con 4 in italiano, greco, latino e scienze”, il TAR dice no al ricorso della famiglia: “Lo scrutinio si basa sulle insufficienze e non sulle carenze del PDP”",
