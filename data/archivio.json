@@ -1,35 +1,36 @@
 {
- "aggiornato": "2026-12-19T20:16:15+00:00",
+ "aggiornato": "2026-12-19T23:10:20+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-19T20:16:15+00:00",
-   "ultimo_ok": "2026-12-19T20:16:15+00:00"
+   "controllato": "2026-12-19T23:10:20+00:00",
+   "ultimo_ok": "2026-12-19T23:10:20+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-12-19T20:16:15+00:00",
-   "ultimo_ok": "2026-12-19T20:16:15+00:00"
+   "controllato": "2026-12-19T23:10:20+00:00",
+   "ultimo_ok": "2026-12-19T23:10:20+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-19T20:16:15+00:00",
-   "ultimo_ok": "2026-12-19T20:16:15+00:00"
+   "controllato": "2026-12-19T23:10:20+00:00",
+   "ultimo_ok": "2026-12-19T23:10:20+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
    "voci": 29,
-   "controllato": "2026-12-19T20:16:15+00:00",
-   "ultimo_ok": "2026-12-19T20:16:15+00:00"
+   "controllato": "2026-12-19T23:10:20+00:00",
+   "ultimo_ok": "2026-12-19T23:10:20+00:00"
   },
   "tecnicadellascuola": {
-   "esito": "ok",
+   "esito": "errore",
    "voci": 30,
-   "controllato": "2026-12-19T20:16:15+00:00",
-   "ultimo_ok": "2026-12-19T20:16:15+00:00"
+   "controllato": "2026-12-19T23:10:20+00:00",
+   "ultimo_ok": "2026-12-19T20:16:15+00:00",
+   "messaggio": "feed non raggiungibile (HTTPError)"
   }
  },
  "notizie": [
