@@ -1,35 +1,35 @@
 {
- "aggiornato": "2026-12-19T10:47:26+00:00",
+ "aggiornato": "2026-12-19T15:54:45+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-19T10:47:26+00:00",
-   "ultimo_ok": "2026-12-19T10:47:26+00:00"
+   "controllato": "2026-12-19T15:54:45+00:00",
+   "ultimo_ok": "2026-12-19T15:54:45+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-12-19T10:47:26+00:00",
-   "ultimo_ok": "2026-12-19T10:47:26+00:00"
+   "controllato": "2026-12-19T15:54:45+00:00",
+   "ultimo_ok": "2026-12-19T15:54:45+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-19T10:47:26+00:00",
-   "ultimo_ok": "2026-12-19T10:47:26+00:00"
+   "controllato": "2026-12-19T15:54:45+00:00",
+   "ultimo_ok": "2026-12-19T15:54:45+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
    "voci": 26,
-   "controllato": "2026-12-19T10:47:26+00:00",
-   "ultimo_ok": "2026-12-19T10:47:26+00:00"
+   "controllato": "2026-12-19T15:54:45+00:00",
+   "ultimo_ok": "2026-12-19T15:54:45+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-12-19T10:47:26+00:00",
-   "ultimo_ok": "2026-12-19T10:47:26+00:00"
+   "controllato": "2026-12-19T15:54:45+00:00",
+   "ultimo_ok": "2026-12-19T15:54:45+00:00"
   }
  },
  "notizie": [
@@ -47,6 +47,136 @@
    "raccolto": "2026-12-19",
    "sezioni": [
     "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/quello-che-insegniamo-oggi-servira-ancora-tra-dieci-anni-come-dovrebbero-cambiare-scuola-e-universita-per-preparare-i-giovani-al-futuro/",
+   "titolo": "“Quello che insegniamo oggi servirà ancora tra dieci anni?”: come dovrebbero cambiare scuola e università per preparare i giovani al futuro",
+   "abstract": "L'accelerazione impressa dalle nuove tecnologie, dall'intelligenza artificiale fino al calcolo quantistico, impone un ripensamento radicale dei modelli formativi tradizionali. È questa la riflessione al centro di un intervento condiviso su Instagram da Gianpaolo Di Giovanni…",
+   "data": "2026-12-19",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "2b67ede7e2d8",
+   "raccolto": "2026-12-19",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/viaggio-distruzione-3-studenti-si-sentono-male-in-crociera-e-finiscono-in-ospedale-ipotesi-intossicazione-alimentare/",
+   "titolo": "Viaggio d’istruzione, 3 studenti si sentono male in crociera e finiscono in ospedale: ipotesi intossicazione alimentare",
+   "abstract": "Tre studenti delle classi quinte di un liceo della provincia di Lecce hanno dovuto interrompere in anticipo il viaggio d'istruzione, finito per loro in un ospedale spagnolo. L'articolo Viaggio d’istruzione, 3 studenti si sentono male in crociera e finiscono in ospedale: ipotesi…",
+   "data": "2026-12-19",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "62d857695c44",
+   "raccolto": "2026-12-19",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/vacanze-di-natale-i-consigli-della-psicoanalista-per-trasformarle-in-un-vero-momento-di-riposo-per-tutta-la-famiglia/",
+   "titolo": "Vacanze di Natale, i consigli della psicoanalista per trasformarle in un vero momento di riposo per tutta la famiglia",
+   "abstract": "Qualche ora al giorno senza impegni, bambini liberi di annoiarsi, il telefono lontano dalla tavola. Sono alcuni dei consigli che la psicoanalista Adelia Lucattini, membro ordinario della Società Psicoanalitica Italiana, ha dato in vista delle feste, con l’intento di non…",
+   "data": "2026-12-19",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori"
+   ],
+   "id": "6bb2ff3a389e",
+   "raccolto": "2026-12-19",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/universita-telematiche-porta-pd-presenta-uninterrogazione-e-chiede-esami-in-ambasciate-e-consolati-per-gli-studenti-italiani-residenti-allestero/",
+   "titolo": "Università telematiche, Porta (Pd) presenta un’interrogazione e chiede esami in ambasciate e consolati per gli studenti italiani residenti all’estero",
+   "abstract": "Il deputato del Pd Fabio Porta ha presentato un'interrogazione al ministro dell'Università e della Ricerca sugli esami in presenza imposti agli studenti iscritti all'AIRE, l'anagrafe degli italiani residenti all'estero, che frequentano un'università telematica. L'articolo…",
+   "data": "2026-12-19",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti",
+    "Università"
+   ],
+   "id": "81d311eb17e4",
+   "raccolto": "2026-12-19",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/sviluppatori-web-grafici-e-contabili-in-calo-occupazionale-la-laurea-entrera-in-crisi-varra-di-piu-lesperienza-in-crescita-infermieri-giardinieri-e-muratori-come-cambiera-il-lavoro-entro-il-20/",
+   "titolo": "Sviluppatori web, grafici e contabili in calo occupazionale. La Laurea entrerà in crisi, varrà di più l’esperienza. In crescita infermieri, giardinieri e muratori. Come cambierà il lavoro entro il 2032",
+   "abstract": "È uno degli elementi che emerge dal Future of Jobs Report 2027 del World Economic Forum, pubblicato a dicembre 2026 e basato sulle aspettative di oltre 1.500 grandi datori di lavoro, operanti in 55 economie e 28 settori produttivi. L'articolo Sviluppatori web, grafici e…",
+   "data": "2026-12-19",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "Scuole"
+   ],
+   "id": "b18a5df8c5b1",
+   "raccolto": "2026-12-19",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/recite-di-natale-nella-scuola-infanzia-aspettative-degli-adulti-o-bisogni-dei-bambini/",
+   "titolo": "Recite di Natale nella scuola infanzia: aspettative degli adulti o bisogni dei bambini?",
+   "abstract": "Ogni mese di dicembre, nei servizi educativi e nelle scuole dell'infanzia, si riaccende un dibattito ricorrente: organizzare o meno la tradizionale recita di Natale? Su questo tema interviene con una riflessione la dott.ssa Rachele Pallotto, pedagogista, che sul suo profilo…",
+   "data": "2026-12-19",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori"
+   ],
+   "id": "717d2ed48f6d",
+   "raccolto": "2026-12-19",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/open-day-la-partecipazione-dei-docenti-non-e-obbligatoria-e-non-rientra-nelle-4040-ore-il-compenso-e-il-caso-delle-funzioni-strumentali/",
+   "titolo": "Open day, la partecipazione dei docenti non è obbligatoria e non rientra nelle 40+40 ore. Il compenso e il caso delle funzioni strumentali",
+   "abstract": "A chiarirlo è stato l'avvocato Alessandro De Martino durante una puntata di Diritto in cattedra , la rubrica di Orizzonte Scuola dedicata ai diritti, ai doveri e alle responsabilità del personale scolastico, condotta da Francesco Bunetto. L'articolo Open day, la partecipazione…",
+   "data": "2026-12-19",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "eb0e9fcd3e05",
+   "raccolto": "2026-12-19",
+   "sezioni": [
+    "riforme",
+    "personale"
    ],
    "superiori": false
   },
@@ -69,6 +199,24 @@
     "inclusione"
    ],
    "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/liberta-dinsegnamento-chi-decide-che-cosa-e-con-quali-libri-si-insegna",
+   "titolo": "Libertà d’insegnamento: chi decide che cosa e con quali libri si insegna?",
+   "abstract": "Chi decide con quali libri si insegna? A porre al centro dell’attenzione la questione è stato il manuale di storia Trame del tempo 3 (Laterza), pensato per le classi quinte delle superiori, contenente pagine di storia dedicate al governo Meloni, in merito alle quali il ministro…",
+   "data": "2026-12-19",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Libertà di insegnamento"
+   ],
+   "id": "c367f930b724",
+   "raccolto": "2026-12-19",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
   },
   {
    "url": "https://www.tecnicadellascuola.it/famiglia-nel-bosco-i-bambini-mostrano-segni-di-regressione-dopo-gli-incontri-coi-genitori-lo-dicono-gli-assistenti-sociali",
@@ -129,6 +277,24 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/cinema-e-teatro-il-77-dei-giovani-tra-6-e-24-anni-e-andato-in-sala-almeno-una-volta-nel-2025-il-34-a-teatro-i-dati/",
+   "titolo": "Cinema e teatro, il 77% dei giovani tra 6 e 24 anni è andato in sala almeno una volta nel 2025, il 34% a teatro. I dati",
+   "abstract": "Tra il 2023 e il 2025 il pubblico del teatro è cresciuto del 13%, arrivando a quasi 29,8 milioni di spettatori. Nello stesso periodo quello del cinema è sceso del 3%, a poco meno di 71,8 milioni di biglietti. L'articolo Cinema e teatro, il 77% dei giovani tra 6 e 24 anni è…",
+   "data": "2026-12-19",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Studenti"
+   ],
+   "id": "8f001b713dc8",
+   "raccolto": "2026-12-19",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.tecnicadellascuola.it/bocciatura-alla-scuola-media-anche-il-docente-che-assegna-la-sufficienza-puo-votare-per-la-non-ammissione-alla-classe-successiva",
    "titolo": "Bocciatura alla scuola media, anche il docente che assegna la sufficienza può votare per la non ammissione alla classe successiva",
    "abstract": "La presenza di numerose insufficienze, anche non particolarmente gravi se considerate singolarmente, può giustificare la non ammissione alla classe successiva quando le lacune sono diffuse e persistenti e compromettono la possibilità di affrontare proficuamente il successivo…",
@@ -144,6 +310,28 @@
    "raccolto": "2026-12-19",
    "sezioni": [
     "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/alunni-indisciplinati-maestra-esasperata-gli-tappa-la-bocca-col-nastro-adesivo-licenziata-dovra-risarcire-le-famiglie-rischia-di-perdere-labilitazione",
+   "titolo": "Alunni indisciplinati, maestra esasperata gli tappa la bocca col nastro adesivo: licenziata, dovrà risarcire le famiglie, rischia di perdere l’abilitazione",
+   "abstract": "Il burnout tra i docenti è una condizione psicologica difficile, un disagio interiore, che a volte, se non affrontata, può produrre effetti pericolosi. A scatenare le forme di sofferenza spesso sono gli alunni. Al punto che l’insegnante arriva a compiere azioni irrazionali e al…",
+   "data": "2026-12-19",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Burnout",
+    "Disciplina",
+    "Licenziamento",
+    "Svezia"
+   ],
+   "id": "707f7faeae89",
+   "raccolto": "2026-12-19",
+   "sezioni": [
+    "studenti",
+    "personale"
    ],
    "superiori": false
   },
