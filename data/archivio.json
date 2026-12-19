@@ -1,35 +1,35 @@
 {
- "aggiornato": "2026-12-19T15:54:45+00:00",
+ "aggiornato": "2026-12-19T20:16:15+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-19T15:54:45+00:00",
-   "ultimo_ok": "2026-12-19T15:54:45+00:00"
+   "controllato": "2026-12-19T20:16:15+00:00",
+   "ultimo_ok": "2026-12-19T20:16:15+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-12-19T15:54:45+00:00",
-   "ultimo_ok": "2026-12-19T15:54:45+00:00"
+   "controllato": "2026-12-19T20:16:15+00:00",
+   "ultimo_ok": "2026-12-19T20:16:15+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-19T15:54:45+00:00",
-   "ultimo_ok": "2026-12-19T15:54:45+00:00"
+   "controllato": "2026-12-19T20:16:15+00:00",
+   "ultimo_ok": "2026-12-19T20:16:15+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 26,
-   "controllato": "2026-12-19T15:54:45+00:00",
-   "ultimo_ok": "2026-12-19T15:54:45+00:00"
+   "voci": 29,
+   "controllato": "2026-12-19T20:16:15+00:00",
+   "ultimo_ok": "2026-12-19T20:16:15+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-12-19T15:54:45+00:00",
-   "ultimo_ok": "2026-12-19T15:54:45+00:00"
+   "controllato": "2026-12-19T20:16:15+00:00",
+   "ultimo_ok": "2026-12-19T20:16:15+00:00"
   }
  },
  "notizie": [
@@ -163,6 +163,23 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/panini-senza-prosciutto-alla-festa-di-natale-alcune-madri-insorgono-per-loro-e-discriminazione-verso-i-bambini-cristiani/",
+   "titolo": "Panini senza prosciutto alla festa di Natale, alcune madri insorgono: per loro è discriminazione verso i bambini cristiani",
+   "abstract": "Una scuola primaria pubblica di Lanzarote, alle Canarie, ha chiesto alle famiglie di mandare i figli alla festa di Natale di martedì 22 dicembre con del cibo da dividere con i compagni. L'articolo Panini senza prosciutto alla festa di Natale, alcune madri insorgono: per loro è…",
+   "data": "2026-12-19",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "f1d7bc296fe9",
+   "raccolto": "2026-12-19",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.orizzontescuola.it/open-day-la-partecipazione-dei-docenti-non-e-obbligatoria-e-non-rientra-nelle-4040-ore-il-compenso-e-il-caso-delle-funzioni-strumentali/",
    "titolo": "Open day, la partecipazione dei docenti non è obbligatoria e non rientra nelle 40+40 ore. Il compenso e il caso delle funzioni strumentali",
    "abstract": "A chiarirlo è stato l'avvocato Alessandro De Martino durante una puntata di Diritto in cattedra , la rubrica di Orizzonte Scuola dedicata ai diritti, ai doveri e alle responsabilità del personale scolastico, condotta da Francesco Bunetto. L'articolo Open day, la partecipazione…",
@@ -215,6 +232,25 @@
    "raccolto": "2026-12-19",
    "sezioni": [
     "altro"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/graduatorie-ata-come-si-calcolano-i-punti-di-diplomi-lauree-certificazioni-e-servizi-le-differenze-tra-terza-fascia-e-24-mesi/",
+   "titolo": "Graduatorie ATA: come si calcolano i punti di diplomi, lauree, certificazioni e servizi. Le differenze tra terza fascia e 24 mesi",
+   "abstract": "La valutazione dei titoli del personale ATA non segue un unico sistema valido per ogni graduatoria. Il D.M. 21 maggio 2024, n. 89, disciplina la terza fascia per il triennio 2024-2027 mediante distinte tabelle allegate. I concorsi provinciali per soli titoli, invece, trovano…",
+   "data": "2026-12-19",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "ATA"
+   ],
+   "id": "fdcf46cfbb98",
+   "raccolto": "2026-12-19",
+   "sezioni": [
+    "riforme",
+    "personale",
+    "innovazione"
    ],
    "superiori": true
   },
