@@ -1,39 +1,196 @@
 {
- "aggiornato": "2026-12-19T23:10:20+00:00",
+ "aggiornato": "2026-12-20T10:51:07+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-19T23:10:20+00:00",
-   "ultimo_ok": "2026-12-19T23:10:20+00:00"
+   "controllato": "2026-12-20T10:51:07+00:00",
+   "ultimo_ok": "2026-12-20T10:51:07+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-12-19T23:10:20+00:00",
-   "ultimo_ok": "2026-12-19T23:10:20+00:00"
+   "controllato": "2026-12-20T10:51:07+00:00",
+   "ultimo_ok": "2026-12-20T10:51:07+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-19T23:10:20+00:00",
-   "ultimo_ok": "2026-12-19T23:10:20+00:00"
+   "controllato": "2026-12-20T10:51:07+00:00",
+   "ultimo_ok": "2026-12-20T10:51:07+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 29,
-   "controllato": "2026-12-19T23:10:20+00:00",
-   "ultimo_ok": "2026-12-19T23:10:20+00:00"
+   "voci": 24,
+   "controllato": "2026-12-20T10:51:07+00:00",
+   "ultimo_ok": "2026-12-20T10:51:07+00:00"
   },
   "tecnicadellascuola": {
-   "esito": "errore",
-   "voci": 30,
-   "controllato": "2026-12-19T23:10:20+00:00",
-   "ultimo_ok": "2026-12-19T20:16:15+00:00",
-   "messaggio": "feed non raggiungibile (HTTPError)"
+   "esito": "ok",
+   "voci": 26,
+   "controllato": "2026-12-20T10:51:07+00:00",
+   "ultimo_ok": "2026-12-20T10:51:07+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.orizzontescuola.it/nessuno-e-sbagliato-ognuno-di-noi-e-dialogo-ascolto-e-unicita-la-lezione-educativa-di-vincenzo-schettini/",
+   "titolo": "“Nessuno è sbagliato. Ognuno di noi È”: dialogo, ascolto e unicità, la lezione educativa di Vincenzo Schettini",
+   "abstract": "Il rapporto tra adulti e giovani, la fragilità emotiva degli adolescenti e la centralità del dialogo come strumento di crescita tornano al centro delle riflessioni di Vincenzo Schettini. Attraverso un messaggio condiviso sul profilo social La Fisica Che Ci Piace, il docente e…",
+   "data": "2026-12-20",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "920de02227c2",
+   "raccolto": "2026-12-20",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/recite-di-natale-il-cnddu-i-bambini-non-siano-esecutori-delle-aspettative-degli-adulti-proposta-una-sperimentazione-nazionale-dal-2027-28/",
+   "titolo": "Recite di Natale, il CNDDU: “I bambini non siano esecutori delle aspettative degli adulti”. Proposta una sperimentazione nazionale dal 2027/28",
+   "abstract": "Ripensare le recite natalizie nei servizi educativi e nelle scuole dell’infanzia, privilegiando il benessere dei bambini rispetto alla riuscita dello spettacolo. È quanto chiede il Coordinamento Nazionale Docenti della disciplina dei Diritti Umani (CNDDU). L'articolo Recite di…",
+   "data": "2026-12-20",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "e909058f20a5",
+   "raccolto": "2026-12-20",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/elettricisti-meccanici-muratori-parrucchieri-orafi-ecco-le-scuole-che-pochi-vogliono-fare-dove-si-insegnano-le-professioni-introvabili",
+   "titolo": "Elettricisti, meccanici, muratori, parrucchieri, orafi: ecco le scuole (che pochi vogliono fare) dove si insegnano le professioni introvabili",
+   "abstract": "Le scuole medie sono ormai diventate l’equivalente di un campionato di calcio: se alla fine del triennio ottieni voti alti è molto più probabile che tu venga orientato verso un liceo, al contrario se navighi attorno alla sufficienza striminzita è quasi certo che ti venga…",
+   "data": "2026-12-20",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Lavoro"
+   ],
+   "id": "846d517c0381",
+   "raccolto": "2026-12-20",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/educazione-civica-a-scuola-in-26-sistemi-educativi-europei-e-una-materia-separata-solo-17-prevedono-percorsi-di-specializzazione-per-i-docenti/",
+   "titolo": "Educazione civica, in 26 sistemi educativi europei è una materia separata. Solo 17 prevedono percorsi di specializzazione per i docenti",
+   "abstract": "L’educazione alla cittadinanza è presente nei curricoli di tutti i sistemi educativi europei analizzati, ma permangono differenze significative nelle modalità di insegnamento, nella formazione dei docenti e nelle opportunità di partecipazione degli studenti alla vita scolastica…",
+   "data": "2026-12-20",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "eurydice"
+   ],
+   "id": "f3ba10286ffe",
+   "raccolto": "2026-12-20",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/dirigenti-scolastici-non-basta-conoscere-la-normativa-il-percorso-con-le-guide-per-chi-gestisce-la-scuola",
+   "titolo": "Dirigenti scolastici, non basta conoscere la normativa: il percorso con le guide per chi gestisce la scuola",
+   "abstract": "Gestire una scuola significa prendere decisioni ogni giorno, spesso in tempi rapidi, muovendosi tra norme in continua evoluzione, scadenze, responsabilità organizzative e relazioni con personale, studenti e famiglie. Per i dirigenti scolastici, ma anche per chi fa parte dello…",
+   "data": "2026-12-20",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Dirigenti"
+   ],
+   "id": "86dc55649ba5",
+   "raccolto": "2026-12-20",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/concorso-docenti-secondaria-2027-quali-titoli-sono-valutabili",
+   "titolo": "Concorso docenti secondaria 2027, quali titoli sono valutabili?",
+   "abstract": "Nelle FAQ relative al concorso per la scuola secondaria, di cui al D.D.G. n. 2865 del 10 dicembre 2026, il Ministero dell’Istruzione e del Merito fornisce indicazioni sulla valutazione di alcuni titoli culturali e professionali. Superamento di precedenti concorsi PNRR I…",
+   "data": "2026-12-20",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Come diventare insegnante",
+    "concorso docenti 2027"
+   ],
+   "id": "02f65d41017c",
+   "raccolto": "2026-12-20",
+   "sezioni": [
+    "riforme",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/come-fare-una-lezione-in-una-classe-difficile-la-sfida-per-i-docenti",
+   "titolo": "Come fare una lezione in una classe difficile? La sfida per i docenti",
+   "abstract": "Non sempre una classe che non partecipa è una classe che non ha voglia di imparare. A volte è il modo stesso di fare lezione a non riuscire ad accendere l’interesse. Per i docenti la sfida è trovare nuove strade per coinvolgere gli studenti, senza rinunciare al rigore e agli…",
+   "data": "2026-12-20",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Didattica"
+   ],
+   "id": "6e97106fe686",
+   "raccolto": "2026-12-20",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/anno-di-prova-dei-docenti-come-si-svolgono-il-colloquio-e-il-test-finale",
+   "titolo": "Anno di prova dei docenti, come si svolgono il colloquio e il test finale",
+   "abstract": "Con la nota prot. n. 219837 del 15 dicembre 2026 il MIM riepiloga le modalità di valutazione del personale docente in periodo di formazione e prova, disciplinate dall’art. 13 del D.M. 226/2022. Il docente sostiene un colloquio davanti al Comitato di valutazione, che prende avvio…",
+   "data": "2026-12-20",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "anno di prova",
+    "Docenti neoassunti"
+   ],
+   "id": "d456e62aebb6",
+   "raccolto": "2026-12-20",
+   "sezioni": [
+    "esami",
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.orizzontescuola.it/un-genitore-non-direbbe-mai-questo-a-un-figlio-ma-lia-lha-fatto-la-campagna-che-fa-recitare-ai-genitori-le-vere-risposte-dei-chatbot-ai-ragazzi/",
    "titolo": "“Un genitore non direbbe mai questo a un figlio. Ma l’IA l’ha fatto”: la campagna che fa recitare ai genitori le vere risposte dei chatbot ai ragazzi",
