@@ -1,38 +1,59 @@
 {
- "aggiornato": "2026-12-20T10:51:07+00:00",
+ "aggiornato": "2026-12-20T16:09:58+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-20T10:51:07+00:00",
-   "ultimo_ok": "2026-12-20T10:51:07+00:00"
+   "controllato": "2026-12-20T16:09:58+00:00",
+   "ultimo_ok": "2026-12-20T16:09:58+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-12-20T10:51:07+00:00",
-   "ultimo_ok": "2026-12-20T10:51:07+00:00"
+   "controllato": "2026-12-20T16:09:58+00:00",
+   "ultimo_ok": "2026-12-20T16:09:58+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-20T10:51:07+00:00",
-   "ultimo_ok": "2026-12-20T10:51:07+00:00"
+   "controllato": "2026-12-20T16:09:58+00:00",
+   "ultimo_ok": "2026-12-20T16:09:58+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 24,
-   "controllato": "2026-12-20T10:51:07+00:00",
-   "ultimo_ok": "2026-12-20T10:51:07+00:00"
+   "voci": 27,
+   "controllato": "2026-12-20T16:09:58+00:00",
+   "ultimo_ok": "2026-12-20T16:09:58+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 26,
-   "controllato": "2026-12-20T10:51:07+00:00",
-   "ultimo_ok": "2026-12-20T10:51:07+00:00"
+   "controllato": "2026-12-20T16:09:58+00:00",
+   "ultimo_ok": "2026-12-20T16:09:58+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.orizzontescuola.it/noi-non-mettiamo-il-sostegno-altrimenti-il-bambino-si-sente-diverso-perche-negare-il-supporto-non-elimina-la-diversita-ma-crea-isolamento/",
+   "titolo": "“Noi non mettiamo il sostegno, altrimenti il bambino si sente diverso”: perché negare il supporto non elimina la diversità, ma crea isolamento",
+   "abstract": "Il tema dell'inclusione scolastica e del reale utilizzo delle risorse destinate alla disabilità torna al centro del dibattito attraverso un intervento pubblicato sulla pagina Instagram @cosemoltoaudhd. Lo spunto nasce da un episodio concreto vissuto nella scuola dell'infanzia…",
+   "data": "2026-12-20",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "Sostegno - Disabilità"
+   ],
+   "id": "d21f4af2a726",
+   "raccolto": "2026-12-20",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.orizzontescuola.it/nessuno-e-sbagliato-ognuno-di-noi-e-dialogo-ascolto-e-unicita-la-lezione-educativa-di-vincenzo-schettini/",
    "titolo": "“Nessuno è sbagliato. Ognuno di noi È”: dialogo, ascolto e unicità, la lezione educativa di Vincenzo Schettini",
@@ -55,6 +76,43 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/sicurezza-sul-lavoro-borsa-di-studio-da-500-euro-per-gli-studenti-degli-istituti-tecnici-adesioni-entro-il-31-gennaio/",
+   "titolo": "Sicurezza sul lavoro, borsa di studio da 500 euro per gli studenti degli istituti tecnici. Adesioni entro il 31 gennaio",
+   "abstract": "L’Associazione Italiana di Esperti in Sicurezza sul Lavoro e Ambiente (AIESiL) indice, per l’anno scolastico 2026/2027, una borsa di studio nazionale del valore di 500 euro, riservata agli studenti del quinto anno degli istituti tecnici. L'articolo Sicurezza sul lavoro, borsa di…",
+   "data": "2026-12-20",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti"
+   ],
+   "id": "571b4f257a11",
+   "raccolto": "2026-12-20",
+   "sezioni": [
+    "riforme",
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/rinfresco-di-natale-offerto-ai-genitori-gli-insegnanti-possono-essere-obbligati-ad-autotassarsi-attenzione-anche-alla-trasparenza/",
+   "titolo": "Rinfresco di Natale offerto ai genitori, gli insegnanti possono essere obbligati ad autotassarsi? Attenzione anche alla trasparenza",
+   "abstract": "Ne ha parlato l'avvocato Alessandro De Martino durante Diritto in cattedra , la rubrica di Orizzonte Scuola condotta da Francesco Bunetto, rispondendo a una domanda relativa all'autotassazione dei docenti. L'articolo Rinfresco di Natale offerto ai genitori, gli insegnanti…",
+   "data": "2026-12-20",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "6c0665f76c48",
+   "raccolto": "2026-12-20",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.orizzontescuola.it/recite-di-natale-il-cnddu-i-bambini-non-siano-esecutori-delle-aspettative-degli-adulti-proposta-una-sperimentazione-nazionale-dal-2027-28/",
    "titolo": "Recite di Natale, il CNDDU: “I bambini non siano esecutori delle aspettative degli adulti”. Proposta una sperimentazione nazionale dal 2027/28",
    "abstract": "Ripensare le recite natalizie nei servizi educativi e nelle scuole dell’infanzia, privilegiando il benessere dei bambini rispetto alla riuscita dello spettacolo. È quanto chiede il Coordinamento Nazionale Docenti della disciplina dei Diritti Umani (CNDDU). L'articolo Recite di…",
@@ -70,6 +128,45 @@
     "riforme",
     "studenti",
     "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/pensioni-torna-quota-64-confermata-ape-sociale-rivalutazione-assegni-medio-alti-cosa-prevede-la-manovra-2027/",
+   "titolo": "Pensioni: torna Quota 64, confermata Ape Sociale, rivalutazione assegni medio-alti. Cosa prevede la Manovra 2027",
+   "abstract": "Dopo lo stop registrato nel 2026, torna lo schema per la pensione anticipata, storico cavallo di battaglia della Lega, con l'introduzione di Quota 64. La misura consente l'uscita dal lavoro a 64 anni di età con 39 anni di contributi per gli uomini e 38 per le donne, requisiti…",
+   "data": "2026-12-20",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Pensioni",
+    "Legge di bilancio",
+    "pensionamenti"
+   ],
+   "id": "ca48c6eb562e",
+   "raccolto": "2026-12-20",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/ia-generativa-e-studio-il-44-dei-ragazzi-italiani-tra-16-e-19-anni-la-usa-per-la-scuola-o-la-formazione-in-europa-il-538/",
+   "titolo": "IA generativa e studio, il 44% dei ragazzi italiani tra 16 e 19 anni la usa per la scuola o la formazione. In Europa il 53,8%",
+   "abstract": "Quasi una persona su due, nell'Unione europea, ha usato l'intelligenza artificiale generativa. Secondo l'indagine europea sull'uso delle tecnologie digitali, nel 2026 il 47,9% delle persone tra i 16 e i 74 anni ha usato almeno uno di questi strumenti negli ultimi tre mesi…",
+   "data": "2026-12-20",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Studenti",
+    "Intelligenza artificiale"
+   ],
+   "id": "410ab4bc7d4f",
+   "raccolto": "2026-12-20",
+   "sezioni": [
+    "studenti",
+    "innovazione"
    ],
    "superiori": false
   },
@@ -109,6 +206,31 @@
     "studenti",
     "personale",
     "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/docente-di-sostegno-lascia-incustodito-lalunno-con-disabilita-per-svolgere-mansioni-delegate-dal-ds-irregolarita-rischiosa",
+   "titolo": "Docente di sostegno lascia incustodito l’alunno con disabilità per svolgere mansioni delegate dal ds. Irregolarità rischiosa",
+   "abstract": "Ci viene sagnalato con una lettera alla nostra redazione, che un docente di sostegno di una scuola secondaria di II grado a cui è stato assegnato uno studente con una grave disabilità, svolgendo altri compiti di responsabilità delegati dal dirigente scolastico, lascia molto…",
+   "data": "2026-12-20",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Dirigenti",
+    "Docenti",
+    "Alunni disabili",
+    "Collaboratori dei Dirigenti scolastici",
+    "culpa in vigilando",
+    "docenti sostegno"
+   ],
+   "id": "211a18cf1a7c",
+   "raccolto": "2026-12-20",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione",
+    "inclusione"
    ],
    "superiori": false
   },
@@ -167,6 +289,42 @@
    "sezioni": [
     "studenti",
     "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/citta-con-piu-laureati-in-italia-pavia-batte-bologna-e-milano-con-il-51-tra-i-25-49enni-i-dati/",
+   "titolo": "Città con più laureati in Italia, Pavia batte Bologna e Milano con il 51% tra i 25-49enni. I dati",
+   "abstract": "A Pavia ha una laurea più di un residente su due tra i 25 e i 49 anni. Ad Andria meno di uno su cinque. L'articolo Città con più laureati in Italia, Pavia batte Bologna e Milano con il 51% tra i 25-49enni. I dati sembra essere il primo su Orizzonte Scuola Notizie .",
+   "data": "2026-12-20",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti",
+    "Università"
+   ],
+   "id": "f95f0545cfa5",
+   "raccolto": "2026-12-20",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/bonus-fino-a-1500-euro-per-scuole-private-misura-prorogata-fino-al-2029-stanziati-40-milioni-di-euro-lo-prevede-la-manovra-2027/",
+   "titolo": "Bonus fino a 1500 euro per scuole private: misura prorogata fino al 2029. Stanziati 40 milioni di euro. Lo prevede la Manovra 2027",
+   "abstract": "Proroga in arrivo per il bonus studente fino a 1.500 euro destinato alle famiglie che iscrivono i figli alle scuole private. Un emendamento alla legge di bilancio, approvato dalla commissione Bilancio, estende infatti la misura anche agli anni 2028 e 2029. L'articolo Bonus fino…",
+   "data": "2026-12-20",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica",
+    "Legge di bilancio"
+   ],
+   "id": "f9d2f96a3219",
+   "raccolto": "2026-12-20",
+   "sezioni": [
+    "studenti"
    ],
    "superiori": false
   },
