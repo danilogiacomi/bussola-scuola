@@ -1,38 +1,593 @@
 {
- "aggiornato": "2026-12-20T20:34:49+00:00",
+ "aggiornato": "2026-12-21T12:59:44+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-20T20:34:49+00:00",
-   "ultimo_ok": "2026-12-20T20:34:49+00:00"
+   "controllato": "2026-12-21T12:59:44+00:00",
+   "ultimo_ok": "2026-12-21T12:59:44+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-12-20T20:34:49+00:00",
-   "ultimo_ok": "2026-12-20T20:34:49+00:00"
+   "controllato": "2026-12-21T12:59:44+00:00",
+   "ultimo_ok": "2026-12-21T12:59:44+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-20T20:34:49+00:00",
-   "ultimo_ok": "2026-12-20T20:34:49+00:00"
+   "controllato": "2026-12-21T12:59:44+00:00",
+   "ultimo_ok": "2026-12-21T12:59:44+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 27,
-   "controllato": "2026-12-20T20:34:49+00:00",
-   "ultimo_ok": "2026-12-20T20:34:49+00:00"
+   "voci": 30,
+   "controllato": "2026-12-21T12:59:44+00:00",
+   "ultimo_ok": "2026-12-21T12:59:44+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
-   "voci": 25,
-   "controllato": "2026-12-20T20:34:49+00:00",
-   "ultimo_ok": "2026-12-20T20:34:49+00:00"
+   "voci": 29,
+   "controllato": "2026-12-21T12:59:44+00:00",
+   "ultimo_ok": "2026-12-21T12:59:44+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.tecnicadellascuola.it/troppi-alunni-che-non-parlano-italiano-penalizzano-la-classe-valditara-sui-dati-ocse",
+   "titolo": "“Troppi alunni che non parlano italiano penalizzano la classe”: Valditara sui dati Ocse",
+   "abstract": "Il rapporto tra presenza di alunni stranieri e risultati scolastici torna al centro del dibattito. In un articolo del 20 dicembre, Pietro Senaldi di Libero richiama i dati Ocse per sostenere che, all’aumentare degli studenti non madrelingua, cala la comprensione del testo per…",
+   "data": "2026-12-21",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Giuseppe Valditara",
+    "ocse 2026",
+    "studenti stranieri"
+   ],
+   "id": "1f5266e5c062",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/hai-preso-sette-e-il-tuo-compagno-quanto-ha-preso-quando-il-confronto-alimenta-lansia-scolastica-dei-figli/",
+   "titolo": "“Hai preso sette? E il tuo compagno quanto ha preso?”. Quando il confronto alimenta l’ansia scolastica dei figli",
+   "abstract": "Ne ha parlato Elisabetta Rita Pasqualetto, psicologa e psicoterapeuta, esperta di disagio psicologico, adolescenza e relazioni familiari, durante Scuola in ascolto, la rubrica di Orizzonte Scuola condotta da Francesco Bunetto. L'articolo “Hai preso sette? E il tuo compagno…",
+   "data": "2026-12-21",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "dc175ebc1f12",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/vacanze-natalizie-un-esercizio-si-recupera-a-gennaio-certi-natali-no-e-opportuno-o-no-assegnare-compiti/",
+   "titolo": "Vacanze natalizie, “Un esercizio si recupera a gennaio, certi Natali no”: è opportuno o no assegnare compiti?",
+   "abstract": "“A Natale non voglio entrare nelle case dei miei ragazzi con un quaderno in mano. Io sono per zero compiti”: con questa presa di posizione netta il prof Sandrino Marenco ha riacceso un dibattito intramontabile per la scuola italiana: è giusto assegnare compiti durante le vacanze…",
+   "data": "2026-12-21",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "744766dad5ef",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/privacy-sanzione-di-3mila-euro-per-le-iniziali-degli-studenti-nelle-circolari-sui-provvedimenti-disciplinari-il-garante-non-basta-omettere-il-nome/",
+   "titolo": "Privacy, sanzione di 3mila euro per le iniziali degli studenti nelle circolari sui provvedimenti disciplinari. Il Garante: non basta omettere il nome",
+   "abstract": "L’indicazione delle sole iniziali del nome e del cognome degli studenti nelle circolari pubblicate sul sito istituzionale della scuola non è sufficiente a garantire l’anonimato. Lo chiarisce il Garante per la protezione dei dati personali con il provvedimento n. 835 del 25…",
+   "data": "2026-12-21",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Scuole",
+    "privacy"
+   ],
+   "id": "ae9bb3362163",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/privacy-a-scuola-scatta-la-sanzione-del-garante-inviati-per-errore-i-dati-sanitari-e-i-voti-della-classe-multa-da-6-000-euro-allistituto",
+   "titolo": "Privacy a scuola, scatta la sanzione del Garante: inviati per errore i dati sanitari e i voti della classe, multa da 6.000 euro all’Istituto",
+   "abstract": "Un recente provvedimento del Garante per la protezione dei dati personali (n. 868 del 12 novembre 2026) ha richiamato l’attenzione sull’importanza della tutela della privacy negli istituti scolastici, sanzionando un Istituto d’Istruzione Superiore lombardo per un importo…",
+   "data": "2026-12-21",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Privacy"
+   ],
+   "id": "246b6f5dfa1c",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/iscrizioni-scuola-2027-2028-dal-12-gennaio-ore-8-al-16-febbraio-ore-20-date-da-confermare-in-arrivo-la-circolare-con-tempi-e-modalita/",
+   "titolo": "Iscrizioni scuola 2027-2028, dal 12 gennaio (ore 8) al 16 febbraio (ore 20). Date da confermare. In arrivo la circolare con tempi e modalità",
+   "abstract": "Si è tenuto l’incontro di informativa con le Organizzazioni sindacali dedicato alla bozza della Nota ministeriale che disciplinerà le iscrizioni alle scuole dell’infanzia e alle scuole del primo e del secondo ciclo di istruzione per l’anno scolastico 2027/2028. L'articolo…",
+   "data": "2026-12-21",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Scuole",
+    "Studenti",
+    "iscrizioni"
+   ],
+   "id": "902efd027e8f",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/iscrizioni-alle-scuole-superiori-cresce-lorientamento-ma-resiste-il-mito-del-liceo-1-studente-su-7-e-ancora-indeciso/",
+   "titolo": "Iscrizioni alle scuole superiori, cresce l’orientamento ma resiste il “mito” del liceo: 1 studente su 7 è ancora indeciso",
+   "abstract": "Il conto alla rovescia per le iscrizioni scolastiche è ufficialmente iniziato: tra poco meno di un mese, oltre mezzo milione di studenti di terza media dovrà compiere la prima scelta importante del proprio percorso formativo, indicando l'indirizzo e l'istituto da frequentare a…",
+   "data": "2026-12-21",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti"
+   ],
+   "id": "1e211ed09e30",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/iscrizioni-a-s-2027-2028-in-arrivo-la-circolare-domande-dal-12-gennaio-al-16-febbraio-2027-da-confermare",
+   "titolo": "Iscrizioni a.s. 2027/2028, in arrivo la circolare: domande dal 12 gennaio al 16 febbraio 2027 (da confermare)",
+   "abstract": "Si è svolto il 21 dicembre 2026 l’incontro di informativa tra il Ministero dell’Istruzione e del Merito e le Organizzazioni sindacali sulla bozza della nota che disciplinerà le iscrizioni alle scuole dell’infanzia e del primo e del secondo ciclo di istruzione per l’a.s…",
+   "data": "2026-12-21",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "iscrizioni 2027/2028"
+   ],
+   "id": "836500ae7a7a",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/iscrizioni-a-scuola-2027-2028-gia-inviata-la-lettera-alle-famiglie-ma-la-circolare-e-in-ritardo-quali-novita",
+   "titolo": "Iscrizioni a scuola 2027/2028, già inviata la lettera alle famiglie ma la circolare è in ritardo: quali novità?",
+   "abstract": "Si avvicinano le festività natalizie e famiglie e istituti scolastici sono ancora in attesa di conoscere termini e modalità di presentazione delle domande. Al 21 dicembre 2026 si attende ancora la circolare del Ministero dell’Istruzione e del Merito che annualmente disciplina le…",
+   "data": "2026-12-21",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Iscrizioni"
+   ],
+   "id": "09d0cbb3de3d",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/invece-di-trascorrere-la-domenica-prima-di-natale-a-riposare-gli-studenti-del-serale-portano-regali-panettoni-e-calze-della-befana-a-30-bambini-ricoverati-in-ospedale/",
+   "titolo": "Invece di trascorrere la domenica prima di Natale a riposare, gli studenti del serale portano regali, panettoni e calze della Befana a 30 bambini ricoverati in ospedale",
+   "abstract": "Ci sono notizie che meriterebbero più spazio di quello che abitualmente concediamo alle buone notizie. Non perché debbano sottrarre attenzione alle difficoltà della scuola italiana, alle disuguaglianze, alle emergenze educative o ai problemi che attraversano le nostre comunità…",
+   "data": "2026-12-21",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "b6d228b1131b",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/iniziali-dello-studente-pubblicate-sul-sito-della-scuola-per-una-nota-disciplinare-il-garante-multa-la-scuola-per-3-000-euro",
+   "titolo": "Iniziali dello studente pubblicate sul sito della scuola per una nota disciplinare: il Garante multa la scuola per 3.000 euro",
+   "abstract": "L’Autorità Garante per la Protezione dei Dati Personali ha sanzionato un Istituto d’Istruzione Superiore della provincia di Como per aver pubblicato sul proprio sito web istituzionale una circolare recante le iniziali di un alunno destinatario di un possibile provvedimento…",
+   "data": "2026-12-21",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Privacy",
+    "Sanzione disciplinare"
+   ],
+   "id": "0d3083df178f",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/francia-proteste-contro-il-carovita-73mila-manifestanti-e-370-fermi-in-piazza-anche-gli-studenti/",
+   "titolo": "Francia, proteste contro il carovita: 73mila manifestanti e 370 fermi. In piazza anche gli studenti",
+   "abstract": "Nuove proteste contro il caro vita in Francia, dove oltre 73mila persone sono scese in piazza a Parigi e in diverse città del Paese. Il ministero dell’Interno ha riferito di 370 fermi, di cui 44 nella capitale. L'articolo Francia, proteste contro il carovita: 73mila manifestanti…",
+   "data": "2026-12-21",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "5f4298668cd9",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/educazione-finanziaria-a-gennaio-incontri-online-gratuiti-per-studenti-e-docenti-del-museo-del-risparmio/",
+   "titolo": "Educazione finanziaria, a gennaio incontri online gratuiti per studenti e docenti del Museo del Risparmio",
+   "abstract": "Il Museo del Risparmio organizza per il mese di gennaio 2027 una serie di appuntamenti formativi online ad accesso gratuito, rivolti alle studentesse e agli studenti delle scuole primarie e secondarie di primo e secondo grado e ai docenti. L'articolo Educazione finanziaria, a…",
+   "data": "2026-12-21",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Educazione finanziaria"
+   ],
+   "id": "aba031b28555",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/educazione-civica-e-liberta-di-insegnamento-lamministrazione-puo-disporre-unispezione-sui-contenuti-di-un-progetto-scolastico/",
+   "titolo": "Educazione civica e libertà di insegnamento, l’amministrazione può disporre un’ispezione sui contenuti di un progetto scolastico?",
+   "abstract": "La questione è stata affrontata dall'avvocato Alessandro De Martino durante Diritto in cattedra , la rubrica di approfondimento giuridico di Orizzonte Scuola condotta da Francesco Bunetto, rispondendo a un quesito emerso tra i commenti degli utenti. L'articolo Educazione civica…",
+   "data": "2026-12-21",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Scuole"
+   ],
+   "id": "7c3c5bb606b8",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/divieto-di-fumo-a-scuola-quando-sono-i-docenti-di-scienze-motorie-a-infrangere-il-divieto-e-ancora-piu-grave",
+   "titolo": "Divieto di fumo a scuola, quando sono i docenti di scienze motorie a infrangere il divieto è ancora più grave",
+   "abstract": "Rispondiamo con piacere ad una lettera che denuncia il comportamento di due insegnanti di scienze motorie di un noto Liceo della Calabria. Le docenti durante il loro orario di servizio, mentre gli studenti giocano nel cortile si allontanano in una zona appartata del cortile e si…",
+   "data": "2026-12-21",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Dirigenti",
+    "Docenti",
+    "divieto di fumo",
+    "fumo a scuola"
+   ],
+   "id": "4e03f5ef432c",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dirigenziale-n-6718-del-10-dicembre-2026",
+   "titolo": "Decreto Dirigenziale n. 6718 del 10 dicembre 2026",
+   "abstract": "Aggiornamento Manuale di gestione documentale dell'AOOUSPKR e relativi allegati.",
+   "data": "2026-12-21",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "6de1468f052e",
+   "raccolto": "2026-12-21",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dirigenziale-n-220713-del-16-dicembre-2026",
+   "titolo": "Decreto Dirigenziale n. 220713 del 16 dicembre 2026",
+   "abstract": "Contributo anno 2026 art. 1, comma 40, L. 28 dicembre 1995, n. 549 e art. 32, comma 2, L. 28 dicembre 2001, n. 448",
+   "data": "2026-12-21",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "3f39aca37800",
+   "raccolto": "2026-12-21",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dirigenziale-n-220712-del-16-dicembre-2026",
+   "titolo": "Decreto Dirigenziale n. 220712 del 16 dicembre 2026",
+   "abstract": "Contributo anno 2026 art. 1, comma 40, L. 28 dicembre 1995, n. 549 e art. 32, comma 2, L. 28 dicembre 2001, n. 448",
+   "data": "2026-12-21",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "0cf32a710914",
+   "raccolto": "2026-12-21",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dirigenziale-n-220709-del-16-dicembre-2026",
+   "titolo": "Decreto Dirigenziale n. 220709 del 16 dicembre 2026",
+   "abstract": "Contributo anno 2026 art. 1, comma 40, L. 28 dicembre 1995, n. 549 e art. 32, comma 2, L. 28 dicembre 2001, n. 448",
+   "data": "2026-12-21",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "ebb8c07e62b2",
+   "raccolto": "2026-12-21",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dirigenziale-n-220708-del-16-dicembre-2026",
+   "titolo": "Decreto Dirigenziale n. 220708 del 16 dicembre 2026",
+   "abstract": "Contributo anno 2026 art. 1, comma 40, L. 28 dicembre 1995, n. 549 e art. 32, comma 2, L. 28 dicembre 2001, n. 448 contributo 2026 MIC di Faenza",
+   "data": "2026-12-21",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "daedc228b14a",
+   "raccolto": "2026-12-21",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dirgenziale-n-20705-del-16-dicembre-2026",
+   "titolo": "Decreto Dirgenziale n. 220705 del 16 dicembre 2026",
+   "abstract": "Contributo 2026 in favore della Federazione nazionale delle istituzioni pro-ciechi, Istituzioni Figlie della divina provvidenza di Modena, Congregazione delle suore salesiane dei sacri cuori",
+   "data": "2026-12-21",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "ad98a8b33acf",
+   "raccolto": "2026-12-21",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-313-del-27-febbraio-2026",
+   "titolo": "Decreto Direttoriale n. 313 del 27 febbraio 2026",
+   "abstract": "Nomina del Responsabile Unico del Progetto per l'affidamento della realizzazione del Progetto L.I.A. \"Learning Italian in Algeria\".",
+   "data": "2026-12-21",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "2f89f9a21413",
+   "raccolto": "2026-12-21",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-2058-del-10-settembre-2026-1",
+   "titolo": "Decreto Direttoriale n. 2058 del 10 settembre 2026",
+   "abstract": "Decreto di approvazione contratto e impegno - Realizzazione del Progetto \"G.E.L - Giornata Europea delle Lingue 2026\" .",
+   "data": "2026-12-21",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "35a027126dc7",
+   "raccolto": "2026-12-21",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-1983-del-07-settembre-2026",
+   "titolo": "Decreto Direttoriale n. 1983 del 07 settembre 2026",
+   "abstract": "Nomina del Responsabile Unico del Progetto, ai sensi dell'art. 15 e dell'allegato I.2 del decreto legislativo 31 marzo 2023 n. 36 e ss.mm.ii., per l'affidamento della realizzazione della seconda fase del Progetto \"Apprendere l'Italiano in Egitto\".",
+   "data": "2026-12-21",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "6e1213decd6f",
+   "raccolto": "2026-12-21",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-1967-del-2-settembre-2026-1",
+   "titolo": "Decreto Direttoriale n. 1967 del 2 settembre 2026",
+   "abstract": "",
+   "data": "2026-12-21",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "03ef6d0b6566",
+   "raccolto": "2026-12-21",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-1804-del-15-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 1804 del 15 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-21",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "2f655eb0ca05",
+   "raccolto": "2026-12-21",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/corsi-gratuiti-innovazione-didattica-e-inclusione-di-genere-ultimi-posti-disponibili-per-il-stem-tech",
+   "titolo": "Corsi gratuiti innovazione didattica e inclusione di genere, ultimi posti disponibili per il STEM-TECH",
+   "abstract": "Formazione e sperimentazione didattica innovativa per i docenti delle secondarie di primo e secondo grado per una Scuola sempre più inclusiva, che valorizzi studenti e soprattutto studentesse, superando pregiudizi, barriere culturali e di genere nell’approccio alle materie…",
+   "data": "2026-12-21",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Innovazione didattica"
+   ],
+   "id": "09979c19246d",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/quando-un-prato-divento-scuola-leredita-pedagogica-del-friuli-del-1976-nella-riflessione-di-martina-marangon-ideatrice-di-orizzonti-zerosei/",
+   "titolo": "Cinque giorni dopo il terremoto incontra i suoi alunni tra le macerie e decide di ricominciare a fare scuola. Quando un prato diventò un laboratorio di innovazione didattica",
+   "abstract": "Ci sono momenti della storia nei quali la pedagogia esce dalle pagine dei manuali e diventa esperienza concreta di umanità, responsabilità e partecipazione. Accadde in Friuli, nella primavera e nell’estate del 1976, quando una terra sconvolta dal terremoto seppe trovare…",
+   "data": "2026-12-21",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Scuole"
+   ],
+   "id": "951cd0a6522e",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/assegnare-o-no-i-compiti-per-le-vacanze-di-natale-il-prof-marenco-sceglie-lo-zero-il-tempo-insieme-non-si-recupera",
+   "titolo": "Assegnare o no i compiti per le vacanze di Natale? Il prof Marenco sceglie lo zero: “Il tempo insieme non si recupera”",
+   "abstract": "Assegnare o no i compiti per le vacanze? Con l’arrivo della pausa natalizia torna una delle discussioni più sentite nel mondo della scuola. Da un lato c’è l’esigenza di consolidare quanto appreso in classe, dall’altro il diritto al riposo. Tra chi ha preso posizione c’è Sandro…",
+   "data": "2026-12-21",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "compiti di natale",
+    "sandro marenco"
+   ],
+   "id": "6f0675f046b8",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/anno-di-prova-docenti-neoassunti-2026-27-il-ruolo-del-docente-tutor/",
+   "titolo": "Anno di prova docenti neoassunti 2026/27: il ruolo del docente tutor",
+   "abstract": "Nel percorso di formazione e prova dei docenti neoassunti, la figura del docente tutor riveste un ruolo centrale di accompagnamento, raccordo didattico e valutazione. La nota ministeriale del 15 dicembre 2026, al punto 2, lettera c), definisce con precisione le modalità di…",
+   "data": "2026-12-21",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Diventare Insegnanti",
+    "Formazione docenti"
+   ],
+   "id": "f02d63ed0b80",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/ebook-a-meta-prezzo-obbligatori-solo-per-scuole-superiori-e-universita-la-novita-sara-approvata-martedi-22-nel-dl-milleproroghe-varra-dal-2028",
+   "titolo": "Ebook a metà prezzo obbligatori solo per scuole superiori e Università, via libera alla novità martedì 22 nel Milleproroghe: varrà dal 2028",
+   "abstract": "Ci sono novità importanti sulla versione digitale dei testi scolastici a metà prezzo, che tra non molto diventerà obbligatoria per gli editori: la norma riguarderà solo le scuole superiori e l’Università. Introdotta per tutte le classi, con il decreto scuola a fine novembre…",
+   "data": "2026-12-20",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Decreto scuola",
+    "Ebook",
+    "Libri digitali",
+    "Milleproroghe"
+   ],
+   "id": "897219c344c7",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "innovazione"
+   ],
+   "superiori": true
+  },
   {
    "url": "https://www.orizzontescuola.it/saper-utilizzare-le-mani-potrebbe-significare-domani-avere-una-possibilita-di-lavoro-in-piu-nellera-dellintelligenza-artificiale-ecco-perche-il-corsivo-e-importante/",
    "titolo": "“Saper utilizzare le mani potrebbe significare, domani, avere una possibilità di lavoro in più nell’era dell’intelligenza artificiale”: ecco perché il corsivo è importante",
