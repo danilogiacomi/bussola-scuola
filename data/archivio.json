@@ -1,35 +1,35 @@
 {
- "aggiornato": "2026-12-21T12:59:44+00:00",
+ "aggiornato": "2026-12-21T22:05:05+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-21T12:59:44+00:00",
-   "ultimo_ok": "2026-12-21T12:59:44+00:00"
+   "controllato": "2026-12-21T22:05:05+00:00",
+   "ultimo_ok": "2026-12-21T22:05:05+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-12-21T12:59:44+00:00",
-   "ultimo_ok": "2026-12-21T12:59:44+00:00"
+   "controllato": "2026-12-21T22:05:05+00:00",
+   "ultimo_ok": "2026-12-21T22:05:05+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-21T12:59:44+00:00",
-   "ultimo_ok": "2026-12-21T12:59:44+00:00"
+   "controllato": "2026-12-21T22:05:05+00:00",
+   "ultimo_ok": "2026-12-21T22:05:05+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-12-21T12:59:44+00:00",
-   "ultimo_ok": "2026-12-21T12:59:44+00:00"
+   "controllato": "2026-12-21T22:05:05+00:00",
+   "ultimo_ok": "2026-12-21T22:05:05+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 29,
-   "controllato": "2026-12-21T12:59:44+00:00",
-   "ultimo_ok": "2026-12-21T12:59:44+00:00"
+   "controllato": "2026-12-21T22:05:05+00:00",
+   "ultimo_ok": "2026-12-21T22:05:05+00:00"
   }
  },
  "notizie": [
@@ -55,6 +55,42 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/rispettare-gli-altri-senza-rinunciare-a-far-rispettare-se-stessi-come-educare-i-bambini-a-riconoscere-i-limiti-altrui-e-i-propri/",
+   "titolo": "“Rispettare gli altri senza rinunciare a far rispettare se stessi”: come educare i bambini a riconoscere i limiti altrui e i propri",
+   "abstract": "Insegnare ai più piccoli a rispettare gli altri è un obiettivo educativo condiviso, ma da solo rischia di essere incompleto. A sottolinearlo è la pedagogista Marika Gigliarano, che pone un interrogativo per genitori e docenti: “Stiamo insegnando ai bambini anche a farsi…",
+   "data": "2026-12-21",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori"
+   ],
+   "id": "b3f593345a63",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/la-nostra-scuola-punisce-invece-di-gratificare-lappello-della-docente-su-instagram-basta-solo-penna-rossa-impariamo-a-usare-quella-verde-per-celebrare-le-vittorie/",
+   "titolo": "“La nostra scuola punisce invece di gratificare”, l’appello della scrittrice su Instagram: “Basta solo penna rossa, impariamo a usare quella verde per celebrare le vittorie”",
+   "abstract": "È davvero arrivata l’ora di mandare in pensione il nostro modo di valutare gli studenti? A riaccendere la questione, nei giorni scorsi, è stata Aurora Dozio, scrittrice e content creator, con un video pubblicato su Instagram in cui si chiede apertamente se la scuola non sia…",
+   "data": "2026-12-21",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "ae280727cb49",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.orizzontescuola.it/hai-preso-sette-e-il-tuo-compagno-quanto-ha-preso-quando-il-confronto-alimenta-lansia-scolastica-dei-figli/",
    "titolo": "“Hai preso sette? E il tuo compagno quanto ha preso?”. Quando il confronto alimenta l’ansia scolastica dei figli",
    "abstract": "Ne ha parlato Elisabetta Rita Pasqualetto, psicologa e psicoterapeuta, esperta di disagio psicologico, adolescenza e relazioni familiari, durante Scuola in ascolto, la rubrica di Orizzonte Scuola condotta da Francesco Bunetto. L'articolo “Hai preso sette? E il tuo compagno…",
@@ -73,6 +109,44 @@
    "superiori": false
   },
   {
+   "url": "https://www.tecnicadellascuola.it/etwinning-2026-premiati-dieci-progetti-delle-scuole-italiane-voucher-ai-vincitori",
+   "titolo": "eTwinning 2026, premiati dieci progetti delle scuole italiane: voucher ai vincitori",
+   "abstract": "Dall’infanzia alle superiori, dieci progetti che guardano all’Europa e all’innovazione: sono i vincitori dei Premi nazionali eTwinning 2026, consegnati venerdì 18 dicembre a Roma, presso lo Spazio Europa – Europa Experience David Sassoli. L’evento è stato organizzato…",
+   "data": "2026-12-21",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "etwinning",
+    "Indire"
+   ],
+   "id": "495d4edfb72f",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "innovazione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/valutazione-scuola-perche-non-usare-anche-la-penna-verde-per-dare-spazio-alle-cose-belle-lo-sfogo-della-scrittrice",
+   "titolo": "Valutazione scuola: perché non usare anche la penna verde per dare spazio alle cose belle? Lo sfogo della scrittrice",
+   "abstract": "Il modo di valutare a scuola è antiquato ormai? Forse è il caso di usare nuovi modi per valutare gli studenti? Queste le domande che si è posta Aurora Dozio, scrittrice e content creator, in un video pubblicato su Instagram. La riflessione Ecco le sue parole: “Un rinforzo è…",
+   "data": "2026-12-21",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Valutazione alunni"
+   ],
+   "id": "1df9753ddad4",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "riforme",
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.orizzontescuola.it/vacanze-natalizie-un-esercizio-si-recupera-a-gennaio-certi-natali-no-e-opportuno-o-no-assegnare-compiti/",
    "titolo": "Vacanze natalizie, “Un esercizio si recupera a gennaio, certi Natali no”: è opportuno o no assegnare compiti?",
    "abstract": "“A Natale non voglio entrare nelle case dei miei ragazzi con un quaderno in mano. Io sono per zero compiti”: con questa presa di posizione netta il prof Sandrino Marenco ha riacceso un dibattito intramontabile per la scuola italiana: è giusto assegnare compiti durante le vacanze…",
@@ -85,6 +159,83 @@
     "Studenti"
    ],
    "id": "744766dad5ef",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/tetto-del-30-per-alunni-stranieri-nessuna-indicazione-concreta-arriva-dalla-circolare-sulliscrizioni-le-scuole-dovranno-fare-come-potranno",
+   "titolo": "Tetto del 30% per alunni stranieri: nessuna indicazione concreta arriva dalla circolare sulle iscrizioni. Le scuole dovranno fare come potranno",
+   "abstract": "La circolare sulle iscrizioni degli alunni per il 2027/28 è stata illustrata nella mattinata del 21 dicembre alle organizzazioni sindacali.La novità più importante, sulla quale tutti si aspettavano adeguati chiarimenti, è quella del tetto del 30% per gli alunni stranieri.Ma le…",
+   "data": "2026-12-21",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Alunni stranieri",
+    "Iscrizioni a scuola"
+   ],
+   "id": "7da618c8b5b6",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/scuole-aperte-a-natale-dal-28-dicembre-al-5-gennaio-centri-invernali-gratuiti-in-sette-istituti-comprensivi-circa-380-posti-per-bambini-e-ragazzi/",
+   "titolo": "Scuole aperte a Natale, dal 28 dicembre al 5 gennaio centri invernali gratuiti in sette istituti comprensivi: circa 380 posti per bambini e ragazzi",
+   "abstract": "A Firenze, durante le vacanze di Natale, sette istituti comprensivi terranno aperte le porte per bambini e ragazzi. Dal 28 dicembre al 5 gennaio ospiteranno i centri invernali gratuiti del Comune, con circa 380 posti in totale. L'articolo Scuole aperte a Natale, dal 28 dicembre…",
+   "data": "2026-12-21",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Genitori"
+   ],
+   "id": "48c8541f19eb",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/scuole-aperte-a-natale-arrivano-i-centri-invernali-gratuiti-ecco-dove",
+   "titolo": "Scuole aperte a Natale, arrivano i centri invernali gratuiti: ecco dove",
+   "abstract": "A Firenze le scuole restano aperte anche durante le vacanze di Natale. Dal 28 dicembre al 5 gennaio il Comune sperimenta per la prima volta i centri invernali gratuiti in sette istituti comprensivi, con circa 380 posti per bambini e ragazzi. Un’occasione di socialità…",
+   "data": "2026-12-21",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Natale",
+    "Scuole aperte"
+   ],
+   "id": "bf9a81866780",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/psicologo-a-scuola-firenze-approva-la-risoluzione-per-renderlo-una-figura-stabile/",
+   "titolo": "Psicologo a scuola: Firenze approva la risoluzione per renderlo una figura stabile",
+   "abstract": "Mentre i dati sul malessere adolescenziale in Toscana e in Italia segnano un'impennata preoccupante — tra aumento dei ricoveri psichiatrici al Meyer e richieste di aiuto rimaste inascoltate — la scuola non può più limitarsi a sportelli temporanei o iniziative online. Da Firenze…",
+   "data": "2026-12-21",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "c45f9aedbcbd",
    "raccolto": "2026-12-21",
    "sezioni": [
     "studenti",
@@ -125,6 +276,64 @@
    "raccolto": "2026-12-21",
    "sezioni": [
     "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/privacy-a-scuola-inviato-ai-genitori-il-verbale-di-scrutinio-con-voti-e-dati-sulla-salute-degli-altri-alunni-sanzione-di-6mila-euro-del-garante/",
+   "titolo": "Privacy a scuola, inviato ai genitori il verbale di scrutinio con voti e dati sulla salute degli altri alunni: sanzione di 6mila euro del Garante",
+   "abstract": "Una scuola ha trasmesso ai genitori di uno studente, in risposta a una richiesta di accesso agli atti, il verbale integrale dello scrutinio, contenente voti, crediti scolastici, giudizi e informazioni relative ai disturbi specifici dell’apprendimento degli altri alunni della…",
+   "data": "2026-12-21",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Scuole",
+    "privacy"
+   ],
+   "id": "4858fbe6a9f8",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/manovra-2027-emendamento-sullautismo-approvato-in-commissione-bilancio-30-milioni-lanno-del-fondo-sanitario-per-diagnosi-cura-e-famiglie/",
+   "titolo": "Manovra 2027, emendamento sull’autismo approvato in Commissione Bilancio: 30 milioni l’anno del Fondo sanitario per diagnosi, cura e famiglie",
+   "abstract": "Trenta milioni di euro l'anno, a partire dal 2027, per la diagnosi, la cura e l'abilitazione delle persone con disturbi dello spettro autistico e per l'assistenza alle loro famiglie. L'articolo Manovra 2027, emendamento sull’autismo approvato in Commissione Bilancio: 30 milioni…",
+   "data": "2026-12-21",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Genitori",
+    "Legge di bilancio"
+   ],
+   "id": "7103f03d5994",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/iscrizioni-scuola-2027-2028",
+   "titolo": "Iscrizioni scuola 2027/2028, circolare in arrivo: in vigore il tetto del 30% di stranieri in classe, ecco come funzionerà",
+   "abstract": "Si è svolto oggi, 21 dicembre, l’incontro di informativa tra il Ministero dell’Istruzione e del Merito e le Organizzazioni sindacali sulla bozza della nota che disciplinerà le iscrizioni alle scuole dell’infanzia e del primo e del secondo ciclo di istruzione per l’a.s…",
+   "data": "2026-12-21",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "iscrizioni 2027/2028",
+    "studenti stranieri"
+   ],
+   "id": "cc49fa42a26b",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti",
+    "inclusione"
    ],
    "superiori": false
   },
@@ -202,6 +411,25 @@
    "superiori": false
   },
   {
+   "url": "https://www.tecnicadellascuola.it/iscrizioni-2027-2028-e-tetto-del-30-lanp-chiede-chiarezza-servono-procedure-certe",
+   "titolo": "Iscrizioni 2027/2028 e tetto del 30%, l’ANP chiede chiarezza: “Servono procedure certe”",
+   "abstract": "Procedure certe, chiarimenti sul tetto del 30% e un intervento tempestivo degli Uffici scolastici: sono le richieste avanzate dall’ANP sulle iscrizioni per l’anno scolastico 2027/2028. Il 21 dicembre l’associazione ha partecipato al Ministero all’informativa sulla bozza di nota…",
+   "data": "2026-12-21",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Dirigenti",
+    "Anp",
+    "iscrizioni 2027/2028"
+   ],
+   "id": "e32b5b65b870",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.orizzontescuola.it/invece-di-trascorrere-la-domenica-prima-di-natale-a-riposare-gli-studenti-del-serale-portano-regali-panettoni-e-calze-della-befana-a-30-bambini-ricoverati-in-ospedale/",
    "titolo": "Invece di trascorrere la domenica prima di Natale a riposare, gli studenti del serale portano regali, panettoni e calze della Befana a 30 bambini ricoverati in ospedale",
    "abstract": "Ci sono notizie che meriterebbero più spazio di quello che abitualmente concediamo alle buone notizie. Non perché debbano sottrarre attenzione alle difficoltà della scuola italiana, alle disuguaglianze, alle emergenze educative o ai problemi che attraversano le nostre comunità…",
@@ -238,6 +466,47 @@
    "superiori": false
   },
   {
+   "url": "https://www.tecnicadellascuola.it/incendio-a-scuola-in-un-istituto-dellinfanzia-piemontese-alunni-evacuati-e-poi-fatti-rientrare-era-un-falso-allarme",
+   "titolo": "Incendio a scuola, in un istituto dell’infanzia piemontese alunni evacuati e poi fatti rientrare: era un falso allarme",
+   "abstract": "Tanta paura ma per fortuna nessuna conseguenza. Potrebbe essere riassunto così l’episodio avvenuto nella prima mattinata di oggi, lunedì 21 dicembre 2026, in una scuola dell’infanzia del torinese, dove un presunto incendio ha preoccupato non poco alunni, docenti e genitori. A…",
+   "data": "2026-12-21",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Incendio",
+    "Sicurezza a scuola"
+   ],
+   "id": "838fce79b5fc",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/il-d-lgs-62-2024-a-regime-dal-1-gennaio-2027-profili-giuridici-e-ricadute-sullinclusione-scolastica",
+   "titolo": "Il D.Lgs. 62/2024 a regime dal 1° gennaio 2027: profili giuridici e ricadute sull’inclusione scolastica",
+   "abstract": "Dal 1° gennaio 2027, conclusa la fase sperimentale avviata nel biennio 2025-2026, entra a regime sull’intero territorio nazionale il Decreto Legislativo 62/2024, che introduce importanti novità in materia di disabilità. Recependo il modello biopsicosociale sancito dalla…",
+   "data": "2026-12-21",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Alunni disabili",
+    "didattica inclusiva",
+    "inclusione"
+   ],
+   "id": "b34482851685",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.orizzontescuola.it/francia-proteste-contro-il-carovita-73mila-manifestanti-e-370-fermi-in-piazza-anche-gli-studenti/",
    "titolo": "Francia, proteste contro il carovita: 73mila manifestanti e 370 fermi. In piazza anche gli studenti",
    "abstract": "Nuove proteste contro il caro vita in Francia, dove oltre 73mila persone sono scese in piazza a Parigi e in diverse città del Paese. Il ministero dell’Interno ha riferito di 370 fermi, di cui 44 nella capitale. L'articolo Francia, proteste contro il carovita: 73mila manifestanti…",
@@ -251,6 +520,25 @@
    "raccolto": "2026-12-21",
    "sezioni": [
     "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/enrico-galiano-e-la-differenza-tra-io-disturbo-e-io-sono-quello-che-disturba-a-13-anni-e-un-bel-problema-confondere-le-due-cose/",
+   "titolo": "Enrico Galiano e la differenza tra “io disturbo” e “io sono quello che disturba”: a 13 anni “è un bel problema” confondere le due cose",
+   "abstract": "“Prof, tanto io sono quello che disturba.” Chi insegna l'ha sentita chissà quante volte, magari detta con un mezzo sorriso, mentre il resto della classe ride. Enrico Galiano, insegnante, scrittore e divulgatore, ci si è fermato sopra in un reel pubblicato su Instagram insieme a…",
+   "data": "2026-12-21",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Studenti"
+   ],
+   "id": "de18a9ec0b3d",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti",
+    "personale"
    ],
    "superiori": false
   },
@@ -289,6 +577,24 @@
    "sezioni": [
     "riforme",
     "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/docente-posta-foto-di-antonelli-a-testa-in-giu-per-lui-procedimento-disciplinare-ed-esposto-in-procura-i-suoi-alunni-lo-difendono",
+   "titolo": "Docente posta foto di Antonelli a testa in giù: per lui procedimento disciplinare ed esposto in Procura. I suoi alunni lo difendono",
+   "abstract": "Si è alzato un vero e proprio polverone attorno ad un insegnante per ciò che ha pubblicato sui social, ovvero una foto del campione del mondo di Formula1 2026 Kimi Antonelli a testa in giù. Il riferimento è al video di qualche giorno fa del campione ventenne, che si è rivolto a…",
+   "data": "2026-12-21",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Politica"
+   ],
+   "id": "6a65499f0300",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti"
    ],
    "superiori": false
   },
@@ -410,6 +716,38 @@
    "superiori": false
   },
   {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-95-del-14-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 95 del 14 dicembre 2026",
+   "abstract": "Decreto impegno spesa e scorrimento di graduatoria n. 95 del 14 dicembre 2026 relativo all'avviso pubblico n. 343 del 20 aprile 2026",
+   "data": "2026-12-21",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "c7668dbed678",
+   "raccolto": "2026-12-21",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-92-dell-11-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 92 dell'11 dicembre 2026",
+   "abstract": "Decreto direttoriale di impegno n. 92 dell'11 dicembre 2026 relativo a avviso pubblico n. 839 del 9 novembre 2026",
+   "data": "2026-12-21",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "c0f58e6c2238",
+   "raccolto": "2026-12-21",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-313-del-27-febbraio-2026",
    "titolo": "Decreto Direttoriale n. 313 del 27 febbraio 2026",
    "abstract": "Nomina del Responsabile Unico del Progetto per l'affidamento della realizzazione del Progetto L.I.A. \"Learning Italian in Algeria\".",
@@ -475,6 +813,118 @@
    "superiori": false
   },
   {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-1848-del-21-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 1848 del 21 dicembre 2026",
+   "abstract": "Avvio, ai sensi dell'art. 50, comma 1, lett. b), d.lgs. n. 36/2023, delle procedure di acquisizione della fornitura di prodotti editoriali e accesso a banche dati, periodo dal 1° gennaio 2027 al 31 dicembre 2027, per le sedi del Ministero dell'istruzione e del merito, sito in…",
+   "data": "2026-12-21",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "be45f12a8c07",
+   "raccolto": "2026-12-21",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-1810-del-15-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 1810 del 15 dicembre 2026",
+   "abstract": "Avvio, si sensi dell'art. 50, comma 1, lett. b), d.lgs. n. 36/2023, delle procedure di acquisizione della fornitura di prodotti editoriali e accesso a banche dati, periodo dal 01 gennaio 2027 al 31 dicembre 2027, per le sedi del Ministero dell'istruzione e del merito, sito in…",
+   "data": "2026-12-21",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "0d54a06330c3",
+   "raccolto": "2026-12-21",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-1809-del-15-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 1809 del 15 dicembre 2026",
+   "abstract": "Avvio, si sensi dell'art. 50, comma 1, lett. b), d.lgs. n. 36/2023, delle procedure di acquisizione della fornitura di prodotti editoriali e accesso a banche dati, periodo dal 01 gennaio 2027 al 31 dicembre 2027, per le sedi del Ministero dell'istruzione e del merito, sito in…",
+   "data": "2026-12-21",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "7359ab9fe759",
+   "raccolto": "2026-12-21",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-1808-del-15-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 1808 del 15 dicembre 2026",
+   "abstract": "Avvio, ai sensi dell'art. 50, comma 1, lett. b), d.lgs. n. 36/2023, delle procedure di acquisizione della fornitura di prodotti editoriali e accesso a banche dati, periodo dal 01 gennaio 2027 al 31 dicembre 2027, per le sedi del Ministero dell'istruzione e del merito, sito in…",
+   "data": "2026-12-21",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "aaabd230ee88",
+   "raccolto": "2026-12-21",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-1807-del-15-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 1807 del 15 dicembre 2026",
+   "abstract": "Avvio, si sensi dell'art. 50, comma 1, lett. b), d.lgs. n. 36/2023, delle procedure di acquisizione della fornitura di prodotti editoriali e accesso a banche dati, periodo dal 01 gennaio 2027 al 31 dicembre 2027, per le sedi del Ministero dell'istruzione e del merito, sito in…",
+   "data": "2026-12-21",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "edc7fb52ea76",
+   "raccolto": "2026-12-21",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-1806-del-15-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 1806 del 15 dicembre 2026",
+   "abstract": "Avvio, ai sensi dell'art. 50, comma 1, lett. b), d.lgs. n. 36/2023, delle procedure di acquisizione della fornitura di prodotti editoriali e accesso a banche dati, periodo dal 1 gennaio 2027 al 31 dicembre 2027, per le sedi del Ministero dell'istruzione e del merito, sito in…",
+   "data": "2026-12-21",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "acdff575436b",
+   "raccolto": "2026-12-21",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-1805-del-15-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 1805 del 15 dicembre 2026",
+   "abstract": "Avvio, ai sensi dell'art. 50, comma 1, lett. b), d.lgs. n. 36/2023, delle procedure di acquisizione della fornitura di prodotti editoriali e accesso a banche dati, periodo dal 1° gennaio 2027 al 31 dicembre 2027, per le sedi del Ministero dell'istruzione e del merito, sito in…",
+   "data": "2026-12-21",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "e15b6a70fb03",
+   "raccolto": "2026-12-21",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-1804-del-15-dicembre-2026",
    "titolo": "Decreto Direttoriale n. 1804 del 15 dicembre 2026",
    "abstract": "",
@@ -483,6 +933,38 @@
    "tipo": "atto",
    "categorie": [],
    "id": "2f655eb0ca05",
+   "raccolto": "2026-12-21",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-1803-del-15-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 1803 del 15 dicembre 2026",
+   "abstract": "Avvio, ai sensi dell'art. 50, comma 1, lett. b), d.lgs. n. 36/2023, delle procedure di acquisizione della fornitura di prodotti editoriali e accesso a banche dati, periodo dal 1° gennaio 2027 al 31 dicembre 2027, per le sedi del Ministero dell'istruzione e del merito, sito in…",
+   "data": "2026-12-21",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "664841dbd06a",
+   "raccolto": "2026-12-21",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-1802-del-15-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 1802 del 15 dicembre 2026",
+   "abstract": "Avvio, ai sensi dell'art. 50, comma 1, lett. b), d.lgs. n. 36/2023, delle procedure di acquisizione della fornitura di prodotti editoriali e accesso a banche dati, periodo dal 1° gennaio 2027 al 31 dicembre 2027, per le sedi del Ministero dell'istruzione e del merito, sito in…",
+   "data": "2026-12-21",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "33565f37453b",
    "raccolto": "2026-12-21",
    "abstract_tentato": true,
    "sezioni": [
@@ -530,6 +1012,41 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/caro-biglietti-per-natale-la-protesta-degli-studenti-fuori-sede-a-termini-il-diritto-a-tornare-a-casa-non-e-tutelato/",
+   "titolo": "Caro biglietti per Natale, la protesta degli studenti fuori sede a Termini: “Il diritto a tornare a casa non è tutelato”",
+   "abstract": "Puntuale come ogni vigilia di Natale, il rientro verso casa si trasforma in un salasso per migliaia di studenti e lavoratori fuori sede. A riaccendere i riflettori su un’emergenza strutturale sono stati i collettivi universitari Udu (Unione degli Universitari) e Sinistra…",
+   "data": "2026-12-21",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "04ab1e7be8ff",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/avviso-n-48347-del-21-dicembre-2026",
+   "titolo": "Avviso n. 48347 del 21 dicembre 2026",
+   "abstract": "Procedura per il conferimento di n. 1 incarico dirigenziale non generale dell'USR per l'Emilia-Romagna, Ufficio III",
+   "data": "2026-12-21",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "54345de489c1",
+   "raccolto": "2026-12-21",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.tecnicadellascuola.it/assegnare-o-no-i-compiti-per-le-vacanze-di-natale-il-prof-marenco-sceglie-lo-zero-il-tempo-insieme-non-si-recupera",
    "titolo": "Assegnare o no i compiti per le vacanze di Natale? Il prof Marenco sceglie lo zero: “Il tempo insieme non si recupera”",
    "abstract": "Assegnare o no i compiti per le vacanze? Con l’arrivo della pausa natalizia torna una delle discussioni più sentite nel mondo della scuola. Da un lato c’è l’esigenza di consolidare quanto appreso in classe, dall’altro il diritto al riposo. Tra chi ha preso posizione c’è Sandro…",
@@ -564,6 +1081,40 @@
    "sezioni": [
     "riforme",
     "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/a-scuola-anche-nei-luoghi-di-cura-il-progetto-fuoriclasse-si-allarga-a-tutta-lemilia-romagna/",
+   "titolo": "A scuola anche nei luoghi di cura: il progetto “FuoriClasse” si allarga a tutta l’Emilia-Romagna",
+   "abstract": "Una diagnosi oncologica non deve mettere in pausa il diritto allo studio né il legame con la quotidianità. È questo il principio alla base dell'ampliamento del progetto “FuoriClasse”, nato nel 2018 grazie all’Istituto Oncologico Romagnolo di Forlì e oggi pronto a fare un salto…",
+   "data": "2026-12-21",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "0c4b88f257a7",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/17enne-entra-a-scuola-e-aggredisce-2-alunni-e-un-genitore-bloccato-dai-presenti-e-arrestato-la-polizia-indaga-per-tentato-omicidio/",
+   "titolo": "17enne entra a scuola e aggredisce 2 alunni e un genitore: bloccato dai presenti e arrestato. La polizia indaga per tentato omicidio",
+   "abstract": "Oggi, lunedì 21 dicembre, intorno alle 11.30 un ragazzo di 17 anni è entrato in una scuola di Mühlhausen, in Turingia, e si è scagliato contro alcune delle persone che si trovavano lì: le ha colpite con un oggetto appuntito e ha usato anche uno spray irritante. L'articolo 17enne…",
+   "data": "2026-12-21",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "eb4567f3823a",
+   "raccolto": "2026-12-21",
+   "sezioni": [
+    "studenti"
    ],
    "superiori": false
   },
