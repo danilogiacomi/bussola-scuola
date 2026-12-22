@@ -1,38 +1,406 @@
 {
- "aggiornato": "2026-12-21T22:05:05+00:00",
+ "aggiornato": "2026-12-22T12:43:24+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-21T22:05:05+00:00",
-   "ultimo_ok": "2026-12-21T22:05:05+00:00"
+   "controllato": "2026-12-22T12:43:24+00:00",
+   "ultimo_ok": "2026-12-22T12:43:24+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-12-21T22:05:05+00:00",
-   "ultimo_ok": "2026-12-21T22:05:05+00:00"
+   "controllato": "2026-12-22T12:43:24+00:00",
+   "ultimo_ok": "2026-12-22T12:43:24+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-21T22:05:05+00:00",
-   "ultimo_ok": "2026-12-21T22:05:05+00:00"
+   "controllato": "2026-12-22T12:43:24+00:00",
+   "ultimo_ok": "2026-12-22T12:43:24+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 30,
-   "controllato": "2026-12-21T22:05:05+00:00",
-   "ultimo_ok": "2026-12-21T22:05:05+00:00"
+   "voci": 28,
+   "controllato": "2026-12-22T12:43:24+00:00",
+   "ultimo_ok": "2026-12-22T12:43:24+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 29,
-   "controllato": "2026-12-21T22:05:05+00:00",
-   "ultimo_ok": "2026-12-21T22:05:05+00:00"
+   "controllato": "2026-12-22T12:43:24+00:00",
+   "ultimo_ok": "2026-12-22T12:43:24+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.orizzontescuola.it/studenti-con-tumore-gli-insegnanti-vanno-a-casa-per-non-far-perdere-lanno-scolastico-borse-di-studio-da-3mila-euro-per-finanziare-le-ore-aggiuntive-dei-docenti/",
+   "titolo": "Studenti con tumore, gli insegnanti vanno a casa per non far perdere l’anno scolastico. Borse di studio da 3mila euro per finanziare le ore aggiuntive dei docenti",
+   "abstract": "È quanto prevede il progetto FuoriClasse, nato nel 2018 in Romagna e ora esteso a tutto il territorio dell'Emilia-Romagna, rivolto agli studenti colpiti da patologie oncologiche e costretti a lunghi periodi di cura o immunodepressione. L'articolo Studenti con tumore, gli…",
+   "data": "2026-12-22",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "98cbf2581cb3",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/scuola-in-trentino-3-300-studenti-in-meno-in-dieci-anni-ma-i-docenti-aumentano-dell8-entro-il-2035-previsti-altri-11-300-alunni-in-meno-calano-gli-apprendimenti-in-italiano-e-matematica/",
+   "titolo": "Scuola, in Trentino 3.300 studenti in meno in dieci anni, ma i docenti aumentano dell’8%. Entro il 2035 previsti altri 11.300 alunni in meno. Calano gli apprendimenti in italiano e matematica",
+   "abstract": "Presentato a Trento il primo Rapporto tecnico annuale sul sistema educativo provinciale, basato su una ricerca condotta da Fbk-Irvapp relativa a dieci anni scolastici, dal 2015/2016 al 2024/2025. L'articolo Scuola, in Trentino 3.300 studenti in meno in dieci anni, ma i docenti…",
+   "data": "2026-12-22",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "547c88100604",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/riforma-istituti-tecnici-il-punto-nuovi-quadri-orari-ridotte-le-ore-a-disposizione-delle-scuole-recuperano-geografia-e-seconda-lingua-straniera-novita-per-scienze-sperimentali-e-a037/",
+   "titolo": "Riforma istituti tecnici, IL PUNTO. Nuovi quadri orari, ridotte le ore a disposizione delle scuole, recuperano Geografia e seconda lingua straniera. Novità per Scienze sperimentali e A037",
+   "abstract": "A illustrare le novità della riforma è stata Patrizia Basilli, rappresentante della Gilda degli Insegnanti, intervenuta durante la diretta di Orizzonte Scuola TV del 18 dicembre, condotta da Andrea Carlino. L'articolo Riforma istituti tecnici, IL PUNTO. Nuovi quadri orari…",
+   "data": "2026-12-22",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "b340a97d5cc8",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/prove-invalsi-2027-nella-scuola-primaria-fascicolo-b-organizzazione-delle-somministrazioni-e-modulistica-operativa-per-i-gradi-2-e-5-con-12-documenti-da-scaricare/",
+   "titolo": "Prove INVALSI 2027 nella scuola primaria – Fascicolo B. Organizzazione delle somministrazioni e modulistica operativa per i gradi 2 e 5. Con 12 documenti da scaricare",
+   "abstract": "Come organizzare le prove INVALSI 2027 nelle classi seconde e quinte della scuola primaria? Quali incarichi assegnare e come gestire la somministrazione delle prove? Il fascicolo propone 12 modelli operativi editabili per la preparazione, lo svolgimento e la conclusione delle…",
+   "data": "2026-12-22",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Gestire la scuola"
+   ],
+   "id": "e1199e6b7119",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "esami"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/petardo-fatto-esplodere-davanti-a-scuola-ferita-una-professoressa",
+   "titolo": "Petardo fatto esplodere davanti a scuola, ferita una professoressa",
+   "abstract": "Un petardo è esploso nei pressi di un istituto tecnico in provincia di Napoli, ferendo una professoressa. Sono in corso gli accertamenti per identificare il responsabile dell’esplosione, mentre le autorità richiamano tutti alla prudenza. L’esplosione davanti a scuola A rimanere…",
+   "data": "2026-12-22",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "docenti aggrediti"
+   ],
+   "id": "54cfdd0ebcea",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/orfani-di-femminicidio-via-libera-definitivo-al-registro-nazionale-previsto-un-progetto-individuale-di-assistenza-e-tutela-con-il-coinvolgimento-delle-scuole/",
+   "titolo": "Orfani di femminicidio, via libera definitivo al Registro nazionale. Previsto un progetto individuale di assistenza e tutela con il coinvolgimento delle scuole",
+   "abstract": "Via libera definitivo all'istituzione del Registro nazionale degli orfani per crimini domestici. La Commissione Giustizia del Senato, riunita in sede deliberante, ha approvato all'unanimità il disegno di legge. L'articolo Orfani di femminicidio, via libera definitivo al Registro…",
+   "data": "2026-12-22",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Genitori",
+    "Scuole"
+   ],
+   "id": "38343712db7f",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.indire.it/2026/12/22/la-scuola-intraprendente-dalla-ricerca-sulla-rigenerazione-di-comunita-al-gioco-per-progettare-il-cambiamento/",
+   "titolo": "La scuola intraprendente: dalla ricerca sulla rigenerazione di comunità al gioco per progettare il cambiamento",
+   "abstract": "Che cosa significa, per una scuola, non soltanto prepararsi al futuro, ma contribuire a generarlo insieme alla propria comunità? È la domanda da cui prende forma Scuola intraprendente e rigenerativa di comunità. Inclusione, empowerment, solidarietà, il volume curato dalle…",
+   "data": "2026-12-22",
+   "fonte": "indire",
+   "tipo": "notizia",
+   "categorie": [
+    "Ricerca",
+    "alleanze",
+    "spazi",
+    "organizzazione",
+    "didattica"
+   ],
+   "id": "c3337c51e577",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/iscrizioni-scuola-2027-28-limite-del-30-di-alunni-stranieri-e-latino-alle-medie-i-dirigenti-scolastici-chiedono-chiarimenti/",
+   "titolo": "Iscrizioni scuola 2027/28, limite del 30% di alunni stranieri e latino alle medie, i dirigenti scolastici chiedono chiarimenti",
+   "abstract": "Si è svolta il 21 dicembre al Ministero dell'Istruzione e del Merito la riunione di informativa sulla bozza della nota relativa alle iscrizioni per l'anno scolastico 2027/2028 . L'articolo Iscrizioni scuola 2027/28, limite del 30% di alunni stranieri e latino alle medie, i…",
+   "data": "2026-12-22",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Dirigenti scolastici"
+   ],
+   "id": "a7fe79181c9d",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/genitori-stranieri-da-segnalare-ai-servizi-sociali-ecco-come-un-dirigente-applichera-larticolo-12-del-decreto-legge-lettera-semiseria",
+   "titolo": "Genitori stranieri da segnalare ai servizi sociali: ecco come un dirigente applicherà l’articolo 12 del decreto-legge (lettera semiseria)",
+   "abstract": "Abbiamo ricevuto da un dirigente scolastico, che ci ha chiesto di restare assolutamente anonimo, la lettera di impegni che qui pubblichiamo. Sembra ironica ma forse non lo è Ho deciso. Al rientro dalle vacanze natalizie darò puntuale e rigorosa applicazione all’articolo 12 del…",
+   "data": "2026-12-22",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Dirigenti",
+    "Alunni stranieri"
+   ],
+   "id": "022cf8b9436e",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/docenti-i-desideri-per-il-2027-3mila-euro-netti-di-stipendio-meno-burocrazia-classi-con-13-alunni-basta-con-le-scuole-progettificio-e-pensione-prima/",
+   "titolo": "Docenti, i desideri per il 2027: “3mila euro netti di stipendio, meno burocrazia, classi con 13 alunni, basta con le scuole-progettificio e pensione prima”",
+   "abstract": "Quale desiderio esprimere per migliorare la propria condizione lavorativa nel 2027? Lo abbiamo chiesto ai lettori attraverso la pagina Facebook di Orizzonte Scuola. Dalle risposte emerge una scuola che chiede di recuperare la propria vocazione didattica, ma anche una categoria…",
+   "data": "2026-12-22",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "61beccfc291a",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/ddocente-ferita-da-un-petardo-vicino-a-un-istituto-tecnico-lappello-del-prefetto-nessun-divertimento-giustifica-il-rischio-di-lesioni/",
+   "titolo": "Docente ferita da un petardo vicino a un istituto tecnico. L’appello del prefetto: “Nessun divertimento giustifica il rischio di lesioni”",
+   "abstract": "Un grave episodio legato all'uso improprio di botti ha riportato al centro dell'attenzione il tema della sicurezza in vista delle festività. Una docente è rimasta ferita in seguito all'esplosione di un petardo avvenuta nei pressi di un istituto tecnico del comune napoletano…",
+   "data": "2026-12-22",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "ae254ef3a8fc",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/decreto-cortei-social-dai-15-anni-e-danni-a-scuola-il-commento-di-anp",
+   "titolo": "Decreto cortei, social dai 15 anni e danni a scuola: il commento di Anp",
+   "abstract": "Il decreto cortei è diventato legge e, pur non contenendo norme rivolte direttamente alle scuole, introduce novità che ne toccano il lavoro. A sottolinearlo è l’ANP, che si sofferma sulla legge 18 dicembre 2026, n. 234: dai social ai danneggiamenti, per l’associazione dei…",
+   "data": "2026-12-22",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Dirigenti",
+    "decreto cortei",
+    "Docenti",
+    "Studenti"
+   ],
+   "id": "8f45e49164d8",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-ministeriale-n-201-del-10-ottobre-2026",
+   "titolo": "Decreto Ministeriale n. 201 del 10 ottobre 2026",
+   "abstract": "DM n. 201 del 10 ottobre 2026 di modifica dell'articolo 2, comma 1, del decreto del Ministro dell'istruzione e del merito 27 febbraio 2025, n. 35",
+   "data": "2026-12-22",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "756553bc26ed",
+   "raccolto": "2026-12-22",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dipartimentale-n-187-del-18-dicembre-2026",
+   "titolo": "Decreto Dipartimentale n. 187 del 18 dicembre 2026",
+   "abstract": "DGRUF - Decreto Dipartimentale n. 187 del 18 dicembre 2026 - società I.T.I. S.r.l. E' approvato il contratto n. 45 del 03/12/2026, controfirmato dal legale rappresentante della I.T.I. S.r.l. in data 03/12/2026, relativo alla Trattativa Diretta n. 6937433, volta all'affidamento…",
+   "data": "2026-12-22",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "6e0edd5328ea",
+   "raccolto": "2026-12-22",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dipartimentale-n-184-del-17-dicembre-2026",
+   "titolo": "Decreto Dipartimentale n. 184 del 17 dicembre 2026",
+   "abstract": "DGRUF - Decreto Dipartimentale n. 184 del 17 dicembre 2026 - società I.T.I. S.r.l.",
+   "data": "2026-12-22",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "c3f13cde5607",
+   "raccolto": "2026-12-22",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/criminalita-minorile-sanzioni-ai-genitori-fino-a-1-000-euro-e-account-social-autonomi-dai-15-anni-la-legge-in-gu/",
+   "titolo": "Criminalità minorile, sanzioni ai genitori fino a 1.000 euro e account social autonomi dai 15 anni. La Legge in GU",
+   "abstract": "È stata pubblicata nella Gazzetta Ufficiale, Serie Generale n. 296 del 21 dicembre 2026, la Legge 18 dicembre 2026, n. 234 , di conversione, con modificazioni, del decreto-legge 22 ottobre 2026, n. 190, recante disposizioni urgenti in materia di sicurezza pubblica e contrasto…",
+   "data": "2026-12-22",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Genitori"
+   ],
+   "id": "ee007f8c36c5",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/campionati-di-filosofia-2026-27-al-via-la-xxxv-edizione-iscrizioni-scuole-entro-l11-gennaio/",
+   "titolo": "Campionati di Filosofia 2026/27, al via la XXXV edizione: iscrizioni scuole entro l’11 gennaio",
+   "abstract": "La Società Filosofica Italiana ETS e il Ministero dell'Istruzione e del Merito promuovono e organizzano la XXXV edizione dei Campionati di Filosofia (già Olimpiadi di Filosofia) per l'anno scolastico 2026/2027. L'articolo Campionati di Filosofia 2026/27, al via la XXXV edizione…",
+   "data": "2026-12-22",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "14c67bc79824",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/bambino-con-autismo-di-9-anni-schiaffeggiato-in-classe-avviati-gli-accertamenti-per-una-supplente",
+   "titolo": "Bambino con autismo di 9 anni schiaffeggiato in classe: avviati gli accertamenti per una supplente",
+   "abstract": "Un bambino con disturbo dello spettro autistico di nove anni, alunno di terza elementare in un istituto in provincia di Foggia, sarebbe stato schiaffeggiato in aula da una supplente di sostegno. L’episodio, che risalirebbe al 14 dicembre, è oggetto di una denuncia ai carabinieri…",
+   "data": "2026-12-22",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "autismo",
+    "Docente sostegno"
+   ],
+   "id": "aa03fd526fe7",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/alunno-si-fa-male-a-scuola-la-famiglia-chiede-oltre-13mila-euro-ma-il-tribunale-dice-no-genitori-condannati-a-pagare-la-perizia-medica/",
+   "titolo": "Alunno si fa male a scuola, la famiglia chiede oltre 13mila euro, ma il Tribunale dice no: genitori condannati a pagare la perizia medica",
+   "abstract": "Nessun risarcimento danni a scuola per i genitori di uno studente di prima media ferito al volto durante l'ora di scienze motorie. Con la sentenza n. 2332/2026 depositata il 18 dicembre scorso, la seconda sezione civile del Tribunale di Nocera Inferiore ha respinto la richiesta…",
+   "data": "2026-12-22",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Sentenze"
+   ],
+   "id": "03c5c2483d30",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/scuole-paritarie-sempre-piu-sponsorizzate-dal-governo-dalla-manovra-altri-20-milioni-per-garantire-fino-al-2029-bonus-1-500-euro-a-studente-sindacati-indignati",
+   "titolo": "Scuole paritarie sempre più sponsorizzate dal Governo, la Manovra porta altri 20 milioni per garantire fino al 2029 il bonus da 1.500 euro a studente: sindacati indignati",
+   "abstract": "La fine del 2026 ha prodotto dei cambiamenti importanti per il mondo scolastico. Prima, il decreto Scuola ha portato nelle prime classe degli istituti il tetto del 30% di alunni non parlanti l’italiano. In questi giorni, invece, la Legge di Bilancio 2027 ha incrementato i…",
+   "data": "2026-12-21",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica",
+    "Finanziamento scuole",
+    "Governo Meloni",
+    "Scuole paritarie"
+   ],
+   "id": "93071442e64d",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.tecnicadellascuola.it/troppi-alunni-che-non-parlano-italiano-penalizzano-la-classe-valditara-sui-dati-ocse",
    "titolo": "“Troppi alunni che non parlano italiano penalizzano la classe”: Valditara sui dati Ocse",
