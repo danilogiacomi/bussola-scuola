@@ -1,38 +1,81 @@
 {
- "aggiornato": "2026-12-22T12:43:24+00:00",
+ "aggiornato": "2026-12-22T20:26:29+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-22T12:43:24+00:00",
-   "ultimo_ok": "2026-12-22T12:43:24+00:00"
+   "controllato": "2026-12-22T20:26:29+00:00",
+   "ultimo_ok": "2026-12-22T20:26:29+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-12-22T12:43:24+00:00",
-   "ultimo_ok": "2026-12-22T12:43:24+00:00"
+   "controllato": "2026-12-22T20:26:29+00:00",
+   "ultimo_ok": "2026-12-22T20:26:29+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-22T12:43:24+00:00",
-   "ultimo_ok": "2026-12-22T12:43:24+00:00"
+   "controllato": "2026-12-22T20:26:29+00:00",
+   "ultimo_ok": "2026-12-22T20:26:29+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 28,
-   "controllato": "2026-12-22T12:43:24+00:00",
-   "ultimo_ok": "2026-12-22T12:43:24+00:00"
+   "voci": 29,
+   "controllato": "2026-12-22T20:26:29+00:00",
+   "ultimo_ok": "2026-12-22T20:26:29+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
-   "voci": 29,
-   "controllato": "2026-12-22T12:43:24+00:00",
-   "ultimo_ok": "2026-12-22T12:43:24+00:00"
+   "voci": 27,
+   "controllato": "2026-12-22T20:26:29+00:00",
+   "ultimo_ok": "2026-12-22T20:26:29+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.tecnicadellascuola.it/troppi-stranieri-in-classe-anche-gesu-resta-fuori-il-messaggio-del-parroco-contro-la-norma-voluta-da-valditara",
+   "titolo": "“Troppi stranieri in classe? Anche Gesù resta fuori”: il messaggio del parroco contro la norma voluta da Valditara",
+   "abstract": "“Troppi stranieri in classe? Anche Gesù resta fuori”. Non usa mezzi termini don Armando Zappolini, parroco di Ponzacco, comune di 15mila abitanti in provincia di Pisa, per contestare il tetto del 30% agli alunni non italofoni voluto dal ministro dell’Istruzione e del Merito…",
+   "data": "2026-12-22",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Docenti",
+    "Giuseppe Valditara",
+    "Presepe"
+   ],
+   "id": "b02e53959d86",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/studenti-e-docenti-a-lezione-con-le-giacche-da-sci-polemiche-in-una-scuola-milanese-per-i-riscaldamenti-staccati",
+   "titolo": "“Studenti e docenti a lezione con le giacche da sci”: polemiche in una scuola milanese per i riscaldamenti staccati",
+   "abstract": "Ancora un caso di riscaldamenti staccati nelle scuole italiane, con gli studenti costretti a rimanere a casa o a indossare il giubbotto in classe per non prendere freddo. L’ultimo episodio è avvenuto nel milanese, dove gli alunni, scrive Milano Today, sono stati costretti a fare…",
+   "data": "2026-12-22",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Studenti e genitori",
+    "Inverno",
+    "Riscaldamento"
+   ],
+   "id": "04f25072f4b4",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.orizzontescuola.it/studenti-con-tumore-gli-insegnanti-vanno-a-casa-per-non-far-perdere-lanno-scolastico-borse-di-studio-da-3mila-euro-per-finanziare-le-ore-aggiuntive-dei-docenti/",
    "titolo": "Studenti con tumore, gli insegnanti vanno a casa per non far perdere l’anno scolastico. Borse di studio da 3mila euro per finanziare le ore aggiuntive dei docenti",
@@ -48,6 +91,42 @@
    "sezioni": [
     "studenti",
     "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/semestre-filtro-medicina-oltre-10-000-studenti-superano-tutti-e-3-gli-esami-nel-2025-erano-3-913-i-risultati/",
+   "titolo": "Semestre filtro Medicina, oltre 10.000 studenti superano tutti e 3 gli esami, nel 2025 erano 3.913: i risultati",
+   "abstract": "I risultati del primo appello del semestre filtro di Medicina sono arrivati su Universitaly già oggi, qualche ora prima della scadenza del 23 dicembre, e rispetto all'anno scorso il bilancio è migliore. L'articolo Semestre filtro Medicina, oltre 10.000 studenti superano tutti e…",
+   "data": "2026-12-22",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti",
+    "Università"
+   ],
+   "id": "bec8cdaf2a1d",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/sedicenne-aggredito-in-spiaggia-da-coetaneo-genitori-pagano-oltre-28mila-euro-di-danni-ma-niente-indennizzo-per-la-bocciatura-e-i-brutti-voti-a-scuola-ecco-cosa-hanno-deciso-i-giudici/",
+   "titolo": "Sedicenne aggredito in spiaggia da coetaneo, genitori pagano oltre 28mila euro di danni, ma niente indennizzo per la bocciatura e i brutti voti a scuola. Ecco cosa hanno deciso i giudici",
+   "abstract": "Oltre 28mila euro di danni a carico dei genitori di un minorenne che aveva aggredito a testate e pugni un coetaneo in spiaggia, ma nessun indennizzo aggiuntivo per la bocciatura a scuola della vittima. L'articolo Sedicenne aggredito in spiaggia da coetaneo, genitori pagano oltre…",
+   "data": "2026-12-22",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Sentenze"
+   ],
+   "id": "d56d5f311029",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "studenti"
    ],
    "superiori": false
   },
@@ -72,6 +151,24 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/roberta-bruzzone-e-violenza-giovanile-ce-purtroppo-una-classe-genitoriale-fatiscente-in-dieci-anni-60-di-assassini-minorenni/",
+   "titolo": "Roberta Bruzzone e violenza giovanile: “c’è purtroppo una classe genitoriale fatiscente”. In dieci anni +60% di assassini minorenni",
+   "abstract": "Negli ultimi dieci anni il numero di ragazzi sotto i 18 anni che hanno ucciso è cresciuto di circa il 60%. Il dato lo ha citato Roberta Bruzzone, ospite di Luca Sommi a Lezioni Private nella puntata andata in onda il 19 dicembre. L'articolo Roberta Bruzzone e violenza giovanile…",
+   "data": "2026-12-22",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Genitori"
+   ],
+   "id": "94ec073d84ee",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.orizzontescuola.it/riforma-istituti-tecnici-il-punto-nuovi-quadri-orari-ridotte-le-ore-a-disposizione-delle-scuole-recuperano-geografia-e-seconda-lingua-straniera-novita-per-scienze-sperimentali-e-a037/",
    "titolo": "Riforma istituti tecnici, IL PUNTO. Nuovi quadri orari, ridotte le ore a disposizione delle scuole, recuperano Geografia e seconda lingua straniera. Novità per Scienze sperimentali e A037",
    "abstract": "A illustrare le novità della riforma è stata Patrizia Basilli, rappresentante della Gilda degli Insegnanti, intervenuta durante la diretta di Orizzonte Scuola TV del 18 dicembre, condotta da Andrea Carlino. L'articolo Riforma istituti tecnici, IL PUNTO. Nuovi quadri orari…",
@@ -90,6 +187,24 @@
    "superiori": true
   },
   {
+   "url": "https://www.tecnicadellascuola.it/recite-di-natale-insulti-sgomitate-e-strattoni-tra-genitori-in-una-scuola-la-direzione-minaccia-di-non-organizzarne-piu",
+   "titolo": "Recite di Natale: insulti, sgomitate e strattoni tra genitori in una scuola. La direzione minaccia di non organizzarne più",
+   "abstract": "Dopo che il video di una recita scolastica di Natale in Arkansas, negli Stati Uniti, ha fatto il giro del mondo, con le immagini di un bambino, ripreso in lacrime mentre si è esibito insieme ai compagni mentre una compagnetta dietro di lui lo ha preso ripetutamente a calci…",
+   "data": "2026-12-22",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Recita di Natale"
+   ],
+   "id": "3b79ae4e8124",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.orizzontescuola.it/prove-invalsi-2027-nella-scuola-primaria-fascicolo-b-organizzazione-delle-somministrazioni-e-modulistica-operativa-per-i-gradi-2-e-5-con-12-documenti-da-scaricare/",
    "titolo": "Prove INVALSI 2027 nella scuola primaria – Fascicolo B. Organizzazione delle somministrazioni e modulistica operativa per i gradi 2 e 5. Con 12 documenti da scaricare",
    "abstract": "Come organizzare le prove INVALSI 2027 nelle classi seconde e quinte della scuola primaria? Quali incarichi assegnare e come gestire la somministrazione delle prove? Il fascicolo propone 12 modelli operativi editabili per la preparazione, lo svolgimento e la conclusione delle…",
@@ -105,6 +220,23 @@
     "esami"
    ],
    "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/premi-nazionali-etwinning-2026-dieci-progetti-vincitori-dallinfanzia-alle-superiori-voucher-alle-scuole-per-lacquisto-di-materiale-didattico/",
+   "titolo": "Premi nazionali eTwinning 2026, dieci progetti vincitori dall’infanzia alle superiori. Voucher alle scuole per l’acquisto di materiale didattico",
+   "abstract": "Sono stati annunciati i vincitori dei Premi nazionali eTwinning 2026, i riconoscimenti assegnati ai migliori progetti di collaborazione internazionale realizzati dalle scuole italiane nell'ambito della community europea eTwinning. L'articolo Premi nazionali eTwinning 2026, dieci…",
+   "data": "2026-12-22",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "edea10b6f85f",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "personale"
+   ],
+   "superiori": true
   },
   {
    "url": "https://www.tecnicadellascuola.it/petardo-fatto-esplodere-davanti-a-scuola-ferita-una-professoressa",
@@ -125,6 +257,27 @@
    "superiori": true
   },
   {
+   "url": "https://www.tecnicadellascuola.it/pcto-allestero-legittima-la-priorita-agli-studenti-delle-classi-terze-e-quarte-rispetto-ai-maturandi-sentenza-tar-campania",
+   "titolo": "PCTO all’estero, legittima la priorità agli studenti delle classi terze e quarte rispetto ai maturandi: sentenza TAR Campania",
+   "abstract": "Nell’ambito della propria autonomia, le istituzioni scolastiche possono individuare criteri di selezione per la partecipazione degli studenti a esperienze formative e di orientamento in Italia e all’estero, accordando priorità agli alunni delle classi terze e quarte rispetto a…",
+   "data": "2026-12-22",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Estero",
+    "Pcto",
+    "Tar"
+   ],
+   "id": "df8fc37cc0fb",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "esami",
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
    "url": "https://www.orizzontescuola.it/orfani-di-femminicidio-via-libera-definitivo-al-registro-nazionale-previsto-un-progetto-individuale-di-assistenza-e-tutela-con-il-coinvolgimento-delle-scuole/",
    "titolo": "Orfani di femminicidio, via libera definitivo al Registro nazionale. Previsto un progetto individuale di assistenza e tutela con il coinvolgimento delle scuole",
    "abstract": "Via libera definitivo all'istituzione del Registro nazionale degli orfani per crimini domestici. La Commissione Giustizia del Senato, riunita in sede deliberante, ha approvato all'unanimità il disegno di legge. L'articolo Orfani di femminicidio, via libera definitivo al Registro…",
@@ -137,6 +290,42 @@
     "Scuole"
    ],
    "id": "38343712db7f",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/mense-scolastiche-la-regione-puglia-stanzia-25-milioni-di-euro-piu-risorse-per-i-pasti-dei-bambini-e-un-aiuto-ai-comuni-per-i-buoni-zerotre/",
+   "titolo": "Mense scolastiche, la Regione Puglia stanzia 2,5 milioni di euro: più risorse per i pasti dei bambini e un aiuto ai Comuni per i Buoni Zerotre",
+   "abstract": "Via libera della Giunta della Regione Puglia a 2,5 milioni di euro per il diritto allo studio e per i servizi educativi dedicati all'infanzia. L'articolo Mense scolastiche, la Regione Puglia stanzia 2,5 milioni di euro: più risorse per i pasti dei bambini e un aiuto ai Comuni…",
+   "data": "2026-12-22",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "mense scolastiche"
+   ],
+   "id": "4aacaee2dfcd",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/latino-alle-medie-lel-dal-2027-28-il-ministero-pubblichera-una-nota-con-le-indicazioni/",
+   "titolo": "Latino alle medie (LEL) dal 2027/28: il Ministero pubblicherà una nota con le indicazioni",
+   "abstract": "Richiesta dai sindacati che hanno ricevuto l'informativa relativa alla circolare sulle iscrizioni alle classi prime per l'anno scolastico e 2027/28 e prevista dal Ministero, sarà un'apposita circolare a definire le modalità di attivazione dell'insegnamento del Latino dalla…",
+   "data": "2026-12-22",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Scuole",
+    "Riforme"
+   ],
+   "id": "607093325bf4",
    "raccolto": "2026-12-22",
    "sezioni": [
     "studenti"
@@ -165,6 +354,109 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/iscrizioni-studenti-superiori-2027-2028-arrivano-i-licei-tecnologici-e-professionali-nuovi-quadri-orari-gia-dalle-classi-prime-e-seconde-tutti-gli-indirizzi/",
+   "titolo": "Iscrizioni studenti superiori 2027/2028, arrivano i licei tecnologici e professionali. Nuovi quadri orari già dalle classi prime e seconde. Tutti gli indirizzi",
+   "abstract": "La riforma dei licei tecnologici interessa già le classi prime e seconde del prossimo anno scolastico. L'articolo Iscrizioni studenti superiori 2027/2028, arrivano i licei tecnologici e professionali. Nuovi quadri orari già dalle classi prime e seconde. Tutti gli indirizzi…",
+   "data": "2026-12-22",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Scuole",
+    "Studenti",
+    "iscrizioni"
+   ],
+   "id": "e1056b824b91",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/iscrizioni-studenti-scuola-media-2027-2028-arriva-il-latino-facoltativo-unora-aggiuntiva-dalle-classi-seconde-orari-e-percorsi-musicali/",
+   "titolo": "Iscrizioni studenti scuola media 2027/2028, arriva il latino facoltativo: un’ora aggiuntiva dalle classi seconde. Orari e percorsi musicali",
+   "abstract": "Il latino entra nella scuola secondaria di primo grado a partire dall'anno scolastico 2027/2028. La novità è contenuta nella circolare ministeriale sulle iscrizioni, che recepisce le disposizioni introdotte dal decreto-legge 170/2026. L'articolo Iscrizioni studenti scuola media…",
+   "data": "2026-12-22",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Scuole",
+    "Studenti",
+    "iscrizioni"
+   ],
+   "id": "c58ba8e93d0b",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/iscrizioni-studenti-2027-2028-cambiano-i-criteri-di-formazione-delle-classi-per-gli-alunni-stranieri-due-anni-di-infanzia-e-tre-anni-di-frequenza-scolastica-quando-intervengono-gli-uffici-territori/",
+   "titolo": "Iscrizioni studenti 2027/2028, cambiano i criteri di formazione delle classi per gli alunni stranieri: due anni di infanzia e tre anni di frequenza scolastica. Quando intervengono gli Uffici territoriali",
+   "abstract": "La circolare ministeriale sulle iscrizioni recepisce le disposizioni dell'articolo 13 del decreto-legge 170/2026, convertito nella legge 219/2026, finalizzate a garantire una distribuzione equilibrata degli alunni con cittadinanza non italiana. L'articolo Iscrizioni studenti…",
+   "data": "2026-12-22",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Scuole",
+    "Studenti",
+    "iscrizioni"
+   ],
+   "id": "3b78de29eef2",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/iscrizioni-studenti-2027-2028-al-via-le-domande-dal-12-gennaio-al-16-febbraio-accesso-con-spid-e-cie-tutte-le-novita-dal-latino-alle-medie-agli-studenti-stranieri-e-i-nuovi-licei-lo-speciale/",
+   "titolo": "Iscrizioni studenti 2027-2028, al via le domande (dal 12 gennaio al 16 febbraio): accesso con SPID e CIE. Tutte le novità, dal latino alle medie agli studenti stranieri e i nuovi Licei. LO SPECIALE",
+   "abstract": "Dalle ore 8 del 12 gennaio alle ore 20 del 16 febbraio 2027 sarà possibile presentare le domande di iscrizione per l'anno scolastico 2027/2028. Il Ministero dell'Istruzione e del Merito ha pubblicato la nota contenente le indicazioni per le famiglie e le istituzioni scolastiche…",
+   "data": "2026-12-22",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Scuole",
+    "Studenti",
+    "iscrizioni"
+   ],
+   "id": "fd0418159f58",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/iscrizioni-scuola-a-s-2027-2028-pubblicata-la-circolare-domande-dal-12-gennaio-al-16-febbraio-pdf",
+   "titolo": "Iscrizioni scuola a.s. 2027/2028, pubblicata la circolare: domande dal 12 gennaio al 16 febbraio – PDF",
+   "abstract": "Con la Nota prot. n. 222952 del 22 dicembre 2026, il Ministero dell’Istruzione e del Merito ha fornito le indicazioni operative per le iscrizioni alle scuole dell’infanzia e alle scuole del primo e del secondo ciclo di istruzione per l’a.s. 2027/2028. Confermate le date di…",
+   "data": "2026-12-22",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Iscrizioni",
+    "iscrizioni 2027/2028"
+   ],
+   "id": "634020903b4b",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.orizzontescuola.it/iscrizioni-scuola-2027-28-limite-del-30-di-alunni-stranieri-e-latino-alle-medie-i-dirigenti-scolastici-chiedono-chiarimenti/",
    "titolo": "Iscrizioni scuola 2027/28, limite del 30% di alunni stranieri e latino alle medie, i dirigenti scolastici chiedono chiarimenti",
    "abstract": "Si è svolta il 21 dicembre al Ministero dell'Istruzione e del Merito la riunione di informativa sulla bozza della nota relativa alle iscrizioni per l'anno scolastico 2027/2028 . L'articolo Iscrizioni scuola 2027/28, limite del 30% di alunni stranieri e latino alle medie, i…",
@@ -184,6 +476,23 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/il-collegio-10-i-ragazzi-di-oggi-catapultati-nel-2006-senza-cellulari-e-social-tra-prime-piattaforme-online-ed-esami-di-riparazione/",
+   "titolo": "Il Collegio 10, i ragazzi di oggi catapultati nel 2006 senza cellulari e social, tra prime piattaforme online ed esami di riparazione",
+   "abstract": "Niente smartphone, niente social, niente comodità di oggi: per 20 ragazzi tra i 14 e i 17 anni l'orologio torna indietro fino al 2006. Da oggi, 22 dicembre, Il Collegio riparte su RaiPlay e Disney+ con la sua decima edizione. L'articolo Il Collegio 10, i ragazzi di oggi…",
+   "data": "2026-12-22",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "e3a0c74e2067",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.tecnicadellascuola.it/genitori-stranieri-da-segnalare-ai-servizi-sociali-ecco-come-un-dirigente-applichera-larticolo-12-del-decreto-legge-lettera-semiseria",
    "titolo": "Genitori stranieri da segnalare ai servizi sociali: ecco come un dirigente applicherà l’articolo 12 del decreto-legge (lettera semiseria)",
    "abstract": "Abbiamo ricevuto da un dirigente scolastico, che ci ha chiesto di restare assolutamente anonimo, la lettera di impegni che qui pubblichiamo. Sembra ironica ma forse non lo è Ho deciso. Al rientro dalle vacanze natalizie darò puntuale e rigorosa applicazione all’articolo 12 del…",
@@ -199,6 +508,63 @@
    "sezioni": [
     "studenti",
     "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/edilizia-scolastica-360-milioni-per-la-sicurezza-valditara-studiare-e-lavorare-in-una-scuola-sicura-e-un-diritto-che-dobbiamo-garantire-a-tutti-",
+   "titolo": "Edilizia scolastica, 360 milioni per la sicurezza. Valditara: \"Studiare e lavorare in una scuola sicura è un diritto che dobbiamo garantire a tutti\"",
+   "abstract": "\"Studiare e lavorare in una scuola sicura è un diritto che dobbiamo garantire a tutti. Con questi ulteriori 360 milioni di euro proseguiamo il nostro impegno per riqualificare il patrimonio edilizio scolastico italiano. La sicurezza degli edifici, la qualità e la salubrità degli…",
+   "data": "2026-12-22",
+   "fonte": "mim",
+   "tipo": "notizia",
+   "categorie": [
+    "Comunicato"
+   ],
+   "id": "81079c792dcc",
+   "raccolto": "2026-12-22",
+   "abstract_tentato": true,
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/doppio-blocco-dei-riscaldamenti-sotto-natale-lezioni-sospese-per-due-giorni-in-un-istituto-del-modenese",
+   "titolo": "Doppio blocco dei riscaldamenti sotto Natale: lezioni sospese per due giorni in un istituto del modenese",
+   "abstract": "Un doppio blocco del sistema di riscaldamento della scuola, proprio nella settimana di Natale. E le istituzioni costrette a interrompere l’attività didattica, per evitare disagi agli utenti dell’istituto, a cominciare dagli studenti, in un momento in cui le temperature sono…",
+   "data": "2026-12-22",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Studenti e genitori",
+    "Natale",
+    "Riscaldamento"
+   ],
+   "id": "bab9b180c051",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.indire.it/2026/12/22/dodicimila-voci-sullo-0-6-online-in-open-access-il-volume-che-da-la-parola-a-chi-lavora-nei-servizi-educativi/",
+   "titolo": "Dodicimila voci sullo 0-6, il volume che dà la parola a chi lavora nei servizi educativi",
+   "abstract": "Che cosa succede, ogni giorno, nei nidi, nelle sezioni primavera e nelle scuole dell’infanzia italiane? Per rispondere a questa domanda INDIRE ha scelto di ascoltare chi lo 0-6 lo costruisce ogni giorno. Al monitoraggio nazionale sulle pratiche educative hanno risposto oltre…",
+   "data": "2026-12-22",
+   "fonte": "indire",
+   "tipo": "notizia",
+   "categorie": [
+    "Indire",
+    "0-6"
+   ],
+   "id": "03bde8fb37b7",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "altro"
    ],
    "superiori": false
   },
@@ -308,6 +674,23 @@
    "superiori": false
   },
   {
+   "url": "https://www.tecnicadellascuola.it/crolla-il-scontrosoffitto-del-bagno-paura-in-una-scuola-milanese-per-fortuna-era-gia-chiuso-per-un-problema-allo-scarico",
+   "titolo": "Crolla il scontrosoffitto del bagno, paura in una scuola milanese. “Per fortuna era già chiuso per un problema allo scarico”",
+   "abstract": "Di solito, se in una scuola i bagni vengono chiusi per un guasto allo scarico, si tratta di un problema. In un liceo milanese, invece, si è trasformato in un fatto positivo, perché ha fatto sì che nei servizi non ci fosse nessuno quando il controsoffitto è venuto giù. A riferire…",
+   "data": "2026-12-22",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità"
+   ],
+   "id": "8dcd060f2cb6",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
+  },
+  {
    "url": "https://www.orizzontescuola.it/criminalita-minorile-sanzioni-ai-genitori-fino-a-1-000-euro-e-account-social-autonomi-dai-15-anni-la-legge-in-gu/",
    "titolo": "Criminalità minorile, sanzioni ai genitori fino a 1.000 euro e account social autonomi dai 15 anni. La Legge in GU",
    "abstract": "È stata pubblicata nella Gazzetta Ufficiale, Serie Generale n. 296 del 21 dicembre 2026, la Legge 18 dicembre 2026, n. 234 , di conversione, con modificazioni, del decreto-legge 22 ottobre 2026, n. 190, recante disposizioni urgenti in materia di sicurezza pubblica e contrasto…",
@@ -326,6 +709,61 @@
    "superiori": false
   },
   {
+   "url": "https://www.tecnicadellascuola.it/concorso-docenti-quanto-vale-il-voto-di-laurea-o-di-abilitazione",
+   "titolo": "Concorso docenti: quanto vale il voto di laurea o di abilitazione?",
+   "abstract": "Quanto incide il voto di laurea o di abilitazione sul punteggio dei candidati ai concorsi docenti? Le tabelle di valutazione dei titoli aggiornate dal D.M. 214 del 6 novembre 2026 riportano le modalità di calcolo del punteggio attribuibile al titolo di accesso alla procedura…",
+   "data": "2026-12-22",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "concorso docenti 2027"
+   ],
+   "id": "40bc2e7ab6a7",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/compiti-di-natale-per-8-studenti-su-10-le-vacanze-restano-un-secondo-quadrimestre-anche-dopo-la-circolare-di-valditara",
+   "titolo": "Compiti di Natale: per 8 studenti su 10 le vacanze restano un “secondo quadrimestre”, anche dopo la circolare di Valditara",
+   "abstract": "Sotto l’albero di Natale, la grande maggioranza dei ragazzi italiani troverà un consistente volume di compiti da svolgere. Secondo quanto emerge dal tradizionale Osservatorio sui Compiti per le Vacanze curato da Skuola.net – che ha coinvolto un campione di 1.000 alunni delle…",
+   "data": "2026-12-22",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "compiti di natale",
+    "Giuseppe Valditara"
+   ],
+   "id": "d98fcf94a471",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/cede-il-controsoffitto-di-un-bagno-a-scuola-nessun-ferito-gli-studenti-solo-una-pura-fatalita-ha-evitato-una-tragedia/",
+   "titolo": "Cede il controsoffitto di un bagno a scuola, nessun ferito. Gli studenti: “Solo una pura fatalità ha evitato una tragedia”",
+   "abstract": "Questa mattina, 22 dicembre, verso le 11, in un liceo di Milano c'è stato il cedimento del controsoffitto di un bagno al secondo piano. Nessuno è, per fortuna, rimasto coinvolto: il bagno era già chiuso per un problema allo scarico. L'articolo Cede il controsoffitto di un bagno…",
+   "data": "2026-12-22",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "15c9d2c8065a",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
    "url": "https://www.orizzontescuola.it/campionati-di-filosofia-2026-27-al-via-la-xxxv-edizione-iscrizioni-scuole-entro-l11-gennaio/",
    "titolo": "Campionati di Filosofia 2026/27, al via la XXXV edizione: iscrizioni scuole entro l’11 gennaio",
    "abstract": "La Società Filosofica Italiana ETS e il Ministero dell'Istruzione e del Merito promuovono e organizzano la XXXV edizione dei Campionati di Filosofia (già Olimpiadi di Filosofia) per l'anno scolastico 2026/2027. L'articolo Campionati di Filosofia 2026/27, al via la XXXV edizione…",
@@ -340,6 +778,24 @@
    "sezioni": [
     "studenti",
     "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/bebe-vio-no-alla-laurea-honoris-causa-gli-studenti-pornografia-del-dolore-la-rettrice-dissente-riconoscere-il-merito-non-significa-spettacolarizzare-la-disabilita/",
+   "titolo": "Bebe Vio, no alla laurea honoris causa. Gli studenti: “pornografia del dolore”. La rettrice dissente: “Riconoscere il merito non significa spettacolarizzare la disabilità”",
+   "abstract": "“Riconoscere il merito non significa, in alcun modo, spettacolarizzare la disabilità”. Sono le parole della rettrice dell'Università del Salento, Maria Antonietta Aiello, dopo la decisione del Senato accademico, che il 18 dicembre, tramite voto segreto, ha detto no alla laurea…",
+   "data": "2026-12-22",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "aaf3b4456d5c",
+   "raccolto": "2026-12-22",
+   "sezioni": [
+    "studenti",
+    "inclusione"
    ],
    "superiori": false
   },
