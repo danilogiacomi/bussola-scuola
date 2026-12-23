@@ -1,38 +1,445 @@
 {
- "aggiornato": "2026-12-22T20:26:29+00:00",
+ "aggiornato": "2026-12-23T12:20:11+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-22T20:26:29+00:00",
-   "ultimo_ok": "2026-12-22T20:26:29+00:00"
+   "controllato": "2026-12-23T12:20:11+00:00",
+   "ultimo_ok": "2026-12-23T12:20:11+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-12-22T20:26:29+00:00",
-   "ultimo_ok": "2026-12-22T20:26:29+00:00"
+   "controllato": "2026-12-23T12:20:11+00:00",
+   "ultimo_ok": "2026-12-23T12:20:11+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-22T20:26:29+00:00",
-   "ultimo_ok": "2026-12-22T20:26:29+00:00"
+   "controllato": "2026-12-23T12:20:11+00:00",
+   "ultimo_ok": "2026-12-23T12:20:11+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 29,
-   "controllato": "2026-12-22T20:26:29+00:00",
-   "ultimo_ok": "2026-12-22T20:26:29+00:00"
+   "voci": 26,
+   "controllato": "2026-12-23T12:20:11+00:00",
+   "ultimo_ok": "2026-12-23T12:20:11+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 27,
-   "controllato": "2026-12-22T20:26:29+00:00",
-   "ultimo_ok": "2026-12-22T20:26:29+00:00"
+   "controllato": "2026-12-23T12:20:11+00:00",
+   "ultimo_ok": "2026-12-23T12:20:11+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.orizzontescuola.it/un-insegnante-puo-essere-esigente-senza-essere-autoritario-rigoroso-senza-umiliare-disagio-giovanile-superiamo-la-contrapposizione-tra-disciplina-e-ascolto/",
+   "titolo": "Un insegnante può essere esigente senza essere autoritario, rigoroso senza umiliare. Disagio giovanile, superiamo la contrapposizione tra disciplina e ascolto",
+   "abstract": "La riflessione di Piero Dominici, pubblicata il 29 novembre 2026 su Fuori dal Prisma, invita a ripensare la funzione della scuola nella società ipercomplessa. Legalità, ascolto, pensiero critico, valutazione formativa e partecipazione democratica possono concorrere a una…",
+   "data": "2026-12-23",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "5abd3fb24874",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/sostegno-confermato-il-terzo-ciclo-indire-per-triennalisti-62-434-potenziali-destinatari-15-600-posti-gestiti-direttamente-da-indire-conclusione-entro-il-30-giugno-2027/",
+   "titolo": "Sostegno, confermato il terzo ciclo INDIRE per triennalisti: 62.434 potenziali destinatari, 15.600 posti gestiti direttamente da INDIRE. Conclusione entro il 30 giugno 2027",
+   "abstract": "Le indicazioni sono state fornite da Chiara Cozzetto, rappresentante della segreteria nazionale ANIEF, durante la diretta di Orizzonte Scuola del 16 dicembre, condotta da Andrea Carlino, a seguito dell'incontro informativo tra Ministero e organizzazioni sindacali. L'articolo…",
+   "data": "2026-12-23",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Diventare Insegnanti"
+   ],
+   "id": "6f758a495dc7",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "riforme",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/sardegna-tasse-universitarie-coperte-al-100-per-gli-ammessi-al-patto-63-milioni-in-tre-anni-e-fino-a-500-euro-in-piu-sulle-borse-di-studio/",
+   "titolo": "Sardegna, tasse universitarie coperte al 100% per gli ammessi al Patto: 63 milioni in tre anni e fino a 500 euro in più sulle borse di studio",
+   "abstract": "Per l'anno accademico 2026/2027 gli studenti ammessi al \"Patto universitario 100%\" non pagheranno di tasca propria le tasse universitarie. L'articolo Sardegna, tasse universitarie coperte al 100% per gli ammessi al Patto: 63 milioni in tre anni e fino a 500 euro in più sulle…",
+   "data": "2026-12-23",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Studenti",
+    "Università"
+   ],
+   "id": "a501b56f0e4d",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.indire.it/2026/12/23/pi%c2%b7enne-online-la-seconda-puntata-il-laboratorio-di-cinema-dellic-umberto-i-di-lanciano/",
+   "titolo": "Pi·Enne, online la seconda puntata: il laboratorio di cinema dell’IC Umberto I di Lanciano",
+   "abstract": "È online la seconda puntata di Pi·Enne, il podcast con cui il gruppo di lavoro INDIRE impegnato nel Programma Nazionale “Scuola e competenze” 2021-2027 racconta le esperienze delle scuole che realizzano i progetti finanziati dal PN. Protagonista è l’Istituto Comprensivo Umberto…",
+   "data": "2026-12-23",
+   "fonte": "indire",
+   "tipo": "notizia",
+   "categorie": [
+    "Indire",
+    "FADventure",
+    "PN Scuola e Competenze 21 – 27"
+   ],
+   "id": "f0da6a09c860",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/segesta-la-cultura-diventa-formazione-e-sviluppo-lits-academy-emporium-del-golfo-e-la-scuola-di-vincenza-mione-protagonisti-al-taormina-food-expo/",
+   "titolo": "Non chiediamo ai giovani siciliani di non partire, creiamo le condizioni perché possano scegliere di restare. L’alleanza tra scuola, ITS Academy e territorio",
+   "abstract": "Ci sono territori che custodiscono la propria storia e territori che riescono a trasformarla in un progetto per il futuro. La sfida più significativa per la Sicilia consiste nella capacità di superare la semplice celebrazione del patrimonio culturale, facendone un’occasione di…",
+   "data": "2026-12-23",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "6e5469115d52",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/maturita-studente-bocciato-fa-ricorso-ma-lo-perde-il-tar-non-serve-una-durata-fissa-per-orale-ne-il-prof-della-materia-per-correggere-gli-scritti/",
+   "titolo": "Maturità, studente bocciato fa ricorso ma lo perde. Il TAR: non serve una durata fissa per orale né il prof della materia per correggere gli scritti",
+   "abstract": "Il Tar del Lazio ha respinto il ricorso presentato da uno studente del Liceo delle Scienze Umane (indirizzo Economico Sociale) di Civitavecchia contro il Ministero dell'Istruzione e del Merito, confermando il mancato superamento dell'esame di Stato dell'anno scolastico…",
+   "data": "2026-12-23",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Sentenze"
+   ],
+   "id": "36ecadc5a219",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "esami"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/laurea-honoris-causa-a-bebe-vio-gli-studenti-tornano-sulla-pornografia-del-dolore-ci-riferivamo-al-discorso-non-al-suo-percorso-di-vita-che-invece-stimiamo/",
+   "titolo": "Laurea honoris causa a Bebe Vio, gli studenti tornano sulla “pornografia del dolore”: “Ci riferivamo al discorso, non al suo percorso di vita che invece stimiamo”",
+   "abstract": "Gli studenti tornano sulla formula della \"pornografia del dolore\", con cui si erano opposti alla laurea honoris causa a Bebe Vio all'Università del Salento, e respingono le critiche piovute in questi giorni. L'articolo Laurea honoris causa a Bebe Vio, gli studenti tornano sulla…",
+   "data": "2026-12-23",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "772d54280c95",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/iscrizioni-studenti-scuola-media-a-indirizzo-musicale-iscrizioni-dal-12-gennaio-tre-ore-aggiuntive-alla-settimana-e-prova-attitudinale-la-scelta-impegna-per-tutto-il-triennio/",
+   "titolo": "Iscrizioni studenti scuola media a indirizzo musicale, iscrizioni dal 12 gennaio: tre ore aggiuntive alla settimana e prova attitudinale. La scelta impegna per tutto il triennio",
+   "abstract": "Le famiglie che intendono iscrivere i propri figli ai percorsi a indirizzo musicale della scuola secondaria di primo grado potranno esprimere la relativa preferenza nella domanda di iscrizione online per l'anno scolastico 2027/2028. Prevista una prova orientativo-attitudinale, i…",
+   "data": "2026-12-23",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Scuole",
+    "Studenti"
+   ],
+   "id": "033d60d3f28e",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/iscrizioni-studenti-infanzia-e-primaria-2027-2028-chi-deve-iscriversi-bambini-anticipatari-tempo-pieno-e-orario-scolastico-possibili-due-ore-in-piu-dalla-quarta-primaria/",
+   "titolo": "Iscrizioni studenti infanzia e primaria 2027/2028: chi deve iscriversi, bambini anticipatari, tempo pieno e orario scolastico. Possibili due ore in più dalla quarta primaria",
+   "abstract": "Età di accesso, possibilità di iscrizione anticipata, disponibilità dei posti e articolazione del tempo scuola: il Ministero dell'Istruzione e del Merito ha fornito le indicazioni riguardanti le iscrizioni alla scuola dell'infanzia e alla primaria per l'anno scolastico…",
+   "data": "2026-12-23",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Scuole",
+    "Studenti",
+    "iscrizioni"
+   ],
+   "id": "828df2698886",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/iscrizioni-studenti-2027-2028-gli-adempimenti-dei-dirigenti-scolastici-aggiornamento-ptof-criteri-di-precedenza-obbligo-di-istruzione-e-vaccinazioni-scadenzario-e-20-documenti-da-scaricare/",
+   "titolo": "Iscrizioni studenti 2027/2028, gli adempimenti dei dirigenti scolastici: aggiornamento PTOF, criteri di precedenza, obbligo di istruzione e vaccinazioni. Scadenzario e 20 documenti da scaricare",
+   "abstract": "Quali sono gli adempimenti dei dirigenti scolastici per le iscrizioni all’anno scolastico 2027/2028? Quali scadenze devono rispettare le segreterie? Come gestire le domande in eccedenza, i criteri di precedenza e le nuove disposizioni sulla distribuzione degli alunni stranieri?…",
+   "data": "2026-12-23",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Gestire la scuola"
+   ],
+   "id": "6f810f93713f",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/iscrizioni-alle-scuole-superiori-2027-2028-dalla-scelta-dellindirizzo-alle-novita-dei-licei-tecnologici",
+   "titolo": "Iscrizioni alle scuole superiori 2027/2028: dalla scelta dell’indirizzo alle novità dei licei tecnologici",
+   "abstract": "Dal 12 gennaio al 16 febbraio 2027 gli studenti che hanno conseguito o prevedono di conseguire il titolo conclusivo del primo ciclo di istruzione possono iscriversi alla prima classe della scuola secondaria di secondo grado. La Nota MIM prot. n. 222952 del 22 dicembre 2026…",
+   "data": "2026-12-23",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Iscrizioni",
+    "iscrizioni 2027/2028"
+   ],
+   "id": "df7c7b7a37d6",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/iscrizioni-alla-scuola-secondaria-di-primo-grado-2027-2028-orari-latino-e-percorsi-musicali",
+   "titolo": "Iscrizioni alla scuola secondaria di primo grado 2027/2028: orari, latino e percorsi musicali",
+   "abstract": "Le famiglie degli alunni che hanno conseguito o prevedono di conseguire l’ammissione o l’idoneità alla prima classe della scuola secondaria di primo grado possono presentare domanda di iscrizione dalle ore 8 del 12 gennaio alle ore 20 del 16 febbraio 2027. La procedura…",
+   "data": "2026-12-23",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Iscrizioni",
+    "iscrizioni 2027/2028"
+   ],
+   "id": "c58021964760",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/iscrizioni-alla-scuola-primaria-2027-2028-anticipatari-tempo-scuola-e-formazione-delle-classi",
+   "titolo": "Iscrizioni alla scuola primaria 2027/2028: anticipatari, tempo scuola e formazione delle classi",
+   "abstract": "Dalle ore 8 del 12 gennaio alle ore 20 del 16 febbraio 2027 le famiglie possono presentare le domande di iscrizione alla prima classe della scuola primaria attraverso la piattaforma Unica. Le istruzioni sono contenute nella Nota MIM prot. n. 222952 del 22 dicembre 2026, che…",
+   "data": "2026-12-23",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Iscrizioni",
+    "iscrizioni 2027/2028"
+   ],
+   "id": "4afae821db34",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/iscrizioni-alla-scuola-dellinfanzia-2027-2028-domande-cartacee-dal-12-gennaio-al-16-febbraio-2027-requisiti-di-eta-e-anticipi",
+   "titolo": "Iscrizioni alla scuola dell’infanzia 2027/2028, domande cartacee dal 12 gennaio al 16 febbraio 2027: requisiti di età e anticipi",
+   "abstract": "Le iscrizioni alla scuola dell’infanzia per l’a.s. 2027/2028 si effettuano dal 12 gennaio al 16 febbraio 2027, secondo le indicazioni contenute nella Nota MIM prot. n. 222952 del 22 dicembre 2026. Le famiglie devono presentare direttamente alla scuola prescelta la domanda…",
+   "data": "2026-12-23",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Iscrizioni",
+    "iscrizioni 2027/2028"
+   ],
+   "id": "97a08aa47a56",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/iscrizioni-2027-2028-gli-adempimenti-preliminari-delle-scuole-nota-mim-pdf",
+   "titolo": "Iscrizioni 2027/2028, gli adempimenti preliminari delle scuole: nota MIM – PDF",
+   "abstract": "In vista dell’apertura delle iscrizioni per il prossimo anno scolastico, fissata alle ore 8 del 12 gennaio 2027, il MIM, con nota 9124 del 22 dicembre 2026, illustra le operazioni che le istituzioni scolastiche sono chiamate a effettuare attraverso il SIDI. Fino al 7 gennaio…",
+   "data": "2026-12-23",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Dirigenti",
+    "Iscrizioni",
+    "iscrizioni 2027/2028"
+   ],
+   "id": "cd88fa097763",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/intelligenza-artificiale-bisogna-studiare-di-piu-o-imparare-a-fare-un-dibattito-che-riguarda-anche-la-scuola-superiore",
+   "titolo": "Intelligenza artificiale, bisogna studiare di più o imparare a fare? Un dibattito che riguarda anche la scuola superiore",
+   "abstract": "«Più l’AI sa fare, più dobbiamo saper pensare». È il titolo dell’intervento con cui Giuseppe Iannaccone, prorettore dell’Università di Pisa, risponde oggi dalla newsletter Rassegna del Corriere della Sera a Stefano Paleari e Ferruccio Resta, già rettori rispettivamente…",
+   "data": "2026-12-23",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Intelligenza artificiale"
+   ],
+   "id": "157e573f419b",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "innovazione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/educazione-affettiva-e-consenso-informato-preventivo-a-scuola-forma-scritta-digitale-piattaforma-unica-sigillo-e-registro-elettronico-con-12-modelli-da-scaricare/",
+   "titolo": "Educazione affettiva e consenso informato preventivo a scuola: forma scritta digitale, piattaforma Unica, Sigillo e registro elettronico. Con 12 modelli da scaricare",
+   "abstract": "Come acquisire il consenso informato preventivo delle famiglie per le attività extracurricolari riguardanti l’ambito della sessualità? È obbligatorio utilizzare un modulo cartaceo oppure è possibile ricorrere alla piattaforma Unica, all’applicativo Sigillo o al registro…",
+   "data": "2026-12-23",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Gestire la scuola"
+   ],
+   "id": "172ea97d035c",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/circolare-prot-n-222952-del-22-dicembre-2026",
+   "titolo": "Circolare prot. n. 222952 del 22 dicembre 2026",
+   "abstract": "Iscrizioni alle scuole dell'infanzia e alle scuole del primo e del secondo ciclo di istruzione per l'anno scolastico 2027-2028",
+   "data": "2026-12-23",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "ceb32d476e6d",
+   "raccolto": "2026-12-23",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme",
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/circolare-n-9124-del-22-dicembre-2026",
+   "titolo": "Circolare n. 9124 del 22 dicembre 2026",
+   "abstract": "Iscrizioni on line anno scolastico 2027/2028, attività propedeutiche per le scuole. A partire dal 22 dicembre 2026 saranno aperte le funzioni sul portale SIDI per personalizzare e pubblicare i modelli di iscrizione on line per l'anno scolastico 2027/2028.",
+   "data": "2026-12-23",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "ee37588ca832",
+   "raccolto": "2026-12-23",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme",
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/avviso-prot-n-2880-del-23-dicembre-2026",
+   "titolo": "Avviso prot. n. 2880 del 23 dicembre 2026",
+   "abstract": "Interpello per il conferimento di un incarico ad interim alla direzione dell'Ufficio V (Ambito territoriale di Macerata), con decorrenza dal 1° gennaio 2027 Scadenza presentazione domande: entro le ore 12:00 del 28 dicembre 2026",
+   "data": "2026-12-23",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "454a123d366b",
+   "raccolto": "2026-12-23",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/a023-docente-di-potenziamento-che-cosa-significa-qual-e-il-suo-orario-partecipa-a-consigli-di-classe-glo-scrutini-il-vademecum-flc-cgil-e-rete-a023/",
+   "titolo": "A023 docente di potenziamento: che cosa significa? Qual è il suo orario? Partecipa a consigli di classe, GLO, scrutini? il VADEMECUM FLC CGIL e Rete A023",
+   "abstract": "Il Coordinamento Nazionale A023 promuove la diffusione del vademecum “A023 – Istruzioni per l’uso”, elaborato da FLC CGIL e Rete A023, presentato nel corso del seminario del 1° dicembre dedicato agli allievi con background migratorio. L'articolo A023 docente di potenziamento…",
+   "data": "2026-12-23",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "86c7ba1e353c",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/iscrizioni-2027-28-alunni-stranieri-e-tetto-del-30-cosa-prevede-la-nota-ministeriale-e-i-compiti-delle-scuole",
+   "titolo": "Iscrizioni 2027/28 alunni stranieri e tetto del 30%: cosa prevede la nota ministeriale e i compiti delle scuole",
+   "abstract": "Con l’emanazione della nota ministeriale n. 222952 del 22 dicembre 2026 sono state dettate le disposizioni relative alle iscrizioni per l’anno scolastico 2027/2028, la cui domanda dovrà essere inoltrata sulla piattaforma Unica dalle ore 8:00 del 12 gennaio alle ore 20:00 del 16…",
+   "data": "2026-12-22",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Alunni stranieri",
+    "iscrizione",
+    "Iscrizione scuola"
+   ],
+   "id": "7dd03718e88c",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.tecnicadellascuola.it/troppi-stranieri-in-classe-anche-gesu-resta-fuori-il-messaggio-del-parroco-contro-la-norma-voluta-da-valditara",
    "titolo": "“Troppi stranieri in classe? Anche Gesù resta fuori”: il messaggio del parroco contro la norma voluta da Valditara",
