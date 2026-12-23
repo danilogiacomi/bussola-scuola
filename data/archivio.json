@@ -1,38 +1,57 @@
 {
- "aggiornato": "2026-12-23T12:20:11+00:00",
+ "aggiornato": "2026-12-23T19:58:14+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-23T12:20:11+00:00",
-   "ultimo_ok": "2026-12-23T12:20:11+00:00"
+   "controllato": "2026-12-23T19:58:14+00:00",
+   "ultimo_ok": "2026-12-23T19:58:14+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-12-23T12:20:11+00:00",
-   "ultimo_ok": "2026-12-23T12:20:11+00:00"
+   "controllato": "2026-12-23T19:58:14+00:00",
+   "ultimo_ok": "2026-12-23T19:58:14+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-23T12:20:11+00:00",
-   "ultimo_ok": "2026-12-23T12:20:11+00:00"
+   "controllato": "2026-12-23T19:58:14+00:00",
+   "ultimo_ok": "2026-12-23T19:58:14+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 26,
-   "controllato": "2026-12-23T12:20:11+00:00",
-   "ultimo_ok": "2026-12-23T12:20:11+00:00"
+   "voci": 29,
+   "controllato": "2026-12-23T19:58:14+00:00",
+   "ultimo_ok": "2026-12-23T19:58:14+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
-   "voci": 27,
-   "controllato": "2026-12-23T12:20:11+00:00",
-   "ultimo_ok": "2026-12-23T12:20:11+00:00"
+   "voci": 30,
+   "controllato": "2026-12-23T19:58:14+00:00",
+   "ultimo_ok": "2026-12-23T19:58:14+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.orizzontescuola.it/alle-maestre-lo-stipendio-dei-docenti-universitari-galimberti-riapre-il-dibattito-sulle-retribuzioni-e-sul-ruolo-degli-insegnanti-nei-vari-gradi-distruzione/",
+   "titolo": "“Alle maestre lo stipendio dei docenti universitari”: Galimberti riapre il dibattito sulle retribuzioni e sul ruolo degli insegnanti nei vari gradi d’istruzione",
+   "abstract": "“Alle maestre occorrerebbe dare lo stipendio dei professori universitari perché fanno un lavoro pazzesco”: è bastata questa frase del filosofo Umberto Galimberti, rilanciata in un post sulla pagina Instagram YourEducation, per accendere un confronto serratissimo tra insegnanti…",
+   "data": "2026-12-23",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori"
+   ],
+   "id": "246572cf8577",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.orizzontescuola.it/un-insegnante-puo-essere-esigente-senza-essere-autoritario-rigoroso-senza-umiliare-disagio-giovanile-superiamo-la-contrapposizione-tra-disciplina-e-ascolto/",
    "titolo": "Un insegnante può essere esigente senza essere autoritario, rigoroso senza umiliare. Disagio giovanile, superiamo la contrapposizione tra disciplina e ascolto",
@@ -52,6 +71,23 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/studenti-chiamano-il-112-scoperti-due-minori-allinterno-di-una-scuola-di-sera/",
+   "titolo": "Studenti chiamano il 112: scoperti due minori all’interno di una scuola di sera",
+   "abstract": "Il pronto intervento delle forze dell'ordine, attivato grazie alla segnalazione di alcuni ragazzi, ha permesso di sorprendere due minorenni introdottisi abusivamente in un istituto scolastico di Caserta durante le ore serali, evitando danni ben più gravi. L'articolo Studenti…",
+   "data": "2026-12-23",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "e226c7672a80",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.orizzontescuola.it/sostegno-confermato-il-terzo-ciclo-indire-per-triennalisti-62-434-potenziali-destinatari-15-600-posti-gestiti-direttamente-da-indire-conclusione-entro-il-30-giugno-2027/",
    "titolo": "Sostegno, confermato il terzo ciclo INDIRE per triennalisti: 62.434 potenziali destinatari, 15.600 posti gestiti direttamente da INDIRE. Conclusione entro il 30 giugno 2027",
    "abstract": "Le indicazioni sono state fornite da Chiara Cozzetto, rappresentante della segreteria nazionale ANIEF, durante la diretta di Orizzonte Scuola del 16 dicembre, condotta da Andrea Carlino, a seguito dell'incontro informativo tra Ministero e organizzazioni sindacali. L'articolo…",
@@ -67,6 +103,60 @@
     "riforme",
     "personale",
     "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/sospesa-per-5-giorni-la-studentessa-che-registro-di-nascosto-la-docente-che-criticava-il-governo-la-famiglia-fara-ricorso/",
+   "titolo": "Sospesa per 5 giorni la studentessa che registrò di nascosto la docente che criticava il governo. La famiglia farà ricorso",
+   "abstract": "Cinque giorni di sospensione. È la decisione presa nei confronti della studentessa di un liceo in provincia di Foggia che a novembre aveva registrato di nascosto una docente durante una lezione, mentre criticava il governo e gli elettori di centrodestra. L'articolo Sospesa per 5…",
+   "data": "2026-12-23",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "095adf14cefa",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/separazioni-lutti-e-difficolta-familiari-possono-ripercuotersi-sulla-vita-scolastica-perche-alcuni-studenti-si-bloccano-in-classe/",
+   "titolo": "Separazioni, lutti e difficoltà familiari possono ripercuotersi sulla vita scolastica. Perché alcuni studenti si bloccano in classe",
+   "abstract": "Ne ha parlato Elisabetta Rita Pasqualetto, psicologa e psicoterapeuta, esperta di disagio psicologico, adolescenza e relazioni familiari, durante Scuola in ascolto, la rubrica di Orizzonte Scuola condotta da Francesco Bunetto. L'articolo Separazioni, lutti e difficoltà familiari…",
+   "data": "2026-12-23",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "8c9dc7cb96c9",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/scuola-iscrizioni-dal-12-gennaio-al-16-febbraio-valditara-valorizzare-i-talenti-di-ogni-giovane-per-costruire-il-suo-futuro-",
+   "titolo": "Scuola, iscrizioni dal 12 gennaio al 16 febbraio. Valditara: “Valorizzare i talenti di ogni giovane per costruire il suo futuro”",
+   "abstract": "\"La scelta del percorso di studi è un momento fondamentale nella vita di ogni giovane. Il nostro impegno è valorizzare i talenti di ciascuno studente, nel rispetto delle sue aspirazioni, garantendo nel contempo una autentica integrazione. Tutti i percorsi formativi hanno pari…",
+   "data": "2026-12-23",
+   "fonte": "mim",
+   "tipo": "notizia",
+   "categorie": [
+    "Comunicato"
+   ],
+   "id": "adf13c94d09a",
+   "raccolto": "2026-12-23",
+   "abstract_tentato": true,
+   "sezioni": [
+    "studenti"
    ],
    "superiori": false
   },
@@ -109,6 +199,24 @@
    "superiori": false
   },
   {
+   "url": "https://www.indire.it/2026/12/23/piattaforma-fadventure-disponibili-due-nuovi-moduli-oltre-le-mura-e-strumenti-per-pensare/",
+   "titolo": "Piattaforma FADventure, disponibili due nuovi moduli: “Oltre le Mura” e “Strumenti per pensare”",
+   "abstract": "L’offerta della piattaforma di formazione a distanza INDIRE – FADventure, realizzata nell’ambito del progetto in affidamento “Monitoraggio e ricerca: accompagnare i beneficiari e i destinatari nella partecipazione al Programma PN 2021-2027” (ESO4.5A1.I-FSEPN-INDIRE-2024-1), si…",
+   "data": "2026-12-23",
+   "fonte": "indire",
+   "tipo": "notizia",
+   "categorie": [
+    "Indire",
+    "FADventure"
+   ],
+   "id": "1caa6854be3a",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.orizzontescuola.it/segesta-la-cultura-diventa-formazione-e-sviluppo-lits-academy-emporium-del-golfo-e-la-scuola-di-vincenza-mione-protagonisti-al-taormina-food-expo/",
    "titolo": "Non chiediamo ai giovani siciliani di non partire, creiamo le condizioni perché possano scegliere di restare. L’alleanza tra scuola, ITS Academy e territorio",
    "abstract": "Ci sono territori che custodiscono la propria storia e territori che riescono a trasformarla in un progetto per il futuro. La sfida più significativa per la Sicilia consiste nella capacità di superare la semplice celebrazione del patrimonio culturale, facendone un’occasione di…",
@@ -142,6 +250,41 @@
     "esami"
    ],
    "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/biologia-con-curvatura-biomedica-autorizzata-la-prosecuzione-della-sperimentazione-per-altri-tre-anni-dal-2027-28-decreto/",
+   "titolo": "Licei con curvatura biomedica, autorizzata la prosecuzione della sperimentazione per altri tre anni dal 2027/28. Decreto",
+   "abstract": "Il Ministero dell'Istruzione e del Merito ha autorizzato la prosecuzione, per un ulteriore triennio a decorrere dall'anno scolastico 2027/2028, della sperimentazione nazionale \"Biologia con curvatura biomedica\", il progetto di innovazione metodologico-didattica attivato nei…",
+   "data": "2026-12-23",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Scuole"
+   ],
+   "id": "fa61763c9946",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "innovazione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/legalita-e-promozione-del-merito-al-via-la-x-edizione-del-concorso-per-le-scuole-candidature-entro-il-22-gennaio-previste-borse-di-studio-luiss/",
+   "titolo": "Legalità e promozione del merito, al via la X edizione del concorso per le scuole. Candidature entro il 22 gennaio, previste borse di studio LUISS",
+   "abstract": "Con nota del 22 dicembre 2026, il Ministero dell'Istruzione e del Merito comunica l'avvio della X edizione del Progetto-Concorso \"Diffusione della cultura della legalità e promozione del merito\" per l'anno scolastico 2026/27. L'articolo Legalità e promozione del merito, al via…",
+   "data": "2026-12-23",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "853b21ca7bfd",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
   },
   {
    "url": "https://www.orizzontescuola.it/laurea-honoris-causa-a-bebe-vio-gli-studenti-tornano-sulla-pornografia-del-dolore-ci-riferivamo-al-discorso-non-al-suo-percorso-di-vita-che-invece-stimiamo/",
@@ -200,6 +343,26 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/iscrizioni-scolastiche-dal-12-gennaio-al-16-febbraio-2027-valditara-valorizzare-i-talenti-di-ogni-giovane-per-costruire-il-suo-futuro/",
+   "titolo": "Iscrizioni studenti dal 12 gennaio al 16 febbraio 2027, Valditara: “Valorizzare i talenti di ogni giovane per costruire il suo futuro”",
+   "abstract": "Valorizzare i talenti, rispettare le aspirazioni individuali e garantire una reale integrazione: sono questi i pilastri della visione tracciata dal ministro dell’Istruzione e del Merito, Giuseppe Valditara, in occasione della pubblicazione della nota sulle iscrizioni scolastiche…",
+   "data": "2026-12-23",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Scuole",
+    "Studenti",
+    "iscrizioni"
+   ],
+   "id": "84f09468dc4a",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.orizzontescuola.it/iscrizioni-studenti-2027-2028-gli-adempimenti-dei-dirigenti-scolastici-aggiornamento-ptof-criteri-di-precedenza-obbligo-di-istruzione-e-vaccinazioni-scadenzario-e-20-documenti-da-scaricare/",
    "titolo": "Iscrizioni studenti 2027/2028, gli adempimenti dei dirigenti scolastici: aggiornamento PTOF, criteri di precedenza, obbligo di istruzione e vaccinazioni. Scadenzario e 20 documenti da scaricare",
    "abstract": "Quali sono gli adempimenti dei dirigenti scolastici per le iscrizioni all’anno scolastico 2027/2028? Quali scadenze devono rispettare le segreterie? Come gestire le domande in eccedenza, i criteri di precedenza e le nuove disposizioni sulla distribuzione degli alunni stranieri?…",
@@ -214,6 +377,102 @@
    "sezioni": [
     "studenti",
     "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/iscrizioni-studenti-2027-28-valditara-tetto-del-30-non-esclude-nessuno-le-vere-scuole-ghetto-sono-quelle-dove-ci-sono-soltanto-stranieri-e-che-ricordano-la-segregazione-dellalabama-ann/",
+   "titolo": "Iscrizioni studenti 2027-28, Valditara: ““Tetto del 30% non esclude nessuno. le vere scuole ghetto sono quelle dove ci sono soltanto stranieri e che ricordano la segregazione dell’Alabama anni ’50”",
+   "abstract": "\"È evidente che noi non teniamo fuori dalla scuola nessuno: le vere scuole ghetto sono quelle dove gli italiani non vogliono andare e dove ci sono soltanto stranieri, che ricordano la segregazione dell'Alabama anni '50\". L'articolo Iscrizioni studenti 2027-28, Valditara: ““Tetto…",
+   "data": "2026-12-23",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "815dfebdf8ab",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/iscrizioni-scuola-2027-2028-pubblicata-circolare-valditara-tutti-i-percorsi-formativi-hanno-pari-dignita",
+   "titolo": "Iscrizioni scuola 2027/2028, pubblicata circolare. Valditara: “Tutti i percorsi formativi hanno pari dignità”",
+   "abstract": "Ieri, 22 dicembre, è stata pubblicata la circolare sulle iscrizioni 2027/2028: si tratta della Nota prot. n. 222952, con cui il Ministero dell’Istruzione e del Merito ha fornito le indicazioni operative per le iscrizioni alle scuole dell’infanzia e alle scuole del primo e del…",
+   "data": "2026-12-23",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Giuseppe Valditara",
+    "iscrizioni 2027/2028"
+   ],
+   "id": "c549ffbad713",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/iscrizioni-scuola-2027-2028-circolare-pubblicata-che-scuola-scegliere-il-portale-eduscopio-aggiornato",
+   "titolo": "Iscrizioni scuola 2027/2028, circolare pubblicata: che istituto scegliere? Il portale Eduscopio aggiornato",
+   "abstract": "Ieri, 22 dicembre, è stata pubblicata la circolare sulle iscrizioni 2027/2028: si tratta della Nota prot. n. 222952, con cui il Ministero dell’Istruzione e del Merito ha fornito le indicazioni operative per le iscrizioni alle scuole dell’infanzia e alle scuole del primo e del…",
+   "data": "2026-12-23",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Eduscopio",
+    "iscrizioni 2027/2028"
+   ],
+   "id": "07bd1e6a41c3",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/iscrizioni-scolastiche-2027-2028-i-modelli-di-domanda-e-gli-indirizzi-delle-scuole-superiori-i-6-allegati-alla-nota-ministeriale",
+   "titolo": "Iscrizioni scolastiche 2027/2028, i modelli di domanda e gli indirizzi delle scuole superiori: i 6 allegati alla nota ministeriale",
+   "abstract": "La Nota MIM prot. n. 222952 del 22 dicembre 2026, relativa alle iscrizioni per l’a.s. 2027/2028, è accompagnata da sei allegati utili alle istituzioni scolastiche e alle famiglie. Tre documenti riguardano la modulistica per le iscrizioni alla scuola dell’infanzia, la scelta…",
+   "data": "2026-12-23",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Iscrizioni",
+    "iscrizioni 2027/2028"
+   ],
+   "id": "f1e649a600c0",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/iscrizioni-alunni-con-disabilita-e-dsa-2027-2028-certificazione-inps-dal-1-gennaio-2027-pei-profilo-di-funzionamento-e-documentazione-per-gli-alunni-adottati/",
+   "titolo": "Iscrizioni alunni con disabilità e DSA 2027/2028, certificazione INPS dal 1° gennaio 2027. PEI, profilo di funzionamento e documentazione per gli alunni adottati",
+   "abstract": "Nuove indicazioni per il perfezionamento delle iscrizioni degli alunni con disabilità, mentre vengono confermate le procedure riguardanti gli studenti con disturbi specifici dell'apprendimento e quelli adottati. L'articolo Iscrizioni alunni con disabilità e DSA 2027/2028…",
+   "data": "2026-12-23",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Scuole",
+    "Studenti",
+    "iscrizioni"
+   ],
+   "id": "92cb91fbcf8a",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "studenti",
     "inclusione"
    ],
    "superiori": false
@@ -296,6 +555,24 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/iscrizioni-2027-28-cosa-devono-fare-le-scuole-attivita-propedeutiche-e-scadenze-circolare/",
+   "titolo": "Iscrizioni 2027/28, cosa devono fare le scuole: attività propedeutiche e scadenze. CIRCOLARE",
+   "abstract": "Con circolare n. 9124 del 22 dicembre il MIM fornisce le indicazioni per le attività propedeutiche per le scuole relative alle iscrizioni degli studenti 2027/28. Da ieri sono aperte le funzioni sul portale SIDI per personalizzare e pubblicare i modelli di iscrizione on line per…",
+   "data": "2026-12-23",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Scuole",
+    "iscrizioni"
+   ],
+   "id": "819c5423fb15",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.tecnicadellascuola.it/iscrizioni-2027-2028-gli-adempimenti-preliminari-delle-scuole-nota-mim-pdf",
    "titolo": "Iscrizioni 2027/2028, gli adempimenti preliminari delle scuole: nota MIM – PDF",
    "abstract": "In vista dell’apertura delle iscrizioni per il prossimo anno scolastico, fissata alle ore 8 del 12 gennaio 2027, il MIM, con nota 9124 del 22 dicembre 2026, illustra le operazioni che le istituzioni scolastiche sono chiamate a effettuare attraverso il SIDI. Fino al 7 gennaio…",
@@ -333,6 +610,45 @@
    "superiori": true
   },
   {
+   "url": "https://www.tecnicadellascuola.it/gite-scolastiche-2027-cosa-proporre-alle-proprie-classi-il-catalogo-di-etna-today-dedicato-alle-scuole",
+   "titolo": "Gite scolastiche 2027, cosa proporre alle proprie classi? Il catalogo di Etna Today dedicato alle scuole",
+   "abstract": "Quante volte un argomento spiegato sui libri rischia di rimanere astratto agli occhi degli studenti? Per rendere davvero coinvolgente l’apprendimento, a volte serve uscire dall’aula e osservare da vicino ciò che si studia: la natura, la scienza e il territorio possono…",
+   "data": "2026-12-23",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "La Tecnica consiglia",
+    "Gite scolastiche",
+    "Sicilia"
+   ],
+   "id": "2efaa4ff9dd6",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/freddo-a-scuola-un-istituto-scommette-sui-pozzi-geotermici-progetto-sperimentale-per-migliorare-le-condizioni-climatiche",
+   "titolo": "Freddo a scuola, un istituto scommette sui pozzi geotermici: “Progetto sperimentale per migliorare le condizioni climatiche”",
+   "abstract": "Pozzi geotermici per garantire il riscaldamento a scuola. Mentre in tutta Italia si moltiplicano gli episodi di istituti al freddo per guasti alle caldaie o agli impianti – con le famiglie costrette a non mandare i figli a lezione, e chiusure anticipate per consentire ai tecnici…",
+   "data": "2026-12-23",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Riscaldamento",
+    "Scuole fredde"
+   ],
+   "id": "d06dc5127d83",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.orizzontescuola.it/educazione-affettiva-e-consenso-informato-preventivo-a-scuola-forma-scritta-digitale-piattaforma-unica-sigillo-e-registro-elettronico-con-12-modelli-da-scaricare/",
    "titolo": "Educazione affettiva e consenso informato preventivo a scuola: forma scritta digitale, piattaforma Unica, Sigillo e registro elettronico. Con 12 modelli da scaricare",
    "abstract": "Come acquisire il consenso informato preventivo delle famiglie per le attività extracurricolari riguardanti l’ambito della sessualità? È obbligatorio utilizzare un modulo cartaceo oppure è possibile ricorrere alla piattaforma Unica, all’applicativo Sigillo o al registro…",
@@ -348,6 +664,61 @@
     "riforme",
     "studenti",
     "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-ministeriale-n-241-del-7-dicembre-2026",
+   "titolo": "Decreto Ministeriale n. 241 del 7 dicembre 2026",
+   "abstract": "Riparto del Fondo nazionale per il Sistema integrato dalla nascita ai sei anni - esercizio finanziario 2026 Il decreto ministeriale ripartisce tra le Regioni le risorse del Fondo nazionale zerosei per l'esercizio finanziario 2026.",
+   "data": "2026-12-23",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "9a75effb6bef",
+   "raccolto": "2026-12-23",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/congedo-parentale-come-si-conteggiano-sabati-domeniche-e-festivi-tra-ferie-e-altre-assenze-circolare-inps-con-esempi/",
+   "titolo": "Congedo parentale, come si conteggiano sabati, domeniche e festivi tra ferie e altre assenze. Circolare INPS con esempi",
+   "abstract": "Con la circolare n. 130 del 23 dicembre 2026, l'INPS fornisce chiarimenti sui criteri di computo e indennizzo dei periodi di congedo parentale previsti dagli articoli 32 e seguenti del decreto legislativo n. 151/2001. L'articolo Congedo parentale, come si conteggiano sabati…",
+   "data": "2026-12-23",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Scuole",
+    "Congedo parentale",
+    "Inps"
+   ],
+   "id": "c2fb8543759d",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/comparto-istruzione-e-ricerca-settore-scuola-dati-definitivi-di-adesione-allo-sciopero-del-18-dicembre-2026",
+   "titolo": "Comparto istruzione e ricerca - settore scuola: dati definitivi di adesione allo sciopero del 18 dicembre 2026",
+   "abstract": "Comparto istruzione e ricerca - settore scuola: dati definitivi di adesione allo sciopero del 18 dicembre 2026 - Associazione sindacale \"La Voce dei Giusti\"",
+   "data": "2026-12-23",
+   "fonte": "mim",
+   "tipo": "notizia",
+   "categorie": [
+    "Scuola"
+   ],
+   "id": "ecc2ed2e6532",
+   "raccolto": "2026-12-23",
+   "abstract_tentato": true,
+   "sezioni": [
+    "personale"
    ],
    "superiori": false
   },
@@ -402,6 +773,44 @@
    "superiori": false
   },
   {
+   "url": "https://www.mim.gov.it/web/guest/-/avviso-n-67451-del-23-dicembre-2026",
+   "titolo": "Avviso n. 67451 del 23 dicembre 2026",
+   "abstract": "Procedura per il conferimento di incarico dirigenziale non generale di direzione dell'Ufficio IV - U.A.T. di Brescia dell'USR per la Lombardia",
+   "data": "2026-12-23",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "e6ac682ad7ee",
+   "raccolto": "2026-12-23",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/accoltellamento-a-scuola-il-15enne-che-ha-ferito-il-compagno-e-la-prof-a-urbania-trasferito-dallistituto-di-pena-minorile-a-una-comunita",
+   "titolo": "Accoltellamento a scuola, il 15enne che ha ferito il compagno e la prof. a Urbania trasferito dall’istituto di pena minorile a una comunità",
+   "abstract": "Arrivano altri aggiornamenti sull’accoltellamento avvenuto poco meno di due settimane fa in una scuola di Urbania, in provincia di Pesaro e Urbino, nel quale un quindicenne ha colpito un compagno di quattordici anni e una docente cinquantacinquenne che aveva tentato di…",
+   "data": "2026-12-23",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Studenti e genitori",
+    "aggressioni studenti",
+    "docenti aggrediti",
+    "violenza a scuola"
+   ],
+   "id": "17cf610c7eb7",
+   "raccolto": "2026-12-23",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.orizzontescuola.it/a023-docente-di-potenziamento-che-cosa-significa-qual-e-il-suo-orario-partecipa-a-consigli-di-classe-glo-scrutini-il-vademecum-flc-cgil-e-rete-a023/",
    "titolo": "A023 docente di potenziamento: che cosa significa? Qual è il suo orario? Partecipa a consigli di classe, GLO, scrutini? il VADEMECUM FLC CGIL e Rete A023",
    "abstract": "Il Coordinamento Nazionale A023 promuove la diffusione del vademecum “A023 – Istruzioni per l’uso”, elaborato da FLC CGIL e Rete A023, presentato nel corso del seminario del 1° dicembre dedicato agli allievi con background migratorio. L'articolo A023 docente di potenziamento…",
@@ -418,6 +827,25 @@
     "personale"
    ],
    "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/-noisiamolescuole-a-cassino-e-lucca-la-scuola-incontra-l-innovazione-e-il-mondo-del-lavoro-grazie-ai-nuovi-campus-didattici",
+   "titolo": "#NoiSiamoLeScuole: a Cassino e Lucca la scuola incontra l’innovazione e il mondo del lavoro grazie ai nuovi campus didattici",
+   "abstract": "Il video racconto del Ministero dell’Istruzione e del Merito questa settimana è dedicato all’ITIS “Ettore Majorana” di Cassino (FR) e all’ISI “Sandro Pertini” di Lucca che, nell’ambito del progetto Campus didattici per la filiera tecnologico-professionale, hanno realizzato…",
+   "data": "2026-12-23",
+   "fonte": "mim",
+   "tipo": "notizia",
+   "categorie": [
+    "Comunicato"
+   ],
+   "id": "e688826cfc10",
+   "raccolto": "2026-12-23",
+   "abstract_tentato": true,
+   "sezioni": [
+    "riforme",
+    "innovazione"
+   ],
+   "superiori": true
   },
   {
    "url": "https://www.tecnicadellascuola.it/iscrizioni-2027-28-alunni-stranieri-e-tetto-del-30-cosa-prevede-la-nota-ministeriale-e-i-compiti-delle-scuole",
