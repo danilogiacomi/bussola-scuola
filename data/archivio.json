@@ -1,38 +1,565 @@
 {
- "aggiornato": "2026-12-24T00:23:01+00:00",
+ "aggiornato": "2026-12-24T12:29:28+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-24T00:23:01+00:00",
-   "ultimo_ok": "2026-12-24T00:23:01+00:00"
+   "controllato": "2026-12-24T12:29:28+00:00",
+   "ultimo_ok": "2026-12-24T12:29:28+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-12-24T00:23:01+00:00",
-   "ultimo_ok": "2026-12-24T00:23:01+00:00"
+   "controllato": "2026-12-24T12:29:28+00:00",
+   "ultimo_ok": "2026-12-24T12:29:28+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-24T00:23:01+00:00",
-   "ultimo_ok": "2026-12-24T00:23:01+00:00"
+   "controllato": "2026-12-24T12:29:28+00:00",
+   "ultimo_ok": "2026-12-24T12:29:28+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 29,
-   "controllato": "2026-12-24T00:23:01+00:00",
-   "ultimo_ok": "2026-12-24T00:23:01+00:00"
+   "voci": 24,
+   "controllato": "2026-12-24T12:29:28+00:00",
+   "ultimo_ok": "2026-12-24T12:29:28+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-12-24T00:23:01+00:00",
-   "ultimo_ok": "2026-12-24T00:23:01+00:00"
+   "controllato": "2026-12-24T12:29:28+00:00",
+   "ultimo_ok": "2026-12-24T12:29:28+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.tecnicadellascuola.it/troppi-stranieri-in-classe-anche-gesu-resta-fuori-valditara-replica-al-parroco-noi-non-teniamo-fuori-da-scuola-nessuno",
+   "titolo": "“Troppi stranieri in classe? Anche Gesù resta fuori”, Valditara replica al parroco: “Noi non teniamo fuori da scuola nessuno”",
+   "abstract": "“Troppi stranieri in classe? Anche Gesù resta fuori”. Non ha usato mezzi termini don Armando Zappolini, parroco di Ponzacco, comune di 15mila abitanti in provincia di Pisa, per contestare il tetto del 30% agli alunni non italofoni voluto dal ministro dell’Istruzione e del Merito…",
+   "data": "2026-12-24",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Giuseppe Valditara",
+    "studenti stranieri"
+   ],
+   "id": "a5360c2e06a3",
+   "raccolto": "2026-12-24",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/una-sola-insufficienza-grave-puo-determinare-la-bocciatura-il-tar-veneto-si-pronuncia-anche-sulla-sostituzione-dei-docenti-nello-scrutinio-integrativo",
+   "titolo": "Una sola insufficienza grave può determinare la bocciatura: il TAR Veneto si pronuncia anche sulla sostituzione dei docenti nello scrutinio integrativo",
+   "abstract": "Una sola insufficienza grave, anche in una disciplina non caratterizzante l’indirizzo di studi, può giustificare la non ammissione alla classe successiva, qualora il Consiglio di classe abbia accertato il mancato raggiungimento delle competenze minime di base. È quanto emerge…",
+   "data": "2026-12-24",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Bocciatura",
+    "Tar"
+   ],
+   "id": "dd6f19110f70",
+   "raccolto": "2026-12-24",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/terzo-ciclo-indire-sostegno-servono-tre-anni-di-servizio-nello-stesso-grado-e-un-titolo-valido-per-insegnare-il-caso-dellanno-in-corso-e-dei-titoli-esteri/",
+   "titolo": "Terzo ciclo INDIRE sostegno, servono tre anni di servizio nello stesso grado e un titolo valido per insegnare. Il caso dell’anno in corso e dei titoli esteri",
+   "abstract": "A chiarirlo è stata Chiara Cozzetto, rappresentante della segreteria nazionale ANIEF, durante la diretta di Orizzonte Scuola del 16 dicembre, condotta da Andrea Carlino, a seguito dell'informativa ministeriale sui percorsi INDIRE. L'articolo Terzo ciclo INDIRE sostegno, servono…",
+   "data": "2026-12-24",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Diventare Insegnanti"
+   ],
+   "id": "a2f9687e81ec",
+   "raccolto": "2026-12-24",
+   "sezioni": [
+    "riforme",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/social-vietati-agli-under-13-lavenia-serve-un-patentino-digitale-a-punti-obbligatorio-i-ragazzi-hanno-bisogno-di-adulti-presenti-intervista/",
+   "titolo": "Social vietati agli under 13, Lavenia: “Serve un patentino digitale a punti obbligatorio. I ragazzi hanno bisogno di adulti presenti”. INTERVISTA",
+   "abstract": "Il divieto di accesso ai social network per i minori di 13 anni, la responsabilità delle piattaforme digitali, i rischi psicologici e relazionali legati all'utilizzo precoce degli smartphone e la proposta di introdurre un patentino digitale a punti obbligatorio. Sono alcuni dei…",
+   "data": "2026-12-24",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "8259bb30cbb2",
+   "raccolto": "2026-12-24",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/natale-la-vocazione-e-lintelligenza-artificiale-padre-benanti-agli-studenti-chiedete-allia-cio-che-nega-la-vostra-tesi",
+   "titolo": "Natale, la vocazione e l’intelligenza artificiale. Padre Benanti agli studenti: «Chiedete all’IA ciò che nega la vostra tesi»",
+   "abstract": "Cosa hanno a che fare il Natale, la vocazione religiosa, l’intelligenza artificiale e l’educazione? A mettere assieme queste quattro dimensioni è una bella intervista di Elvira Serra, pubblicata oggi 24 dicembre dal Corriere della Sera, a padre Paolo Benanti, francescano…",
+   "data": "2026-12-24",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Intelligenza artificiale",
+    "Natale"
+   ],
+   "id": "ea5faaed081b",
+   "raccolto": "2026-12-24",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/licei-tecnologici-ex-istituti-tecnici-le-scuole-possono-introdurre-nuovi-insegnamenti-anche-se-non-previsti-nei-quadri-orari-ministeriali-cosa-consentono-le-norme-sullautonomia/",
+   "titolo": "Licei tecnologici (ex Istituti Tecnici), le scuole possono introdurre nuovi insegnamenti anche se non previsti nei quadri orari ministeriali? Cosa consentono le norme sull’autonomia",
+   "abstract": "La soppressione delle opzioni storicamente presenti negli istituti tecnici tocca uno dei punti più sensibili dell’autonomia scolastica: il rapporto tra ordinamento nazionale e identità formativa costruita, in molti anni, attraverso laboratori, competenze professionali e…",
+   "data": "2026-12-24",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Dirigenti scolastici",
+    "Scuole"
+   ],
+   "id": "5eee51e5ef4d",
+   "raccolto": "2026-12-24",
+   "sezioni": [
+    "riforme",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/iscrizioni-studenti-2027-28-in-trentino-dal-19-gennaio-al-15-febbraio-domande-esclusivamente-online/",
+   "titolo": "Iscrizioni studenti 2027-28, in Trentino dal 19 gennaio al 15 febbraio. Domande esclusivamente online",
+   "abstract": "Le iscrizioni ai percorsi di istruzione e di istruzione e formazione professionale in Trentino per l'anno scolastico 2027-28 si apriranno martedì 19 gennaio e si chiuderanno lunedì 15 febbraio 2027. Le domande dovranno essere presentate esclusivamente online, tramite la…",
+   "data": "2026-12-24",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "Scuole",
+    "Studenti",
+    "iscrizioni"
+   ],
+   "id": "7e0b2ecd960a",
+   "raccolto": "2026-12-24",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/iscrizioni-alle-superiori-2027-2028-le-regole-per-i-singoli-indirizzi-e-i-percorsi-quadriennali",
+   "titolo": "Iscrizioni alle superiori 2027/2028: le regole per i singoli indirizzi e i percorsi quadriennali",
+   "abstract": "Per alcuni percorsi della scuola secondaria di secondo grado le iscrizioni sono soggette a specifiche condizioni di ammissione o prevedono procedure differenti rispetto a quelle ordinarie. La Nota MIM prot. n. 222952 del 22 dicembre 2026 dedica a queste situazioni un’apposita…",
+   "data": "2026-12-24",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Iscrizioni",
+    "iscrizioni 2027/2028"
+   ],
+   "id": "2ea1ae2e12dd",
+   "raccolto": "2026-12-24",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/iscrizioni-2027-2028-ptof-e-vaccinazioni-scheda-operativa-degli-adempimenti-per-dirigenti-scolastici-e-segreterie-con-scadenze-e-checklist/",
+   "titolo": "Iscrizioni 2027/2028, PTOF e vaccinazioni: scheda operativa degli adempimenti per dirigenti scolastici e segreterie. Con scadenze e checklist",
+   "abstract": "Quali sono le scadenze delle iscrizioni scolastiche 2027/2028? Entro quando aggiornare il PTOF? Come gestire le domande in eccedenza e quali verifiche devono effettuare le segreterie? Quando trasmettere gli elenchi degli alunni alle ASL per gli adempimenti vaccinali? La scheda…",
+   "data": "2026-12-24",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Gestire la scuola"
+   ],
+   "id": "038e4af44be9",
+   "raccolto": "2026-12-24",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/disagio-giovanile-nasce-la-commissione-nazionale-18-esperti-al-lavoro-valditara-nessun-ragazzo-deve-essere-lasciato-solo/",
+   "titolo": "Disagio giovanile, nasce la commissione nazionale: 18 esperti al lavoro. Valditara: “Nessun ragazzo deve essere lasciato solo”",
+   "abstract": "Proprio alla vigilia di Natale arriva dal Ministero dell’Istruzione e del Merito un’iniziativa che tocca da vicino la quotidianità di milioni di ragazzi, famiglie e insegnanti. L'articolo Disagio giovanile, nasce la commissione nazionale: 18 esperti al lavoro. Valditara: “Nessun…",
+   "data": "2026-12-24",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "70f7fbddbb62",
+   "raccolto": "2026-12-24",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/disagio-giovanile-valditara-istituisce-una-commissione-nazionale-nessun-ragazzo-deve-essere-lasciato-solo-",
+   "titolo": "Disagio giovanile, Valditara istituisce una Commissione nazionale: “Nessun ragazzo deve essere lasciato solo”",
+   "abstract": "“Il contrasto al disagio giovanile è una delle grandi sfide educative del nostro tempo. Nessun ragazzo deve essere lasciato solo di fronte alle proprie difficoltà. Vogliamo individuare risposte concrete ed efficaci, avvalendoci di competenze altamente qualificate e ascoltando…",
+   "data": "2026-12-24",
+   "fonte": "mim",
+   "tipo": "notizia",
+   "categorie": [
+    "Comunicato"
+   ],
+   "id": "3f4ed31ebe6e",
+   "raccolto": "2026-12-24",
+   "abstract_tentato": true,
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-1904-del-23-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 1904 del 23 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-24",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "8f0a42042ef3",
+   "raccolto": "2026-12-24",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-1865-del-21-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 1865 del 21 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-24",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "cfa08674730b",
+   "raccolto": "2026-12-24",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-1864-del-21-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 1864 del 21 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-24",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "1b1933d8b399",
+   "raccolto": "2026-12-24",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-1863-del-21-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 1863 del 21 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-24",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "253ad32e7523",
+   "raccolto": "2026-12-24",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-1862-del-21-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 1862 del 21 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-24",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "38aba9e48f9f",
+   "raccolto": "2026-12-24",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-1861-del-21-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 1861 del 21 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-24",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "a805596c876b",
+   "raccolto": "2026-12-24",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-1860-del-21-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 1860 del 21 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-24",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "6f2610e7dad8",
+   "raccolto": "2026-12-24",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-1859-del-21-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 1859 del 21 dicembre 2026",
+   "abstract": "Determina di affidamento, ai sensi dell'art. 50, comma 1, lett. b), d.lgs. n. 36/2023, all'operatore economico Editoriale Scientifica S.r.l., delle procedure di acquisizione della fornitura prodotti editoriali e accesso a banche dati, periodo dal 01 gennaio 2027 al 31 dicembre…",
+   "data": "2026-12-24",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "8b6278d66b0a",
+   "raccolto": "2026-12-24",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-1858-del-21-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 1858 del 21 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-24",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "eefc16056c71",
+   "raccolto": "2026-12-24",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-1857-del-21-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 1857 del 21 dicembre 2026",
+   "abstract": "Determina di affidamento, ai sensi dell'art. 50, comma 1, lett. b), d.lgs. n. 36/2023, all'operatore economico Euroedizioni Torino S.r.l., delle procedure di acquisizione della fornitura prodotti editoriali e accesso a banche dati, periodo dal 01 gennaio 2027 al 31 dicembre…",
+   "data": "2026-12-24",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "a9d0a885d8a6",
+   "raccolto": "2026-12-24",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/crollo-del-controsoffitto-del-bagno-in-un-liceo-milanese-usb-scuola-lombardia-non-vogliamo-un-nuovo-anno-di-rattoppi-rinvii-e-promesse",
+   "titolo": "Crollo del controsoffitto del bagno in un liceo milanese, USB Scuola Lombardia: “Non vogliamo un nuovo anno di rattoppi, rinvii e promesse”",
+   "abstract": "Martedì 22 dicembre in una scuola di Milano (Liceo Agnesi) si è verificato il crollo di alcuni pannelli del controsoffitto del bagno. Per fortuna i locali erano chiusi per problemi agli impianti e dunque non ci sono stati feriti. La dirigente scolastica ha interdetto l’intero…",
+   "data": "2026-12-24",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Crollo scuole",
+    "Crollo solaio",
+    "Sicurezza a scuola",
+    "Usb Scuola"
+   ],
+   "id": "222d4cab1dbc",
+   "raccolto": "2026-12-24",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/condannato-a-4-anni-e-7-mesi-il-prof-che-palpeggiava-i-suoi-studenti-durante-le-lezioni-a-incastrarlo-video-e-foto-degli-alunni",
+   "titolo": "Condannato a 4 anni e 7 mesi il prof che palpeggiava i suoi studenti durante le lezioni. A incastrarlo video e foto degli alunni",
+   "abstract": "È stato condannato a 4 anni e 7 mesi di carcere per violenza sessuale continuata e aggravata su cinque alunni un docente di Ciriè, in provincia di Torino. Lo riporta ‘La Repubblica Torino’. Secondo quanto riporta la sentenza, il professore, che insegnava in un liceo, tra una…",
+   "data": "2026-12-24",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Torino",
+    "tribunale",
+    "Violenza sessuale"
+   ],
+   "id": "0bfe0d5cd9af",
+   "raccolto": "2026-12-24",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/concorso-docenti-2027-3-punti-per-ogni-anno-di-servizio-requisiti-e-vantaggi",
+   "titolo": "Concorso docenti 2027: 3 punti per ogni anno di servizio, requisiti e vantaggi",
+   "abstract": "Con il decreto ministeriale n. 214 del 6 novembre 2026, il Ministero dell’Istruzione e del Merito ha introdotto importanti modifiche ai criteri di valutazione dei titoli per le prossime procedure concorsuali, attribuendo maggiore rilevanza all’esperienza professionale degli…",
+   "data": "2026-12-24",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "concorso docenti 2027",
+    "servizio",
+    "servizio specifico"
+   ],
+   "id": "f8f39cbb45c2",
+   "raccolto": "2026-12-24",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/concorso-docenti-2027-e-certificazioni-linguistiche-quali-sono-riconosciute-e-quanto-valgono",
+   "titolo": "Concorso docenti 2027 e certificazioni linguistiche: quali sono riconosciute e quanto valgono?",
+   "abstract": "Nella stesura della graduatoria definitiva del concorso docenti, la cui procedura è prevista per il 2027, tra i titoli valutabili assumono particolare rilevanza le certificazioni linguistiche rilasciate da enti accreditati, utili per incrementare il punteggio complessivo dei…",
+   "data": "2026-12-24",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Certificazione linguistiche",
+    "concorso docenti 2027",
+    "tabelle valutazione titoli"
+   ],
+   "id": "b707e045ba75",
+   "raccolto": "2026-12-24",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.indire.it/2026/12/24/buone-feste-8/",
+   "titolo": "Buone feste",
+   "abstract": "Il personale INDIRE e dell’Agenzia Erasmus+ augura a tutti Buone Feste e un sereno 2027. Ricordiamo che gli uffici di Firenze, Torino, Roma e Napoli resteranno chiusi il 4 e 5 gennaio, ma saranno nuovamente operativi a partire da giovedì 7 gennaio.",
+   "data": "2026-12-24",
+   "fonte": "indire",
+   "tipo": "notizia",
+   "categorie": [
+    "Indire"
+   ],
+   "id": "0c65a9ba40cd",
+   "raccolto": "2026-12-24",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/avviso-n-22351-del-24-dicembre-2026",
+   "titolo": "Avviso n. 22351 del 24 dicembre 2026",
+   "abstract": "Procedura per il conferimento di un incarico dirigenziale non generale con funzioni tecnico-ispettive presso l'USR per il Friuli Venezia Giulia con sede di servizio a Trieste Scadenza presentazione domande: entro le ore 23:59 del 10 gennaio 2027",
+   "data": "2026-12-24",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "cd63b0a9fe2c",
+   "raccolto": "2026-12-24",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/ascoltami-17-milioni-in-piu-in-manovra-per-il-supporto-psicologico-agli-studenti-valditara-annuncia-lestensione-a-tutte-le-superiori/",
+   "titolo": "AscoltaMi, 17 milioni in più in Manovra per il supporto psicologico agli studenti. Valditara annuncia l’estensione a tutte le superiori",
+   "abstract": "Il ministro dell'Istruzione e del Merito, Giuseppe Valditara, vuole aprire AscoltaMi, il servizio che offre agli studenti colloqui online con uno psicologo, a tutti gli anni delle superiori. L'articolo AscoltaMi, 17 milioni in più in Manovra per il supporto psicologico agli…",
+   "data": "2026-12-24",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "c48c8762b5fb",
+   "raccolto": "2026-12-24",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.indire.it/2026/12/24/apprendere-con-il-cuore-e-con-la-mente-le-competenze-socio-emotive-nelle-piccole-scuole/",
+   "titolo": "Apprendere con il cuore e con la mente: le competenze socio-emotive nelle piccole scuole",
+   "abstract": "Il nuovo quaderno esplora il rapporto tra emozioni, relazioni, curricolo e comunità, valorizzando le esperienze educative delle scuole delle aree interne e dei territori periferici. «Non basta stare insieme per apprendere a stare insieme». È da questa riflessione che prende…",
+   "data": "2026-12-24",
+   "fonte": "indire",
+   "tipo": "notizia",
+   "categorie": [
+    "Indire",
+    "piccole scuole"
+   ],
+   "id": "a2b30bb46d55",
+   "raccolto": "2026-12-24",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.tecnicadellascuola.it/docente-critica-in-classe-il-governo-meloni-sospesa-5-giorni-la-studentessa-che-ha-registrato-laudio-per-il-vannacciano-sasso-doveva-essere-punita-la-prof",
    "titolo": "Docente critica in classe il Governo Meloni, sospesa 5 giorni la studentessa che ha registrato l’audio: per il vannacciano Sasso andava punita la prof",
