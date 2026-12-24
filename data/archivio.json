@@ -1,38 +1,79 @@
 {
- "aggiornato": "2026-12-23T19:58:14+00:00",
+ "aggiornato": "2026-12-24T00:23:01+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-23T19:58:14+00:00",
-   "ultimo_ok": "2026-12-23T19:58:14+00:00"
+   "controllato": "2026-12-24T00:23:01+00:00",
+   "ultimo_ok": "2026-12-24T00:23:01+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-12-23T19:58:14+00:00",
-   "ultimo_ok": "2026-12-23T19:58:14+00:00"
+   "controllato": "2026-12-24T00:23:01+00:00",
+   "ultimo_ok": "2026-12-24T00:23:01+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-23T19:58:14+00:00",
-   "ultimo_ok": "2026-12-23T19:58:14+00:00"
+   "controllato": "2026-12-24T00:23:01+00:00",
+   "ultimo_ok": "2026-12-24T00:23:01+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
    "voci": 29,
-   "controllato": "2026-12-23T19:58:14+00:00",
-   "ultimo_ok": "2026-12-23T19:58:14+00:00"
+   "controllato": "2026-12-24T00:23:01+00:00",
+   "ultimo_ok": "2026-12-24T00:23:01+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-12-23T19:58:14+00:00",
-   "ultimo_ok": "2026-12-23T19:58:14+00:00"
+   "controllato": "2026-12-24T00:23:01+00:00",
+   "ultimo_ok": "2026-12-24T00:23:01+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.tecnicadellascuola.it/docente-critica-in-classe-il-governo-meloni-sospesa-5-giorni-la-studentessa-che-ha-registrato-laudio-per-il-vannacciano-sasso-doveva-essere-punita-la-prof",
+   "titolo": "Docente critica in classe il Governo Meloni, sospesa 5 giorni la studentessa che ha registrato l’audio: per il vannacciano Sasso andava punita la prof",
+   "abstract": "“Un atto intimidatorio” e “lesivo della libertà degli studenti che devono essere lasciati in pace, perché il professore in classe non può fare propaganda politica“. A sostenerlo è Rossano Sasso, deputato di Futuro Nazionale con Vannacci e capogruppo in commissione Scienza…",
+   "data": "2026-12-23",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Personale della scuola",
+    "Studenti e genitori",
+    "audio docente",
+    "Governo Meloni",
+    "Rossano Sasso",
+    "sanzioni disciplinari docenti"
+   ],
+   "id": "8dedea22b39e",
+   "raccolto": "2026-12-24",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/buoni-pasto-per-docenti-e-ata-questione-rinviata-alla-riapertura-del-tavolo-contrattuale-di-gennaio/",
+   "titolo": "Buoni pasto per docenti e ATA, questione rinviata alla riapertura del tavolo contrattuale di gennaio",
+   "abstract": "L'indicazione è stata fornita da Chiara Cozzetto, rappresentante della segreteria nazionale ANIEF, durante la diretta di Orizzonte Scuola del 16 dicembre, condotta da Andrea Carlino. L'articolo Buoni pasto per docenti e ATA, questione rinviata alla riapertura del tavolo…",
+   "data": "2026-12-23",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "ATA"
+   ],
+   "id": "a41e141245ec",
+   "raccolto": "2026-12-24",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.orizzontescuola.it/alle-maestre-lo-stipendio-dei-docenti-universitari-galimberti-riapre-il-dibattito-sulle-retribuzioni-e-sul-ruolo-degli-insegnanti-nei-vari-gradi-distruzione/",
    "titolo": "“Alle maestre lo stipendio dei docenti universitari”: Galimberti riapre il dibattito sulle retribuzioni e sul ruolo degli insegnanti nei vari gradi d’istruzione",
@@ -40251,58 +40292,6 @@
    "raccolto": "2026-11-05",
    "sezioni": [
     "personale"
-   ],
-   "superiori": false,
-   "abstract_tentato": true
-  },
-  {
-   "url": "https://www.mim.gov.it/web/guest/-/giornata-nazionale-in-memoria-delle-vittime-della-strada-il-19-novembre-evento-formativo-per-le-scuole-in-diretta-streaming",
-   "titolo": "Giornata nazionale in memoria delle vittime della strada: il 19 novembre evento formativo per le scuole in diretta streaming",
-   "abstract": "Il 19 novembre 2025, in occasione della Giornata nazionale in memoria delle vittime della strada, studentesse e studenti saranno impegnati nella giornata-evento di formazione in materia di educazione e sicurezza stradale promossa dal Dipartimento della Pubblica Sicurezza e in…",
-   "data": "2025-11-18",
-   "fonte": "mim",
-   "tipo": "notizia",
-   "categorie": [
-    "Scuola"
-   ],
-   "id": "fcac4380c9c9",
-   "raccolto": "2026-11-05",
-   "sezioni": [
-    "studenti"
-   ],
-   "superiori": false,
-   "abstract_tentato": true
-  },
-  {
-   "url": "https://www.mim.gov.it/web/guest/-/convocazione-seduta-osservatorio-per-l-edilizia-scolastica-25-novembre-2025",
-   "titolo": "Convocazione seduta Osservatorio per l’edilizia scolastica – 25 novembre 2025",
-   "abstract": "È convocato per il giorno 25 novembre 2025, alle ore 16:00, l’Osservatorio per l’edilizia scolastica, previsto dall’articolo 6 della legge 11 gennaio 1996, n. 23. La riunione si terrà presso il Salone dei Ministri del Ministero dell’istruzione e del merito.",
-   "data": "2025-11-18",
-   "fonte": "mim",
-   "tipo": "notizia",
-   "categorie": [],
-   "id": "5e7f25e56a9d",
-   "raccolto": "2026-11-05",
-   "sezioni": [
-    "altro"
-   ],
-   "superiori": false,
-   "abstract_tentato": true
-  },
-  {
-   "url": "https://www.mim.gov.it/web/guest/-/attivita-di-promozione-della-lettura-in-classe-apertura-della-piattaforma-dedicata-per-la-presentazione-delle-istanze-per-l-accesso-al-contributo-dell",
-   "titolo": "Attività di promozione della lettura in classe: apertura della piattaforma dedicata per la presentazione delle istanze per l'accesso al contributo della Presidenza del Consiglio dei ministri",
-   "abstract": "In data 9 settembre u.s. è stato pubblicato nel sito del Dipartimento per l’informazione e l’editoria il Bando per l’erogazione di contributi a favore delle Istituzioni scolastiche, statali e paritarie, sino ad un massimo del 90% delle spese sostenute nell’anno scolastico…",
-   "data": "2025-11-18",
-   "fonte": "mim",
-   "tipo": "notizia",
-   "categorie": [
-    "Scuola"
-   ],
-   "id": "51a2925d2b4f",
-   "raccolto": "2026-11-05",
-   "sezioni": [
-    "altro"
    ],
    "superiori": false,
    "abstract_tentato": true
