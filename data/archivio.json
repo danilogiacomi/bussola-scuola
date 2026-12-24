@@ -1,35 +1,36 @@
 {
- "aggiornato": "2026-12-24T12:29:28+00:00",
+ "aggiornato": "2026-12-24T19:59:32+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-24T12:29:28+00:00",
-   "ultimo_ok": "2026-12-24T12:29:28+00:00"
+   "controllato": "2026-12-24T19:59:32+00:00",
+   "ultimo_ok": "2026-12-24T19:59:32+00:00"
   },
   "gu": {
-   "esito": "ok",
+   "esito": "errore",
    "voci": 0,
-   "controllato": "2026-12-24T12:29:28+00:00",
-   "ultimo_ok": "2026-12-24T12:29:28+00:00"
+   "controllato": "2026-12-24T19:59:32+00:00",
+   "ultimo_ok": "2026-12-24T12:29:28+00:00",
+   "messaggio": "object has no attribute 'title'"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-24T12:29:28+00:00",
-   "ultimo_ok": "2026-12-24T12:29:28+00:00"
+   "controllato": "2026-12-24T19:59:32+00:00",
+   "ultimo_ok": "2026-12-24T19:59:32+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 24,
-   "controllato": "2026-12-24T12:29:28+00:00",
-   "ultimo_ok": "2026-12-24T12:29:28+00:00"
+   "voci": 26,
+   "controllato": "2026-12-24T19:59:32+00:00",
+   "ultimo_ok": "2026-12-24T19:59:32+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-12-24T12:29:28+00:00",
-   "ultimo_ok": "2026-12-24T12:29:28+00:00"
+   "controllato": "2026-12-24T19:59:32+00:00",
+   "ultimo_ok": "2026-12-24T19:59:32+00:00"
   }
  },
  "notizie": [
@@ -50,6 +51,44 @@
    "sezioni": [
     "studenti",
     "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/presidente-distratta-da-una-telefonata-durante-lorale-esame-di-maturita-contestato-da-alunna-bocciata-il-tar-respinge-il-ricorso-e-conferma-la-valutazione-ecco-perche/",
+   "titolo": "“Presidente distratta da una telefonata durante l’orale”, esame di maturità contestato da alunna bocciata. Il TAR respinge il ricorso e conferma la valutazione, ecco perché",
+   "abstract": "Una studentessa bocciata all'Esame di Stato con un punteggio complessivo di 49 su 100 non potrà vedere annullato l'esito negativo della sua prova finale, nonostante l'ammissione con un credito scolastico di 28 punti. L'articolo “Presidente distratta da una telefonata durante…",
+   "data": "2026-12-24",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Sentenze"
+   ],
+   "id": "c0ea2d8d0d57",
+   "raccolto": "2026-12-24",
+   "sezioni": [
+    "esami",
+    "riforme"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/come-andata-a-scuola-la-psicologa-suggerisce-ai-genitori-di-cambiare-domanda-per-favorire-il-dialogo-con-i-figli/",
+   "titolo": "“Com’è andata a scuola?”. La psicologa suggerisce ai genitori di cambiare domanda per favorire il dialogo con i figli",
+   "abstract": "Il consiglio arriva da Elisabetta Rita Pasqualetto, psicologa e psicoterapeuta, esperta di disagio psicologico, adolescenza e relazioni familiari, intervenuta durante Scuola in ascolto, la rubrica di Orizzonte Scuola condotta da Francesco Bunetto. L'articolo “Com’è andata a…",
+   "data": "2026-12-24",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "f4bcd49a5c3f",
+   "raccolto": "2026-12-24",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale"
    ],
    "superiori": false
   },
@@ -135,6 +174,24 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/natale-attenzione-ai-giocattoli-con-intelligenza-artificiale-possono-raccogliere-dati-e-profilare-i-bambini-i-consigli-del-garante-privacy/",
+   "titolo": "Natale, attenzione ai giocattoli con intelligenza artificiale: possono raccogliere dati e profilare i bambini. I consigli del Garante privacy",
+   "abstract": "Sotto Natale, il Garante per la protezione dei dati personali richiama l'attenzione dei genitori sui possibili rischi per la privacy dei minori derivanti dall'utilizzo degli smart toys, i giocattoli intelligenti e interattivi, sempre più spesso dotati di intelligenza…",
+   "data": "2026-12-24",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori"
+   ],
+   "id": "7620f922bd76",
+   "raccolto": "2026-12-24",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.orizzontescuola.it/licei-tecnologici-ex-istituti-tecnici-le-scuole-possono-introdurre-nuovi-insegnamenti-anche-se-non-previsti-nei-quadri-orari-ministeriali-cosa-consentono-le-norme-sullautonomia/",
    "titolo": "Licei tecnologici (ex Istituti Tecnici), le scuole possono introdurre nuovi insegnamenti anche se non previsti nei quadri orari ministeriali? Cosa consentono le norme sull’autonomia",
    "abstract": "La soppressione delle opzioni storicamente presenti negli istituti tecnici tocca uno dei punti più sensibili dell’autonomia scolastica: il rapporto tra ordinamento nazionale e identità formativa costruita, in molti anni, attraverso laboratori, competenze professionali e…",
@@ -153,6 +210,23 @@
     "innovazione"
    ],
    "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/la-recita-e-dei-bambini-ma-a-dare-spettacolo-nel-modo-peggiore-sono-i-genitori-quando-lo-spettacolo-di-natale-diventa-una-battaglia/",
+   "titolo": "La recita è dei bambini, ma a dare spettacolo (nel modo peggiore) sono i genitori: quando la festa di Natale diventa una battaglia",
+   "abstract": "Doveva essere un pomeriggio di canti, applausi e sorrisi un po’ impacciati. Un momento leggero, pensato per celebrare il lavoro di settimane dei bambini e il valore dello stare insieme. L'articolo La recita è dei bambini, ma a dare spettacolo (nel modo peggiore) sono i genitori…",
+   "data": "2026-12-24",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori"
+   ],
+   "id": "7d657c858ea4",
+   "raccolto": "2026-12-24",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
   },
   {
    "url": "https://www.orizzontescuola.it/iscrizioni-studenti-2027-28-in-trentino-dal-19-gennaio-al-15-febbraio-domande-esclusivamente-online/",
@@ -451,6 +525,25 @@
    "superiori": true
   },
   {
+   "url": "https://www.orizzontescuola.it/concorso-nazionale-europa-tutta-unaltra-storia-per-gli-studenti-delle-scuole-superiori-elaborati-entro-il-20-febbraio/",
+   "titolo": "Concorso nazionale “Europa, tutta un’altra storia” per gli studenti delle scuole superiori: elaborati entro il 20 febbraio",
+   "abstract": "In occasione del 70° anniversario della firma dei Trattati di Roma (1957-2027), il Ministero dell'Istruzione e del Merito promuove, per l'anno scolastico 2026/2027, il concorso nazionale “Europa, tutta un’altra storia – racconta l’Europa da un’altra prospettiva, la tua”, rivolto…",
+   "data": "2026-12-24",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Studenti"
+   ],
+   "id": "3dbe358560ad",
+   "raccolto": "2026-12-24",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
    "url": "https://www.tecnicadellascuola.it/concorso-docenti-2027-3-punti-per-ogni-anno-di-servizio-requisiti-e-vantaggi",
    "titolo": "Concorso docenti 2027: 3 punti per ogni anno di servizio, requisiti e vantaggi",
    "abstract": "Con il decreto ministeriale n. 214 del 6 novembre 2026, il Ministero dell’Istruzione e del Merito ha introdotto importanti modifiche ai criteri di valutazione dei titoli per le prossime procedure concorsuali, attribuendo maggiore rilevanza all’esperienza professionale degli…",
@@ -493,6 +586,24 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/carolina-benvenga-mette-in-guardia-i-genitori-con-i-video-brevi-si-distrugge-lattenzione-dei-bambini-non-basta-una-piattaforma-sicura-serve-igiene-digitale/",
+   "titolo": "Carolina Benvenga mette in guardia i genitori: “Con i video brevi si distrugge l’attenzione dei bambini. Non basta una piattaforma sicura, serve igiene digitale”",
+   "abstract": "Nel mondo digitale di oggi, l’attenzione dei più piccoli è diventata una merce rara. Tra clip frenetiche, luci intermittenti e video sempre più brevi pensati per catturare l'occhio in pochi secondi, il rischio che i bambini perdano la capacità di concentrarsi e di aspettare è…",
+   "data": "2026-12-24",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori"
+   ],
+   "id": "ea278b317a1c",
+   "raccolto": "2026-12-24",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.indire.it/2026/12/24/buone-feste-8/",
    "titolo": "Buone feste",
    "abstract": "Il personale INDIRE e dell’Agenzia Erasmus+ augura a tutti Buone Feste e un sereno 2027. Ricordiamo che gli uffici di Firenze, Torino, Roma e Napoli resteranno chiusi il 4 e 5 gennaio, ma saranno nuovamente operativi a partire da giovedì 7 gennaio.",
@@ -508,6 +619,23 @@
     "altro"
    ],
    "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/basta-caldo-estremo-sui-banchi-cosi-il-ministero-vuole-triplicare-i-fondi-per-climatizzare-le-scuole/",
+   "titolo": "Basta caldo estremo sui banchi: così il Ministero vuole triplicare i fondi per climatizzare le scuole",
+   "abstract": "Quattordici miliardi di euro investiti in quattro anni per un totale di circa 14.000 interventi: sono questi i numeri snocciolati dal Ministro dell'Istruzione e del Merito, Giuseppe Valditara, davanti alla platea del Liceo Scientifico Amedeo Avogadro di Roma. L'articolo Basta…",
+   "data": "2026-12-24",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "d96a753e8f30",
+   "raccolto": "2026-12-24",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
   },
   {
    "url": "https://www.mim.gov.it/web/guest/-/avviso-n-22351-del-24-dicembre-2026",
