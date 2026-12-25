@@ -1,39 +1,155 @@
 {
- "aggiornato": "2026-12-25T00:15:59+00:00",
+ "aggiornato": "2026-12-25T12:15:20+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-25T00:15:59+00:00",
-   "ultimo_ok": "2026-12-25T00:15:59+00:00"
+   "controllato": "2026-12-25T12:15:20+00:00",
+   "ultimo_ok": "2026-12-25T12:15:20+00:00"
   },
   "gu": {
    "esito": "errore",
    "voci": 0,
-   "controllato": "2026-12-25T00:15:59+00:00",
+   "controllato": "2026-12-25T12:15:20+00:00",
    "ultimo_ok": "2026-12-24T12:29:28+00:00",
    "messaggio": "object has no attribute 'title'"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-25T00:15:59+00:00",
-   "ultimo_ok": "2026-12-25T00:15:59+00:00"
+   "controllato": "2026-12-25T12:15:20+00:00",
+   "ultimo_ok": "2026-12-25T12:15:20+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 26,
-   "controllato": "2026-12-25T00:15:59+00:00",
-   "ultimo_ok": "2026-12-25T00:15:59+00:00"
+   "voci": 24,
+   "controllato": "2026-12-25T12:15:20+00:00",
+   "ultimo_ok": "2026-12-25T12:15:20+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 28,
-   "controllato": "2026-12-25T00:15:59+00:00",
-   "ultimo_ok": "2026-12-25T00:15:59+00:00"
+   "controllato": "2026-12-25T12:15:20+00:00",
+   "ultimo_ok": "2026-12-25T12:15:20+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.orizzontescuola.it/schede-didattiche-per-docenti-la-ricerca-internazionale-entra-in-classe-giochi-di-ruolo-per-la-democrazia-e-strategie-per-avvicinare-gli-studenti-alla-lettura/",
+   "titolo": "Schede didattiche per docenti, la ricerca internazionale entra in classe: giochi di ruolo per la democrazia e strategie per avvicinare gli studenti alla lettura",
+   "abstract": "Idee per la lezione già pronte, costruite sui risultati della ricerca internazionale e scritte per chi sta in classe. Sono gli IEA Teacher Snippets, presentati sulla European School Education Platform: una serie di schede che raccoglie i risultati, internazionali e dei singoli…",
+   "data": "2026-12-25",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Studenti"
+   ],
+   "id": "18370911d1ad",
+   "raccolto": "2026-12-25",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/rivalutazione-pensioni-2027-quali-sono-le-ultime-novita-le-fasce-e-le-parole-di-meloni",
+   "titolo": "Rivalutazione pensioni 2027, quali sono le ultime novità? Le fasce e le parole di Meloni",
+   "abstract": "Il Governo ha attenuato il taglio alla rivalutazione degli assegni previsto dalla legge di Bilancio 2027. Si parla di ventisei centesimi lordi al giorno, ancora meno, 13 centesimi, per chi ha una pensione di 2.500 euro (considerando un mese di 30 giorni). Come riporta Il…",
+   "data": "2026-12-25",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Legge di Bilancio 2027",
+    "Pensioni"
+   ],
+   "id": "19a5738c722d",
+   "raccolto": "2026-12-25",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/quali-sono-i-sintomi-di-adhd",
+   "titolo": "Quali sono i sintomi di Adhd? A volte dietro la svogliatezza c’è una diagnosi: ecco come aiutare i propri alunni",
+   "abstract": "Non tutti gli studenti che si distraggono sono svogliati, così come non tutti quelli che faticano a stare fermi sono semplicemente indisciplinati. L’ADHD richiede uno sguardo attento, capace di andare oltre le etichette e comprendere le difficoltà che possono condizionare la…",
+   "data": "2026-12-25",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Disturbi dell'apprendimento"
+   ],
+   "id": "58726b81f961",
+   "raccolto": "2026-12-25",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/natale-e-privacy-attenzione-alle-foto-dei-bambini-sui-social-i-consigli-del-garante-per-proteggere-i-minori/",
+   "titolo": "Natale e privacy, attenzione alle foto dei bambini sui social: i consigli del Garante per proteggere i minori",
+   "abstract": "L’apertura dei regali sotto l’albero, il pranzo di Natale e le riunioni con parenti e amici sono occasioni per scattare fotografie e realizzare video dei bambini, spesso condivisi sui social network e nelle chat. L'articolo Natale e privacy, attenzione alle foto dei bambini sui…",
+   "data": "2026-12-25",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "privacy"
+   ],
+   "id": "ad1e0b576c29",
+   "raccolto": "2026-12-25",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/inclusione-e-benessere-a-scuola-6-risorse-gratuite-per-ripensare-listituto-con-lapproccio-whole-school-dalla-leadership-alla-salute-mentale/",
+   "titolo": "Inclusione e benessere a scuola, 6 risorse gratuite per ripensare l’istituto con l’approccio “whole school”: dalla leadership alla salute mentale",
+   "abstract": "Una scuola dove ogni studente si sente parte della comunità, trattato con equità e al sicuro, e ha l'occasione di imparare e crescere. L'articolo Inclusione e benessere a scuola, 6 risorse gratuite per ripensare l’istituto con l’approccio “whole school”: dalla leadership alla…",
+   "data": "2026-12-25",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "Scuole"
+   ],
+   "id": "d77b06b9b720",
+   "raccolto": "2026-12-25",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/come-si-fa-a-capire-la-valenza-di-un-verbo-il-corso-per-i-docenti-di-italiano-alla-primaria",
+   "titolo": "Come si fa a capire la valenza di un verbo? Il corso per i docenti di italiano alla primaria",
+   "abstract": "Quanti alunni imparano le regole grammaticali senza riuscire poi ad applicarle? Alla primaria serve un metodo che vada oltre gli esercizi ripetitivi. La grammatica valenziale parte dal verbo e aiuta i bambini a comprendere davvero come si costruisce una frase. Vai al corso Cos’è…",
+   "data": "2026-12-25",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Didattica",
+    "Grammatica valenziale"
+   ],
+   "id": "e27f2c6153ba",
+   "raccolto": "2026-12-25",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.tecnicadellascuola.it/troppi-stranieri-in-classe-anche-gesu-resta-fuori-valditara-replica-al-parroco-noi-non-teniamo-fuori-da-scuola-nessuno",
    "titolo": "“Troppi stranieri in classe? Anche Gesù resta fuori”, Valditara replica al parroco: “Noi non teniamo fuori da scuola nessuno”",
