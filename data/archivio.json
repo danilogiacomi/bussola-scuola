@@ -1,36 +1,36 @@
 {
- "aggiornato": "2026-12-24T19:59:32+00:00",
+ "aggiornato": "2026-12-25T00:15:59+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-24T19:59:32+00:00",
-   "ultimo_ok": "2026-12-24T19:59:32+00:00"
+   "controllato": "2026-12-25T00:15:59+00:00",
+   "ultimo_ok": "2026-12-25T00:15:59+00:00"
   },
   "gu": {
    "esito": "errore",
    "voci": 0,
-   "controllato": "2026-12-24T19:59:32+00:00",
+   "controllato": "2026-12-25T00:15:59+00:00",
    "ultimo_ok": "2026-12-24T12:29:28+00:00",
    "messaggio": "object has no attribute 'title'"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-24T19:59:32+00:00",
-   "ultimo_ok": "2026-12-24T19:59:32+00:00"
+   "controllato": "2026-12-25T00:15:59+00:00",
+   "ultimo_ok": "2026-12-25T00:15:59+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
    "voci": 26,
-   "controllato": "2026-12-24T19:59:32+00:00",
-   "ultimo_ok": "2026-12-24T19:59:32+00:00"
+   "controllato": "2026-12-25T00:15:59+00:00",
+   "ultimo_ok": "2026-12-25T00:15:59+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
-   "voci": 30,
-   "controllato": "2026-12-24T19:59:32+00:00",
-   "ultimo_ok": "2026-12-24T19:59:32+00:00"
+   "voci": 28,
+   "controllato": "2026-12-25T00:15:59+00:00",
+   "ultimo_ok": "2026-12-25T00:15:59+00:00"
   }
  },
  "notizie": [
