@@ -1,39 +1,76 @@
 {
- "aggiornato": "2026-12-25T12:15:20+00:00",
+ "aggiornato": "2026-12-25T19:51:11+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-25T12:15:20+00:00",
-   "ultimo_ok": "2026-12-25T12:15:20+00:00"
+   "controllato": "2026-12-25T19:51:11+00:00",
+   "ultimo_ok": "2026-12-25T19:51:11+00:00"
   },
   "gu": {
    "esito": "errore",
    "voci": 0,
-   "controllato": "2026-12-25T12:15:20+00:00",
+   "controllato": "2026-12-25T19:51:11+00:00",
    "ultimo_ok": "2026-12-24T12:29:28+00:00",
    "messaggio": "object has no attribute 'title'"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-25T12:15:20+00:00",
-   "ultimo_ok": "2026-12-25T12:15:20+00:00"
+   "controllato": "2026-12-25T19:51:11+00:00",
+   "ultimo_ok": "2026-12-25T19:51:11+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 24,
-   "controllato": "2026-12-25T12:15:20+00:00",
-   "ultimo_ok": "2026-12-25T12:15:20+00:00"
+   "voci": 26,
+   "controllato": "2026-12-25T19:51:11+00:00",
+   "ultimo_ok": "2026-12-25T19:51:11+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 28,
-   "controllato": "2026-12-25T12:15:20+00:00",
-   "ultimo_ok": "2026-12-25T12:15:20+00:00"
+   "controllato": "2026-12-25T19:51:11+00:00",
+   "ultimo_ok": "2026-12-25T19:51:11+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.orizzontescuola.it/il-voto-di-scrutinio-non-e-una-media-aritmetica-il-tar-respinge-il-ricorso-dellalunno-e-nega-il-rimborso-di-oltre-12mila-euro/",
+   "titolo": "“Il voto di scrutinio non è una media aritmetica”, il TAR respinge il ricorso dell’alunno e nega il rimborso di oltre 12mila euro",
+   "abstract": "Un diploma di maturità già in tasca non è bastato a chiudere il conto con il passato scolastico, ma il tentativo di far pagare le rette del liceo paritario allo Stato si è fermato davanti ai giudici. L'articolo “Il voto di scrutinio non è una media aritmetica”, il TAR respinge…",
+   "data": "2026-12-25",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Sentenze"
+   ],
+   "id": "ad119d21a5a5",
+   "raccolto": "2026-12-25",
+   "sezioni": [
+    "esami"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/sussidi-scolastici-inps-2025-26-fino-a-1-410-euro-per-gli-orfani-dei-dipendenti-poste-italiane-ed-ex-ipost-domande-entro-il-30-gennaio/",
+   "titolo": "Sussidi scolastici INPS 2025/26 fino a 1.410 euro per gli orfani dei dipendenti Poste Italiane ed ex IPOST. Domande entro il 30 gennaio",
+   "abstract": "L'INPS ha pubblicato il bando di concorso per l'assegnazione dei sussidi scolastici della Gestione Postelegrafonici, relativi all'anno scolastico e accademico 2025/2026. L'articolo Sussidi scolastici INPS 2025/26 fino a 1.410 euro per gli orfani dei dipendenti Poste Italiane ed…",
+   "data": "2026-12-25",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Inps"
+   ],
+   "id": "08f91cba8cd3",
+   "raccolto": "2026-12-25",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.orizzontescuola.it/schede-didattiche-per-docenti-la-ricerca-internazionale-entra-in-classe-giochi-di-ruolo-per-la-democrazia-e-strategie-per-avvicinare-gli-studenti-alla-lettura/",
    "titolo": "Schede didattiche per docenti, la ricerca internazionale entra in classe: giochi di ruolo per la democrazia e strategie per avvicinare gli studenti alla lettura",
@@ -73,6 +110,25 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/riforma-istituti-tecnici-tecnologie-e-tecniche-di-rappresentazione-grafica-ridotte-a-un-solo-anno-nel-biennio-le-conseguenze-per-la-classe-a037/",
+   "titolo": "Riforma istituti tecnici, Tecnologie e tecniche di rappresentazione grafica ridotte a un solo anno nel biennio. Le conseguenze per la classe A037",
+   "abstract": "È quanto emerso durante la diretta di Orizzonte Scuola del 18 dicembre, dedicata alla riforma degli istituti tecnici, con Patrizia Basilli, rappresentante della Gilda degli Insegnanti. L'articolo Riforma istituti tecnici, Tecnologie e tecniche di rappresentazione grafica ridotte…",
+   "data": "2026-12-25",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "1cdc6032cb60",
+   "raccolto": "2026-12-25",
+   "sezioni": [
+    "riforme",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": true
+  },
+  {
    "url": "https://www.tecnicadellascuola.it/quali-sono-i-sintomi-di-adhd",
    "titolo": "Quali sono i sintomi di Adhd? A volte dietro la svogliatezza c’è una diagnosi: ecco come aiutare i propri alunni",
    "abstract": "Non tutti gli studenti che si distraggono sono svogliati, così come non tutti quelli che faticano a stare fermi sono semplicemente indisciplinati. L’ADHD richiede uno sguardo attento, capace di andare oltre le etichette e comprendere le difficoltà che possono condizionare la…",
@@ -90,6 +146,25 @@
     "personale"
    ],
    "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/premi-societa-geografica-italiana-2026-27-per-scuole-primarie-medie-e-superiori-elaborati-scritti-grafici-e-video-domande-entro-il-31-marzo/",
+   "titolo": "Premi Società Geografica Italiana 2026/27 per scuole primarie, medie e superiori: elaborati scritti, grafici e video. Domande entro il 31 marzo",
+   "abstract": "La Società Geografica Italiana promuove, per l'anno scolastico 2026/2027, un concorso a premi rivolto alle classi delle scuole primarie e secondarie di primo e secondo grado. L'articolo Premi Società Geografica Italiana 2026/27 per scuole primarie, medie e superiori: elaborati…",
+   "data": "2026-12-25",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Studenti"
+   ],
+   "id": "d80245189927",
+   "raccolto": "2026-12-25",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": true
   },
   {
    "url": "https://www.orizzontescuola.it/natale-e-privacy-attenzione-alle-foto-dei-bambini-sui-social-i-consigli-del-garante-per-proteggere-i-minori/",
@@ -131,6 +206,24 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/concorso-infanzia-e-primaria-2027-i-laureandi-in-scienze-della-formazione-primaria-non-possono-partecipare-con-riserva/",
+   "titolo": "Concorso infanzia e primaria 2027, i laureandi in Scienze della formazione primaria non possono partecipare con riserva",
+   "abstract": "A chiarirlo è stata Chiara Cozzetto, rappresentante della segreteria nazionale ANIEF, durante la diretta di Orizzonte Scuola del 16 dicembre, condotta da Andrea Carlino. L'articolo Concorso infanzia e primaria 2027, i laureandi in Scienze della formazione primaria non possono…",
+   "data": "2026-12-25",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Diventare Insegnanti"
+   ],
+   "id": "4e255c671151",
+   "raccolto": "2026-12-25",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.tecnicadellascuola.it/come-si-fa-a-capire-la-valenza-di-un-verbo-il-corso-per-i-docenti-di-italiano-alla-primaria",
    "titolo": "Come si fa a capire la valenza di un verbo? Il corso per i docenti di italiano alla primaria",
    "abstract": "Quanti alunni imparano le regole grammaticali senza riuscire poi ad applicarle? Alla primaria serve un metodo che vada oltre gli esercizi ripetitivi. La grammatica valenziale parte dal verbo e aiuta i bambini a comprendere davvero come si costruisce una frase. Vai al corso Cos’è…",
@@ -147,6 +240,28 @@
    "sezioni": [
     "studenti",
     "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/cala-la-dispersione-scolastica-ma-restano-le-criticita-negli-apprendimenti-e-i-divari-territoriali-e-sociali-il-bilancio-di-fine-anno-del-presidente-invalsi-ricci/",
+   "titolo": "Cala la dispersione scolastica ma restano le criticità negli apprendimenti e i divari territoriali e sociali. Il bilancio di fine anno del presidente INVALSI Ricci",
+   "abstract": "Il contenimento della dispersione scolastica, il crescente utilizzo dei dati da parte delle scuole e il consolidamento delle collaborazioni con il mondo della ricerca rappresentano alcuni dei segnali positivi emersi nel corso del 2026. Restano tuttavia aperte le questioni legate…",
+   "data": "2026-12-25",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "invalsi"
+   ],
+   "id": "fe200e4f6249",
+   "raccolto": "2026-12-25",
+   "sezioni": [
+    "esami",
+    "studenti",
+    "personale",
+    "inclusione"
    ],
    "superiori": false
   },
