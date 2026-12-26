@@ -1,36 +1,36 @@
 {
- "aggiornato": "2026-12-26T18:52:52+00:00",
+ "aggiornato": "2026-12-26T23:40:59+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-26T18:52:52+00:00",
-   "ultimo_ok": "2026-12-26T18:52:52+00:00"
+   "controllato": "2026-12-26T23:40:59+00:00",
+   "ultimo_ok": "2026-12-26T23:40:59+00:00"
   },
   "gu": {
    "esito": "errore",
    "voci": 0,
-   "controllato": "2026-12-26T18:52:52+00:00",
+   "controllato": "2026-12-26T23:40:59+00:00",
    "ultimo_ok": "2026-12-24T12:29:28+00:00",
    "messaggio": "object has no attribute 'title'"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-26T18:52:52+00:00",
-   "ultimo_ok": "2026-12-26T18:52:52+00:00"
+   "controllato": "2026-12-26T23:40:59+00:00",
+   "ultimo_ok": "2026-12-26T23:40:59+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 29,
-   "controllato": "2026-12-26T18:52:52+00:00",
-   "ultimo_ok": "2026-12-26T18:52:52+00:00"
+   "voci": 30,
+   "controllato": "2026-12-26T23:40:59+00:00",
+   "ultimo_ok": "2026-12-26T23:40:59+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-12-26T18:52:52+00:00",
-   "ultimo_ok": "2026-12-26T18:52:52+00:00"
+   "controllato": "2026-12-26T23:40:59+00:00",
+   "ultimo_ok": "2026-12-26T23:40:59+00:00"
   }
  },
  "notizie": [
@@ -146,6 +146,24 @@
    "superiori": true
   },
   {
+   "url": "https://www.orizzontescuola.it/riforma-istituti-tecnici-economici-aumentano-le-ore-di-economia-aziendale-diritto-potrebbe-invece-subire-una-riduzione/",
+   "titolo": "Riforma istituti tecnici economici, aumentano le ore di Economia aziendale. Diritto potrebbe invece subire una riduzione",
+   "abstract": "A fornire le indicazioni è stata Patrizia Basilli, rappresentante della Gilda degli Insegnanti, durante la diretta di Orizzonte Scuola del 18 dicembre dedicata alla riforma degli istituti tecnici. L'articolo Riforma istituti tecnici economici, aumentano le ore di Economia…",
+   "data": "2026-12-26",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "a1f2d7099d87",
+   "raccolto": "2026-12-26",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
    "url": "https://www.tecnicadellascuola.it/obbligo-di-istruzione-gli-adempimenti-delle-scuole-e-delle-famiglie-per-il-2027-2028-comunicazione-annuale-per-listruzione-parentale-entro-il-16-febbraio-2027",
    "titolo": "Obbligo di istruzione, gli adempimenti delle scuole e delle famiglie per il 2027/2028: comunicazione annuale per l’istruzione parentale entro il 16 febbraio 2027",
    "abstract": "Le operazioni di iscrizione rappresentano un momento fondamentale per verificare l’assolvimento dell’obbligo di istruzione e prevenire situazioni di dispersione scolastica. La Nota MIM prot. n. 222952 del 22 dicembre 2026 richiama le responsabilità delle famiglie, dei Dirigenti…",
@@ -250,6 +268,23 @@
    "raccolto": "2026-12-26",
    "sezioni": [
     "esami",
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/la-noia-e-madre-della-creativita-elogio-della-lentezza-nei-primi-sei-anni-di-vita-come-le-neuroscienze-smontano-i-miti-della-genitorialita-moderna/",
+   "titolo": "La noia è madre della creatività: elogio della lentezza nei primi sei anni di vita. Come le neuroscienze smontano i miti della genitorialità moderna",
+   "abstract": "Nell’era delle app \"educative\" per neonati, dei corsi di lingue a tre anni e di un’ansia da prestazione genitoriale sempre più diffusa, la scienza lancia un messaggio in controtendenza: per crescere un bambino equilibrato e intelligente non servono programmi miracolosi né scuole…",
+   "data": "2026-12-26",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori"
+   ],
+   "id": "81dadb6ccd43",
+   "raccolto": "2026-12-26",
+   "sezioni": [
     "studenti"
    ],
    "superiori": false
@@ -428,6 +463,25 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/collaboratori-scolastici-aiutare-gli-alunni-a-portare-lo-zaino-o-a-salire-le-scale-rientra-nelle-mansioni/",
+   "titolo": "Collaboratori scolastici, aiutare gli alunni a portare lo zaino o a salire le scale rientra nelle mansioni",
+   "abstract": "Le attività di accoglienza e sorveglianza degli alunni affidate ai collaboratori scolastici possono comprendere anche interventi di semplice e occasionale aiuto materiale, come l’assistenza nella salita delle scale o nel trasporto dello zaino. L'articolo Collaboratori…",
+   "data": "2026-12-26",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "ATA"
+   ],
+   "id": "b53244969ef9",
+   "raccolto": "2026-12-26",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.orizzontescuola.it/basta-etichette-negli-scrutini-galiano-smonta-il-cliche-della-scuola-e-intelligente-ma-non-si-applica-e-solo-la-formula-piu-pigra-dei-consigli-di-classe/",
    "titolo": "Basta etichette negli scrutini, Galiano smonta il cliché della scuola: “È intelligente ma non si applica è solo la formula più pigra dei consigli di classe”",
    "abstract": "\"È intelligente, ma non si applica\". È la frase più longeva, più trasversale e probabilmente più comoda della scuola. La si ritrova nei verbali degli anni Ottanta, nelle pagelle dei nostri genitori e, puntuale, nei giudizi di fine quadrimestre di quest’anno. L'articolo Basta…",
@@ -474,6 +528,25 @@
    "id": "d95c9e2fe6f8",
    "raccolto": "2026-12-26",
    "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/alunna-bocciata-con-una-sola-insufficienza-in-matematica-e-condotta-abbassata-senza-note-disciplinari-genitori-fanno-ricorso-ma-il-tar-respinge-e-conferma-il-giudizio-dei-docenti/",
+   "titolo": "Alunna bocciata con una sola insufficienza in matematica e condotta abbassata senza note disciplinari, genitori fanno ricorso, ma il TAR conferma il giudizio dei docenti",
+   "abstract": "Una sola insufficienza grave in matematica basta per ripetere l'anno scolastico, anche quando tutte le altre materie risultano sufficienti e la disciplina non caratterizza l'indirizzo di studi. Con la sentenza n. 02463/2026 pubblicata il 14 dicembre scorso, la Quarta Sezione del…",
+   "data": "2026-12-26",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "f80e1ecff843",
+   "raccolto": "2026-12-26",
+   "sezioni": [
+    "riforme",
     "studenti",
     "personale"
    ],
