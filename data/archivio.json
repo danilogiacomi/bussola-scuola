@@ -1,39 +1,78 @@
 {
- "aggiornato": "2026-12-25T19:51:11+00:00",
+ "aggiornato": "2026-12-26T00:00:03+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-25T19:51:11+00:00",
-   "ultimo_ok": "2026-12-25T19:51:11+00:00"
+   "controllato": "2026-12-26T00:00:03+00:00",
+   "ultimo_ok": "2026-12-26T00:00:03+00:00"
   },
   "gu": {
    "esito": "errore",
    "voci": 0,
-   "controllato": "2026-12-25T19:51:11+00:00",
+   "controllato": "2026-12-26T00:00:03+00:00",
    "ultimo_ok": "2026-12-24T12:29:28+00:00",
    "messaggio": "object has no attribute 'title'"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-25T19:51:11+00:00",
-   "ultimo_ok": "2026-12-25T19:51:11+00:00"
+   "controllato": "2026-12-26T00:00:03+00:00",
+   "ultimo_ok": "2026-12-26T00:00:03+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 26,
-   "controllato": "2026-12-25T19:51:11+00:00",
-   "ultimo_ok": "2026-12-25T19:51:11+00:00"
+   "voci": 27,
+   "controllato": "2026-12-26T00:00:03+00:00",
+   "ultimo_ok": "2026-12-26T00:00:03+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 28,
-   "controllato": "2026-12-25T19:51:11+00:00",
-   "ultimo_ok": "2026-12-25T19:51:11+00:00"
+   "controllato": "2026-12-26T00:00:03+00:00",
+   "ultimo_ok": "2026-12-26T00:00:03+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.orizzontescuola.it/non-hai-motivo-di-preoccuparti-devi-impegnarti-di-piu-le-frasi-da-evitare-con-gli-studenti-che-soffrono-di-ansia/",
+   "titolo": "“Non hai motivo di preoccuparti”, “Devi impegnarti di più”: le frasi da evitare con gli studenti che soffrono di ansia",
+   "abstract": "A spiegarlo è stata Elisabetta Rita Pasqualetto, psicologa e psicoterapeuta, esperta di disagio psicologico, adolescenza e relazioni familiari, durante Scuola in ascolto, il format di Orizzonte Scuola condotto da Francesco Bunetto. L'articolo “Non hai motivo di preoccuparti”…",
+   "data": "2026-12-25",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "0e17944e9641",
+   "raccolto": "2026-12-26",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/ai-giovani-non-possiamo-solo-dire-si-valditara-tanti-credono-che-non-esistano-doveri-anche-per-gli-studenti-delle-superiori-5-incontri-gratis-con-lo-psicologo",
+   "titolo": "Ai giovani non possiamo solo dire sì, Valditara: tanti credono che non esistano doveri, anche per gli studenti delle superiori 5 incontri gratis con lo psicologo",
+   "abstract": "In Italia tanti ragazzi sono stati reinseriti nella scuola ma molti si possono ancora recuperare: per farlo c’è bisogno “di una rivoluzione culturale“, perché “scontiamo decenni di politiche che non hanno aiutato i giovani, che hanno fatto credere che ci fossero soltanto diritti…",
+   "data": "2026-12-25",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Studenti e genitori",
+    "Giuseppe Valditara",
+    "Problemi e disagio giovanile",
+    "psicologo a scuola"
+   ],
+   "id": "b4f8c880c3c6",
+   "raccolto": "2026-12-26",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
   {
    "url": "https://www.orizzontescuola.it/il-voto-di-scrutinio-non-e-una-media-aritmetica-il-tar-respinge-il-ricorso-dellalunno-e-nega-il-rimborso-di-oltre-12mila-euro/",
    "titolo": "“Il voto di scrutinio non è una media aritmetica”, il TAR respinge il ricorso dell’alunno e nega il rimborso di oltre 12mila euro",
@@ -41157,24 +41196,6 @@
     "Ministero"
    ],
    "id": "f81bf7507e60",
-   "raccolto": "2026-11-05",
-   "sezioni": [
-    "personale"
-   ],
-   "superiori": false,
-   "abstract_tentato": true
-  },
-  {
-   "url": "https://www.mim.gov.it/web/guest/-/area-e-comparto-funzioni-centrali-sciopero-generale-50",
-   "titolo": "Area e Comparto Funzioni Centrali - Sciopero generale",
-   "abstract": "Area e Comparto Funzioni Centrali - Sciopero generale di tutti i settori pubblici e privati per l'intera giornata del 28 novembre 2025 (prot. n. 56883 del 20 novembre 2025).",
-   "data": "2025-11-20",
-   "fonte": "mim",
-   "tipo": "notizia",
-   "categorie": [
-    "Scuola"
-   ],
-   "id": "dca835c582c3",
    "raccolto": "2026-11-05",
    "sezioni": [
     "personale"
