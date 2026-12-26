@@ -1,39 +1,271 @@
 {
- "aggiornato": "2026-12-26T00:00:03+00:00",
+ "aggiornato": "2026-12-26T11:42:08+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-26T00:00:03+00:00",
-   "ultimo_ok": "2026-12-26T00:00:03+00:00"
+   "controllato": "2026-12-26T11:42:08+00:00",
+   "ultimo_ok": "2026-12-26T11:42:08+00:00"
   },
   "gu": {
    "esito": "errore",
    "voci": 0,
-   "controllato": "2026-12-26T00:00:03+00:00",
+   "controllato": "2026-12-26T11:42:08+00:00",
    "ultimo_ok": "2026-12-24T12:29:28+00:00",
    "messaggio": "object has no attribute 'title'"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-26T00:00:03+00:00",
-   "ultimo_ok": "2026-12-26T00:00:03+00:00"
+   "controllato": "2026-12-26T11:42:08+00:00",
+   "ultimo_ok": "2026-12-26T11:42:08+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 27,
-   "controllato": "2026-12-26T00:00:03+00:00",
-   "ultimo_ok": "2026-12-26T00:00:03+00:00"
+   "voci": 26,
+   "controllato": "2026-12-26T11:42:08+00:00",
+   "ultimo_ok": "2026-12-26T11:42:08+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 28,
-   "controllato": "2026-12-26T00:00:03+00:00",
-   "ultimo_ok": "2026-12-26T00:00:03+00:00"
+   "controllato": "2026-12-26T11:42:08+00:00",
+   "ultimo_ok": "2026-12-26T11:42:08+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.orizzontescuola.it/scusate-lora-ma-manuale-ironico-di-sopravvivenza-tra-vocali-infiniti-e-registro-elettronico-patto-di-non-belligeranza-per-arrivare-vivi-a-giugno/",
+   "titolo": "“Scusate l’ora ma…”, manuale ironico di sopravvivenza tra vocali infiniti e registro elettronico: patto di non belligeranza per arrivare “vivi” a giugno",
+   "abstract": "È successo intorno alla vigilia, mentre qualcuno cercava disperatamente di ricordare dove avesse messo le forbici per il nastro adesivo e qualcun altro discuteva se il panettone artigianale valesse davvero il doppio di quello del supermercato. L'articolo “Scusate l’ora ma…”…",
+   "data": "2026-12-26",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori"
+   ],
+   "id": "3e93c32e3100",
+   "raccolto": "2026-12-26",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/trasferimento-di-iscrizione-e-cambio-di-indirizzo-scolastico-le-procedure-da-seguire-nel-primo-biennio-delle-superiori-il-riorientamento-e-possibile-entro-il-31-gennaio",
+   "titolo": "Trasferimento di iscrizione e cambio di indirizzo scolastico, le procedure da seguire: nel primo biennio delle superiori il riorientamento è possibile entro il 31 gennaio",
+   "abstract": "La scelta della scuola o dell’indirizzo di studi può essere modificata anche dopo il perfezionamento dell’iscrizione, nel rispetto delle condizioni previste dalla normativa e della disponibilità di posti. Con la Nota prot. n. 222952 del 22 dicembre 2026 il Ministero…",
+   "data": "2026-12-26",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Iscrizioni",
+    "iscrizioni 2027/2028",
+    "Trasferimenti"
+   ],
+   "id": "cb0f69af4a42",
+   "raccolto": "2026-12-26",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/obbligo-di-istruzione-gli-adempimenti-delle-scuole-e-delle-famiglie-per-il-2027-2028-comunicazione-annuale-per-listruzione-parentale-entro-il-16-febbraio-2027",
+   "titolo": "Obbligo di istruzione, gli adempimenti delle scuole e delle famiglie per il 2027/2028: comunicazione annuale per l’istruzione parentale entro il 16 febbraio 2027",
+   "abstract": "Le operazioni di iscrizione rappresentano un momento fondamentale per verificare l’assolvimento dell’obbligo di istruzione e prevenire situazioni di dispersione scolastica. La Nota MIM prot. n. 222952 del 22 dicembre 2026 richiama le responsabilità delle famiglie, dei Dirigenti…",
+   "data": "2026-12-26",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Iscrizioni",
+    "iscrizioni 2027/2028",
+    "Istruzione parentale",
+    "Obbligo scolastico"
+   ],
+   "id": "8eea5352f5e9",
+   "raccolto": "2026-12-26",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/novara-sui-compiti-delle-vacanze-le-feste-non-sono-unestensione-della-scuola-basta-litigi-sul-quaderno/",
+   "titolo": "Novara sui compiti delle vacanze: “Le feste non sono un’estensione della scuola, stop ai litigi sul quaderno”",
+   "abstract": "C’è un oggetto che, puntualmente, tra Santo Stefano e Capodanno fa la sua comparsa sui tavoli delle case italiane, rovinando l’atmosfera molto più della discussione su chi debba sparecchiare: è il diario delle vacanze, aperto a metà tra un piattino di mandarini e una fetta di…",
+   "data": "2026-12-26",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori"
+   ],
+   "id": "474b75bf3b5a",
+   "raccolto": "2026-12-26",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/linee-guida-sulle-attivita-negoziali-delle-istituzioni-scolastiche-procedure-negoziate-senza-bando-ed-istruzioni-per-luso-con-43-documenti-da-scaricare/",
+   "titolo": "Linee guida sulle attività negoziali delle istituzioni scolastiche. Procedure negoziate senza bando ed istruzioni per l’uso. Con 43 documenti da scaricare",
+   "abstract": "Come gestire le procedure negoziate senza bando nelle istituzioni scolastiche? Quando utilizzare la RdO semplice o la RdO evoluta sul MePA? Quali atti predisporre e quali limiti devono rispettare le scuole non qualificate come stazioni appaltanti? Quali sono le nuove soglie…",
+   "data": "2026-12-26",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Gestire la scuola"
+   ],
+   "id": "09542b340e35",
+   "raccolto": "2026-12-26",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/iscrizioni-ai-percorsi-iefp-2027-2028-come-conseguire-una-qualifica-o-un-diploma-professionale",
+   "titolo": "Iscrizioni ai percorsi IeFP 2027/2028, come conseguire una qualifica o un diploma professionale",
+   "abstract": "Dopo la conclusione del primo ciclo di istruzione, gli studenti possono assolvere l’obbligo di istruzione anche attraverso la frequenza dei percorsi di istruzione e formazione professionale (IeFP). Le modalità di iscrizione per l’a.s. 2027/2028 sono illustrate nella Nota MIM…",
+   "data": "2026-12-26",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Iscrizioni",
+    "iscrizioni 2027/2028",
+    "Istruzione e formazione professionale (IeFP)"
+   ],
+   "id": "2ac165c0c91f",
+   "raccolto": "2026-12-26",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/docenti-sommersi-dalle-scartoffie-ecco-alcune-strategie-pratiche-per-ridurre-la-burocrazia-e-recuperare-tempo/",
+   "titolo": "Insegnanti sommersi dalle scartoffie: alcune strategie pratiche per ridurre la burocrazia e recuperare tempo",
+   "abstract": "Uno dei fattori che maggiormente incide sul benessere professionale degli insegnanti non è la gestione della classe in sé, bensì l’accumulo costante di adempimenti formali. Verbali dei consigli di classe, griglie di valutazione, piani didattici personalizzati, relazioni finali…",
+   "data": "2026-12-26",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "b5e0b3fb6a64",
+   "raccolto": "2026-12-26",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/galimberti-ai-docenti-la-scuola-istruisce-ma-se-non-educa-le-emozioni-resta-un-deserto-di-nozioni-le-nozioni-sono-su-google-il-vostro-compito-e-accendere-il-desiderio-di-sapere/",
+   "titolo": "Galimberti ai docenti: “La scuola istruisce, ma se non educa alle emozioni resta un deserto di nozioni. Il vostro compito è accendere il desiderio di sapere”",
+   "abstract": "C’è un equivoco di fondo che accompagna da decenni il dibattito sulla scuola: la convinzione che basti aggiornare i programmi (o dovremmo dire le indicazioni nazionali per essere corretti), moltiplicare i dispositivi digitali in aula o aggiungere qualche ora di una nuova materia…",
+   "data": "2026-12-26",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "4136bf246593",
+   "raccolto": "2026-12-26",
+   "sezioni": [
+    "riforme",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/educazione-civica-in-diretta-pace-guerra-e-cittadinanza-e-intelligenza-artificiale-in-classe-rivedi-i-due-incontri-del-2026-27",
+   "titolo": "Educazione civica in diretta, pace, guerra e cittadinanza e intelligenza artificiale in classe: rivedi i due incontri del 2026/27",
+   "abstract": "Prosegue anche in questo anno scolastico l’iniziativa gratuita della Tecnica della Scuola per gli studenti e le scuole superiori. Due anni fa, con DM 183 del 7 settembre 2024, il Ministero dell’Istruzione e del Merito ha pubblicato le nuove Linee Guida per l’insegnamento…",
+   "data": "2026-12-26",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Educazione civica",
+    "Intelligenza artificiale",
+    "Pace"
+   ],
+   "id": "8fc1822dc398",
+   "raccolto": "2026-12-26",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/educare-alla-pace-ai-diritti-umani-e-allo-sviluppo-sostenibile-lunesco-pubblica-tre-guide-perdocenti-studenti-e-societa-civile",
+   "titolo": "Educare alla pace, ai diritti umani e allo sviluppo sostenibile. L’Unesco pubblica tre guide perdocenti, studenti e società civile",
+   "abstract": "Il 20 novembre 2023 i 194 Stati membri dell’UNESCO approvavano, nel corso della 42ª Conferenza generale, la nuova Raccomandazione sull’educazione alla pace, ai diritti umani, alla comprensione internazionale, alla cooperazione, alle libertà fondamentali, alla cittadinanza…",
+   "data": "2026-12-26",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Docenti",
+    "educazione alla pace",
+    "Pace",
+    "Unesco"
+   ],
+   "id": "86a987993853",
+   "raccolto": "2026-12-26",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/difendere-il-tempo-vuoto-perche-una-pausa-vera-aiuta-studenti-e-insegnanti-molto-piu-di-dieci-pagine-di-recupero/",
+   "titolo": "Difendere il “tempo vuoto”, perché una pausa vera aiuta studenti e insegnanti molto più di dieci pagine di recupero",
+   "abstract": "Chi ha mai dovuto attraversare una scuola durante le vacanze di Natale conosce bene quella sensazione quasi surreale. L'articolo Difendere il “tempo vuoto”, perché una pausa vera aiuta studenti e insegnanti molto più di dieci pagine di recupero sembra essere il primo su…",
+   "data": "2026-12-26",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "b737c8d2f2ea",
+   "raccolto": "2026-12-26",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/adhd-la-sicilia-stanzia-oltre-3-milioni-di-euro-fondi-per-assistenza-e-formazione-degli-insegnanti/",
+   "titolo": "ADHD, la Sicilia stanzia oltre 3 milioni di euro: fondi per assistenza e formazione degli insegnanti",
+   "abstract": "La Sicilia stanzia 3,5 milioni di euro a sostegno delle persone con ADHD (Disturbo da deficit di attenzione e iperattività) e delle loro famiglie. L'articolo ADHD, la Sicilia stanzia oltre 3 milioni di euro: fondi per assistenza e formazione degli insegnanti sembra essere il…",
+   "data": "2026-12-26",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "00e47ceff71b",
+   "raccolto": "2026-12-26",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.orizzontescuola.it/non-hai-motivo-di-preoccuparti-devi-impegnarti-di-piu-le-frasi-da-evitare-con-gli-studenti-che-soffrono-di-ansia/",
    "titolo": "“Non hai motivo di preoccuparti”, “Devi impegnarti di più”: le frasi da evitare con gli studenti che soffrono di ansia",
