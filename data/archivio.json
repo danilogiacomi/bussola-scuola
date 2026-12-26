@@ -1,36 +1,36 @@
 {
- "aggiornato": "2026-12-26T11:42:08+00:00",
+ "aggiornato": "2026-12-26T18:52:52+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-26T11:42:08+00:00",
-   "ultimo_ok": "2026-12-26T11:42:08+00:00"
+   "controllato": "2026-12-26T18:52:52+00:00",
+   "ultimo_ok": "2026-12-26T18:52:52+00:00"
   },
   "gu": {
    "esito": "errore",
    "voci": 0,
-   "controllato": "2026-12-26T11:42:08+00:00",
+   "controllato": "2026-12-26T18:52:52+00:00",
    "ultimo_ok": "2026-12-24T12:29:28+00:00",
    "messaggio": "object has no attribute 'title'"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-26T11:42:08+00:00",
-   "ultimo_ok": "2026-12-26T11:42:08+00:00"
+   "controllato": "2026-12-26T18:52:52+00:00",
+   "ultimo_ok": "2026-12-26T18:52:52+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 26,
-   "controllato": "2026-12-26T11:42:08+00:00",
-   "ultimo_ok": "2026-12-26T11:42:08+00:00"
+   "voci": 29,
+   "controllato": "2026-12-26T18:52:52+00:00",
+   "ultimo_ok": "2026-12-26T18:52:52+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
-   "voci": 28,
-   "controllato": "2026-12-26T11:42:08+00:00",
-   "ultimo_ok": "2026-12-26T11:42:08+00:00"
+   "voci": 30,
+   "controllato": "2026-12-26T18:52:52+00:00",
+   "ultimo_ok": "2026-12-26T18:52:52+00:00"
   }
  },
  "notizie": [
@@ -52,6 +52,61 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/nessun-algoritmo-puo-amare-un-libro-al-posto-di-un-professore-recalcati-laula-non-e-un-magazzino-di-nozioni-ma-il-luogo-in-cui-si-accende-il-desiderio-di-sapere/",
+   "titolo": "“Nessun algoritmo può amare un libro al posto di un professore”, Recalcati: “L’aula non è un magazzino di nozioni, ma il luogo in cui si accende il desiderio di sapere”",
+   "abstract": "Fate un esperimento mentale molto semplice: pensate a una materia che alle superiori vi sembrava insopportabile e poi chiedetevi se, a distanza di anni, vi ricordiate ancora il capitolo del manuale che stavate studiando. L'articolo “Nessun algoritmo può amare un libro al posto…",
+   "data": "2026-12-26",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "357915c9bbf1",
+   "raccolto": "2026-12-26",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/welfare-456mila-congedi-parentali-101-e-683-600-permessi-104-11-i-dati-inps/",
+   "titolo": "Welfare, 456mila congedi parentali (+10,1%) e 683.600 permessi 104 (+11%). I dati INPS",
+   "abstract": "Nel 2025 cresce sensibilmente il ricorso al congedo parentale tra i padri (+21,2%), si amplia la platea dei beneficiari del bonus asilo nido (quasi 540mila bambini) e aumentano i lavoratori che usufruiscono dei permessi della legge 104 per assistere familiari con disabilità…",
+   "data": "2026-12-26",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori"
+   ],
+   "id": "124746677071",
+   "raccolto": "2026-12-26",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/violenza-giovanile-cnddu-non-sempre-e-una-richiesta-di-aiuto-serve-responsabilizzare-i-ragazzi-proposta-a-valditara-una-garanzia-nazionale-educativa-dal-2027-28/",
+   "titolo": "Violenza giovanile, CNDDU: “Non sempre è una richiesta di aiuto, serve responsabilizzare i ragazzi”. Proposta a Valditara una garanzia nazionale educativa dal 2027/28",
+   "abstract": "La violenza tra adolescenti non può essere ricondotta esclusivamente al disagio giovanile o alla difficoltà di gestire le emozioni. In alcuni casi, i comportamenti aggressivi rappresentano scelte consapevoli, finalizzate a ottenere riconoscimento sociale, affermare la propria…",
+   "data": "2026-12-26",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori"
+   ],
+   "id": "0a7d0e4bcf77",
+   "raccolto": "2026-12-26",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.tecnicadellascuola.it/trasferimento-di-iscrizione-e-cambio-di-indirizzo-scolastico-le-procedure-da-seguire-nel-primo-biennio-delle-superiori-il-riorientamento-e-possibile-entro-il-31-gennaio",
    "titolo": "Trasferimento di iscrizione e cambio di indirizzo scolastico, le procedure da seguire: nel primo biennio delle superiori il riorientamento è possibile entro il 31 gennaio",
    "abstract": "La scelta della scuola o dell’indirizzo di studi può essere modificata anche dopo il perfezionamento dell’iscrizione, nel rispetto delle condizioni previste dalla normativa e della disponibilità di posti. Con la Nota prot. n. 222952 del 22 dicembre 2026 il Ministero…",
@@ -68,6 +123,25 @@
    "raccolto": "2026-12-26",
    "sezioni": [
     "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/riforma-istituti-tecnici-nascono-i-licei-tecnologici-ma-resta-la-didattica-per-competenze-come-cambiano-i-percorsi-quinquennali-e-quadriennali-42/",
+   "titolo": "Riforma istituti tecnici, nascono i licei tecnologici ma resta la didattica per competenze. Come cambiano i percorsi quinquennali e quadriennali 4+2",
+   "abstract": "Ne ha parlato Patrizia Basilli, rappresentante della Gilda degli Insegnanti, durante la diretta di Orizzonte Scuola del 18 dicembre , dedicata all'esame delle bozze dei decreti ministeriali sulla riforma degli istituti tecnici. L'articolo Riforma istituti tecnici, nascono i…",
+   "data": "2026-12-26",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "f492b0c5fcd1",
+   "raccolto": "2026-12-26",
+   "sezioni": [
+    "riforme",
+    "personale",
+    "innovazione"
    ],
    "superiori": true
   },
@@ -94,6 +168,24 @@
    "superiori": false
   },
   {
+   "url": "https://www.tecnicadellascuola.it/nuove-indicazioni-nazionali-per-i-licei-in-vigore-dal-2027-il-consiglio-di-stato-ha-dato-il-via-libera-valditara-puo-firmare-il-regolamento",
+   "titolo": "Nuove Indicazioni Nazionali per i licei in vigore dal 2027? Il Consiglio di Stato ha dato il via libera, Valditara può firmare il regolamento",
+   "abstract": "Via libera del Consiglio di Stato al regolamento che detta le nuove Indicazioni nazionali per i licei: la decisione è arrivata a fine novembre scorso. Si tratta dei programmi scolastici che dall’anno scolastico 2027/28 entreranno in vigore a partire dalle prime classi. Il…",
+   "data": "2026-12-26",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "nuove indicazioni nazionali secondo ciclo"
+   ],
+   "id": "660e18944b80",
+   "raccolto": "2026-12-26",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": true
+  },
+  {
    "url": "https://www.orizzontescuola.it/novara-sui-compiti-delle-vacanze-le-feste-non-sono-unestensione-della-scuola-basta-litigi-sul-quaderno/",
    "titolo": "Novara sui compiti delle vacanze: “Le feste non sono un’estensione della scuola, stop ai litigi sul quaderno”",
    "abstract": "C’è un oggetto che, puntualmente, tra Santo Stefano e Capodanno fa la sua comparsa sui tavoli delle case italiane, rovinando l’atmosfera molto più della discussione su chi debba sparecchiare: è il diario delle vacanze, aperto a metà tra un piattino di mandarini e una fetta di…",
@@ -104,6 +196,23 @@
     "Genitori"
    ],
    "id": "474b75bf3b5a",
+   "raccolto": "2026-12-26",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/nonni-e-scuola-il-welfare-invisibile-che-sostiene-le-famiglie-uno-su-quattro-aiuta-nei-compiti-ma-cambia-il-ruolo-alluscita-da-classe/",
+   "titolo": "Nonni e scuola, il welfare invisibile che sostiene le famiglie: uno su quattro aiuta nei compiti, ma cambia il ruolo all’uscita da classe",
+   "abstract": "Nel dibattito quotidiano sulla scuola e sulla conciliazione tra tempi di vita e di lavoro, il ruolo dei nonni resta spesso dietro le quinte, eppure rappresenta una delle colonne portanti del welfare familiare. L'articolo Nonni e scuola, il welfare invisibile che sostiene le…",
+   "data": "2026-12-26",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "70f9647a25ef",
    "raccolto": "2026-12-26",
    "sezioni": [
     "studenti"
@@ -124,6 +233,24 @@
    "raccolto": "2026-12-26",
    "sezioni": [
     "riforme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/la-scuola-spezzata-perche-il-divario-tra-nord-e-sud-nasce-davvero-alle-medie-ecco-che-cosa-ci-dicono-i-dati-invalsi/",
+   "titolo": "La scuola spezzata: perché il divario tra Nord e Sud nasce (davvero) alle medie. Ecco che cosa ci dicono i dati INVALSI",
+   "abstract": "La povertà delle famiglie? Non basta. La mancanza del tempo pieno? Non c’entra quasi nulla. Il valzer infinito dei supplenti? Un clamoroso autogol, visto che il divario esplode proprio dove i professori di ruolo sono il 94%. L'articolo La scuola spezzata: perché il divario tra…",
+   "data": "2026-12-26",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti"
+   ],
+   "id": "76878387e682",
+   "raccolto": "2026-12-26",
+   "sezioni": [
+    "esami",
+    "studenti"
    ],
    "superiori": false
   },
@@ -186,6 +313,24 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/elenchi-regionali-docenti-ancora-esclusi-gli-idonei-dello-straordinario-bis-ammessi-quelli-dello-straordinario-2020-quando-saranno-banditi-nuovi-concorsi/",
+   "titolo": "Elenchi regionali docenti, ancora esclusi gli idonei dello straordinario bis. Ammessi quelli dello straordinario 2020. Quando saranno banditi nuovi concorsi?",
+   "abstract": "Il chiarimento è stato fornito da Chiara Cozzetto, rappresentante della segreteria nazionale ANIEF, durante la diretta di Orizzonte Scuola del 16 dicembre, condotta da Andrea Carlino. L'articolo Elenchi regionali docenti, ancora esclusi gli idonei dello straordinario bis…",
+   "data": "2026-12-26",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Diventare Insegnanti"
+   ],
+   "id": "e4d6371c7988",
+   "raccolto": "2026-12-26",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.tecnicadellascuola.it/educazione-civica-in-diretta-pace-guerra-e-cittadinanza-e-intelligenza-artificiale-in-classe-rivedi-i-due-incontri-del-2026-27",
    "titolo": "Educazione civica in diretta, pace, guerra e cittadinanza e intelligenza artificiale in classe: rivedi i due incontri del 2026/27",
    "abstract": "Prosegue anche in questo anno scolastico l’iniziativa gratuita della Tecnica della Scuola per gli studenti e le scuole superiori. Due anni fa, con DM 183 del 7 settembre 2024, il Ministero dell’Istruzione e del Merito ha pubblicato le nuove Linee Guida per l’insegnamento…",
@@ -240,6 +385,93 @@
     "Cronaca"
    ],
    "id": "b737c8d2f2ea",
+   "raccolto": "2026-12-26",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/crepet-una-scuola-che-promuove-tutti-e-un-disastro-tra-chat-di-classe-e-registro-elettronico-gli-adulti-sanno-tutto-prima-dei-figli-ma-non-li-ascoltano-piu/",
+   "titolo": "Crepet: “Una scuola che promuove tutti è un disastro. Tra chat di classe e registro elettronico gli adulti sanno tutto prima dei figli, ma non li ascoltano più”",
+   "abstract": "C’è un suono che, più della campanella delle otto del mattino, scandisce ormai la vita scolastica italiana: la vibrazione di uno smartphone appoggiato sul tavolo di cucina. L'articolo Crepet: “Una scuola che promuove tutti è un disastro. Tra chat di classe e registro elettronico…",
+   "data": "2026-12-26",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "c0a4de393528",
+   "raccolto": "2026-12-26",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/cosa-si-impara-in-una-classe-davvero-inclusiva-la-risposta-di-ianes-piu-empatia-meno-catena-di-montaggio-la-scuola-giusta-non-misura-solo-le-medie-ma-chi-lascia-indietro/",
+   "titolo": "Cosa si impara in una classe davvero inclusiva? La risposta di Ianes: “Più empatia, meno catena di montaggio. La scuola giusta non misura solo le medie, ma chi lascia indietro”",
+   "abstract": "Per molto tempo la scuola si è raccontata una storia rassicurante: avendo abolito le classi differenziali e aperto le porte di ogni aula agli alunni con disabilità, il traguardo dell’inclusione poteva considerarsi raggiunto. È una conquista civile enorme, di cui il nostro Paese…",
+   "data": "2026-12-26",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "694533a5001b",
+   "raccolto": "2026-12-26",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/basta-etichette-negli-scrutini-galiano-smonta-il-cliche-della-scuola-e-intelligente-ma-non-si-applica-e-solo-la-formula-piu-pigra-dei-consigli-di-classe/",
+   "titolo": "Basta etichette negli scrutini, Galiano smonta il cliché della scuola: “È intelligente ma non si applica è solo la formula più pigra dei consigli di classe”",
+   "abstract": "\"È intelligente, ma non si applica\". È la frase più longeva, più trasversale e probabilmente più comoda della scuola. La si ritrova nei verbali degli anni Ottanta, nelle pagelle dei nostri genitori e, puntuale, nei giudizi di fine quadrimestre di quest’anno. L'articolo Basta…",
+   "data": "2026-12-26",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "db1f61a692cc",
+   "raccolto": "2026-12-26",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/bambine-tra-baby-dance-e-trap-la-stoccata-di-carolina-benvenga-ai-genitori-se-poi-ti-chiama-la-maestra-la-colpa-non-e-di-tua-figlia/",
+   "titolo": "Bambine tra baby dance e trap, la stoccata di Carolina Benvenga ai genitori: “Se poi ti chiama la maestra, la colpa non è di tua figlia",
+   "abstract": "Prima la Baby Dance o La Zanzarita, poi, nel giro di un clic dell'algoritmo o di un tocco sullo schermo, le hit di Anna Pepe. È un cortocircuito sempre più frequente nelle case e nelle auto di molte famiglie italiane: bambine sotto gli otto anni che passano con assoluta…",
+   "data": "2026-12-26",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori"
+   ],
+   "id": "5cc1b88d776e",
+   "raccolto": "2026-12-26",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/ansia-durante-le-interrogazioni-aiutare-gli-studenti-ad-autovalutarsi-i-piccoli-accorgimenti-suggeriti-dalla-psicoterapeuta/",
+   "titolo": "Ansia durante le interrogazioni, aiutare gli studenti ad autovalutarsi. I piccoli accorgimenti suggeriti dalla psicoterapeuta",
+   "abstract": "Ne ha parlato Elisabetta Rita Pasqualetto, psicologa e psicoterapeuta, esperta di disagio psicologico, adolescenza e relazioni familiari, durante Scuola in ascolto, il format di Orizzonte Scuola condotto da Francesco Bunetto. L'articolo Ansia durante le interrogazioni, aiutare…",
+   "data": "2026-12-26",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "d95c9e2fe6f8",
    "raccolto": "2026-12-26",
    "sezioni": [
     "studenti",
