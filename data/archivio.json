@@ -1,39 +1,347 @@
 {
- "aggiornato": "2026-12-26T23:40:59+00:00",
+ "aggiornato": "2026-12-27T11:49:10+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-26T23:40:59+00:00",
-   "ultimo_ok": "2026-12-26T23:40:59+00:00"
+   "controllato": "2026-12-27T11:49:10+00:00",
+   "ultimo_ok": "2026-12-27T11:49:10+00:00"
   },
   "gu": {
    "esito": "errore",
    "voci": 0,
-   "controllato": "2026-12-26T23:40:59+00:00",
+   "controllato": "2026-12-27T11:49:10+00:00",
    "ultimo_ok": "2026-12-24T12:29:28+00:00",
    "messaggio": "object has no attribute 'title'"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-26T23:40:59+00:00",
-   "ultimo_ok": "2026-12-26T23:40:59+00:00"
+   "controllato": "2026-12-27T11:49:10+00:00",
+   "ultimo_ok": "2026-12-27T11:49:10+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 30,
-   "controllato": "2026-12-26T23:40:59+00:00",
-   "ultimo_ok": "2026-12-26T23:40:59+00:00"
+   "voci": 28,
+   "controllato": "2026-12-27T11:49:10+00:00",
+   "ultimo_ok": "2026-12-27T11:49:10+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-12-26T23:40:59+00:00",
-   "ultimo_ok": "2026-12-26T23:40:59+00:00"
+   "controllato": "2026-12-27T11:49:10+00:00",
+   "ultimo_ok": "2026-12-27T11:49:10+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.orizzontescuola.it/studenti-iperconnessi-attenzione-a-picco-cosa-dicono-le-neuroscienze-e-cosa-funziona-davvero-a-scuola-4-micro-routine-a-costo-zero-per-riattivare-la-classe-gia-alla-prima-ora/",
+   "titolo": "Studenti iperconnessi, attenzione a picco: cosa dicono le neuroscienze e cosa funziona davvero a scuola. 4 micro-routine a costo zero per riattivare la classe già alla prima ora",
+   "abstract": "Che gli studenti facciano sempre più fatica a seguire una lezione frontale di cinquanta minuti è un’esperienza quotidiana condivisa dai docenti di ogni ordine e grado. L'articolo Studenti iperconnessi, attenzione a picco: cosa dicono le neuroscienze e cosa funziona davvero a…",
+   "data": "2026-12-27",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "7b12a01e0578",
+   "raccolto": "2026-12-27",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/sostegno-nella-scuola-secondaria-nessun-posto-nel-nuovo-concorso-ma-numerose-supplenze-al-30-giugno-il-problema-dellorganico-in-deroga/",
+   "titolo": "Sostegno nella scuola secondaria, nessun posto nel nuovo concorso ma numerose supplenze al 30 giugno. Il problema dell’organico in deroga",
+   "abstract": "La questione è stata affrontata da Chiara Cozzetto, rappresentante della segreteria nazionale ANIEF, durante la diretta di Orizzonte Scuola del 16 dicembre, condotta da Andrea Carlino. L'articolo Sostegno nella scuola secondaria, nessun posto nel nuovo concorso ma numerose…",
+   "data": "2026-12-27",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Diventare Insegnanti"
+   ],
+   "id": "7ea15f861f6c",
+   "raccolto": "2026-12-27",
+   "sezioni": [
+    "riforme",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/scende-la-quota-di-nonni-in-italia-ma-aumentano-i-giovani-che-ne-hanno-uno-cosa-dice-il-report-istat-sul-patto-tra-generazioni/",
+   "titolo": "Scende la quota di nonni in Italia, ma aumentano i giovani che ne hanno uno: cosa dice il report ISTAT sul “patto” tra generazioni",
+   "abstract": "Un Paese più longevo, ma con sempre meno figli: la fotografia scattata dall’Istat sui rapporti tra nonni e nipoti nel 2024 racconta una trasformazione demografica silenziosa che sta ridisegnando la struttura delle famiglie italiane e, di riflesso, anche il contesto sociale in…",
+   "data": "2026-12-27",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Genitori"
+   ],
+   "id": "7830559553d1",
+   "raccolto": "2026-12-27",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/pei-e-verbali-del-glo-la-scuola-deve-garantire-ai-genitori-laccesso-agli-atti",
+   "titolo": "PEI e verbali del GLO, la scuola deve garantire ai genitori l’accesso agli atti",
+   "abstract": "La scuola non può negare ai genitori l’accesso ai PEI e ai verbali delle riunioni del Gruppo di lavoro operativo per l’inclusione (GLO) per il solo fatto che i Piani educativi individualizzati siano già stati sottoscritti dalla famiglia. Lo ha chiarito il TAR Lombardia con la…",
+   "data": "2026-12-27",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Accesso agli atti",
+    "PEI",
+    "Tar"
+   ],
+   "id": "17ad2434a681",
+   "raccolto": "2026-12-27",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/iscrizioni-scolastiche-in-eccedenza-quali-criteri-possono-adottare-le-scuole-vietata-la-precedenza-in-base-allordine-di-arrivo-delle-domande",
+   "titolo": "Iscrizioni scolastiche in eccedenza, quali criteri possono adottare le scuole: vietata la precedenza in base all’ordine di arrivo delle domande",
+   "abstract": "La disponibilità di posti nelle scuole può risultare insufficiente rispetto al numero delle domande di iscrizione ricevute. Anche per l’a.s. 2027/2028 il Ministero dell’Istruzione e del Merito, con la Nota prot. n. 222952 del 22 dicembre 2026, fornisce indicazioni sui criteri di…",
+   "data": "2026-12-27",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Iscrizioni",
+    "iscrizioni 2027/2028"
+   ],
+   "id": "ec886863bdd5",
+   "raccolto": "2026-12-27",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/iscrizioni-scolastiche-degli-alunni-adottati-le-procedure-a-tutela-della-riservatezza-indicazioni-per-la-s-2027-28",
+   "titolo": "Iscrizioni scolastiche degli alunni adottati, le procedure a tutela della riservatezza: indicazioni per l’a.s. 2027/28",
+   "abstract": "La tutela della riservatezza dei minori assume particolare rilievo nelle operazioni di iscrizione scolastica degli alunni che sono stati adottati o che si trovano in fase di preadozione. La Nota prot. n. 222952 del 22 dicembre 2026 conferma anche per l’a.s. 2027/2028 specifiche…",
+   "data": "2026-12-27",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Adozioni",
+    "Iscrizioni",
+    "iscrizioni 2027/2028"
+   ],
+   "id": "dc2607e2e826",
+   "raccolto": "2026-12-27",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/iscrizioni-scolastiche-2027-2028-degli-alunni-con-disabilita-e-dsa-quali-documenti-presentare",
+   "titolo": "Iscrizioni scolastiche 2027/2028 degli alunni con disabilità e DSA: quali documenti presentare?",
+   "abstract": "Per gli alunni e gli studenti con disabilità o disturbi specifici di apprendimento (DSA), la presentazione della domanda di iscrizione deve essere accompagnata dagli adempimenti documentali necessari per garantire l’attivazione delle misure di inclusione scolastica. La Nota…",
+   "data": "2026-12-27",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "disabilità",
+    "DSA",
+    "Iscrizioni",
+    "iscrizioni 2027/2028"
+   ],
+   "id": "69d7a88394c1",
+   "raccolto": "2026-12-27",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/ho-una-laurea-del-vecchio-ordinamento-come-verifico-se-posso-insegnare",
+   "titolo": "Ho una laurea del vecchio ordinamento: come verifico se posso insegnare?",
+   "abstract": "Per accedere all’insegnamento nella scuola pubblica italiana, bisogna possedere titolo di studio specifico per l’ordine o grado di scuola in cui si intende insegnare. In buona sostanza il requisito per accedere all’insegnamento è il titolo di studio e in particolare in alcuni…",
+   "data": "2026-12-27",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Come diventare insegnante",
+    "Laurea vecchio ordinamento"
+   ],
+   "id": "baafc553fb5b",
+   "raccolto": "2026-12-27",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/figlio-piange-e-non-vuole-andare-a-scuola-cosa-devono-fare-i-genitori-davanti-a-malesseri-e-rifiuti-ricorrenti/",
+   "titolo": "Figlio piange e non vuole andare a scuola: cosa devono fare i genitori davanti a malesseri e rifiuti ricorrenti",
+   "abstract": "Il tema è stato affrontato da Elisabetta Rita Pasqualetto, psicologa e psicoterapeuta, esperta di disagio psicologico, adolescenza e relazioni familiari, durante Scuola in ascolto, la rubrica di Orizzonte Scuola condotta da Francesco Bunetto. L'articolo Figlio piange e non vuole…",
+   "data": "2026-12-27",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "59bafc94880d",
+   "raccolto": "2026-12-27",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/concorso-docenti-a023-abilitazione-in-inglese-o-lettere-e-titolo-di-specializzazione-l2-il-chiarimento-di-cozzetto/",
+   "titolo": "Concorso docenti A023, abilitazione in inglese o lettere e titolo di specializzazione L2: il chiarimento di Cozzetto",
+   "abstract": "Sul tema è intervenuta Chiara Cozzetto, rappresentante della segreteria nazionale ANIEF, durante la diretta di Orizzonte Scuola del 16 dicembre, condotta da Andrea Carlino. L'articolo Concorso docenti A023, abilitazione in inglese o lettere e titolo di specializzazione L2: il…",
+   "data": "2026-12-27",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Diventare Insegnanti"
+   ],
+   "id": "6982544098ee",
+   "raccolto": "2026-12-27",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/come-coinvolgere-la-classe-il-carisma-centra-poco-ecco-le-strategie-da-usare",
+   "titolo": "Come coinvolgere la classe? Il carisma c’entra poco: ecco le strategie da usare",
+   "abstract": "Coinvolgere una classe non è una questione di carisma o di talento innato. Eppure ai docenti si chiede continuamente di catturare l’attenzione, stimolare la curiosità e rendere gli studenti protagonisti. Ma con quali strumenti? La buona volontà non basta: servono metodi…",
+   "data": "2026-12-27",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Didattica"
+   ],
+   "id": "56f21a4e5da4",
+   "raccolto": "2026-12-27",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/colloqui-con-i-genitori-e-4040-ore-il-dirigente-non-puo-escludere-i-ricevimenti-generali-ecco-cosa-prevede-larticolo-44-del-ccnl-scuola",
+   "titolo": "Colloqui con i genitori e 40+40 ore: il dirigente non può escludere i ricevimenti generali, ecco cosa prevede l’articolo 44 del CCNL scuola",
+   "abstract": "Un docente, nostro lettore, ci ha scritto per chiedere chiarimenti in merito alla possibilità di escludere i ricevimenti generali dei genitori dal monte ore annuale delle 40+40 ore di attività funzionali all’insegnamento. A disporlo è stato il dirigente scolastico attraverso una…",
+   "data": "2026-12-27",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "attività funzionali",
+    "CCNL scuola"
+   ],
+   "id": "43e7399e3d77",
+   "raccolto": "2026-12-27",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/collaboratori-scolastici-assistenza-agli-alunni-nei-servizi-igienici-pulizia-e-cambio-dei-pannolini-rientrano-nelle-mansioni/",
+   "titolo": "Collaboratori scolastici, assistenza agli alunni nei servizi igienici, pulizia e cambio dei pannolini rientrano nelle mansioni",
+   "abstract": "L’assistenza agli alunni nell’uso dei servizi igienici e nella cura dell’igiene personale rientra tra le competenze dei collaboratori scolastici. Tale attività può comprendere anche la pulizia e il lavaggio degli alunni, nonché il cambio dei pannolini. L'articolo Collaboratori…",
+   "data": "2026-12-27",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "ATA"
+   ],
+   "id": "019b6704fa94",
+   "raccolto": "2026-12-27",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/caro-energia-e-affitti-alle-stelle-rimborso-fino-a-350-euro-in-busta-paga-per-i-fuori-sede-la-richiesta-a-valditara/",
+   "titolo": "Caro energia e affitti alle stelle, rimborso fino a 350 euro in busta paga per i fuori sede: la richiesta a Valditara",
+   "abstract": "Lavorare lontano da casa nella scuola sta diventando sempre più insostenibile sul piano economico. A lanciare un forte campanello d’allarme è il Coordinamento Nazionale Docenti della disciplina dei Diritti Umani, guidato dal presidente, Romano Pesavento, che esprime profonda…",
+   "data": "2026-12-27",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "a975c3a4904c",
+   "raccolto": "2026-12-27",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/bocciatura-dopo-le-prove-di-recupero-esiti-non-comunicati-e-contestazioni-sul-pdp-famiglia-fa-ricorso-al-tar",
+   "titolo": "Bocciatura dopo le prove di recupero, esiti non comunicati e contestazioni sul PDP: famiglia fa ricorso al TAR",
+   "abstract": "La mancata comunicazione degli esiti delle prove di recupero dei debiti formativi e il rispetto delle misure previste dal Piano didattico personalizzato (PDP) sono al centro dell’ordinanza n. 5757 del 21 dicembre 2026 del TAR Lombardia, Sezione Quinta, relativa alla non…",
+   "data": "2026-12-27",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Bocciatura",
+    "Tar"
+   ],
+   "id": "b5294f345339",
+   "raccolto": "2026-12-27",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/accesso-agli-atti-a-scuola-il-tar-da-ragione-ai-genitori-sui-verbali-del-glo-la-famiglia-puo-sempre-chiedere-copia-dei-pei-gia-firmati/",
+   "titolo": "Accesso agli atti a scuola, il TAR dà ragione ai genitori sui verbali del GLO: “La famiglia può sempre chiedere copia dei PEI già firmati”",
+   "abstract": "Il diritto degli studenti e delle famiglie alla trasparenza amministrativa sul percorso di inclusione scolastica prevale sulle resistenze degli istituti, anche nel caso in cui i documenti siano già stati firmati in passato. L'articolo Accesso agli atti a scuola, il TAR dà…",
+   "data": "2026-12-27",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Sentenze"
+   ],
+   "id": "3b9b0e627a68",
+   "raccolto": "2026-12-27",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.orizzontescuola.it/scusate-lora-ma-manuale-ironico-di-sopravvivenza-tra-vocali-infiniti-e-registro-elettronico-patto-di-non-belligeranza-per-arrivare-vivi-a-giugno/",
    "titolo": "“Scusate l’ora ma…”, manuale ironico di sopravvivenza tra vocali infiniti e registro elettronico: patto di non belligeranza per arrivare “vivi” a giugno",
@@ -41718,24 +42026,6 @@
    "raccolto": "2026-11-05",
    "sezioni": [
     "altro"
-   ],
-   "superiori": false,
-   "abstract_tentato": true
-  },
-  {
-   "url": "https://www.mim.gov.it/web/guest/-/comparto-e-area-istruzione-e-ricerca-settore-scuola-azioni-di-sciopero-per-l-intera-giornata-del-28-novembre-2025",
-   "titolo": "Comparto e Area Istruzione e Ricerca - Settore Scuola: azioni di sciopero per l'intera giornata del 28 novembre 2025",
-   "abstract": "",
-   "data": "2025-11-21",
-   "fonte": "mim",
-   "tipo": "notizia",
-   "categorie": [
-    "Ministero"
-   ],
-   "id": "f81bf7507e60",
-   "raccolto": "2026-11-05",
-   "sezioni": [
-    "personale"
    ],
    "superiori": false,
    "abstract_tentato": true
