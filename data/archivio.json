@@ -1,36 +1,36 @@
 {
- "aggiornato": "2026-12-27T11:49:10+00:00",
+ "aggiornato": "2026-12-27T18:52:58+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-27T11:49:10+00:00",
-   "ultimo_ok": "2026-12-27T11:49:10+00:00"
+   "controllato": "2026-12-27T18:52:58+00:00",
+   "ultimo_ok": "2026-12-27T18:52:58+00:00"
   },
   "gu": {
    "esito": "errore",
    "voci": 0,
-   "controllato": "2026-12-27T11:49:10+00:00",
+   "controllato": "2026-12-27T18:52:58+00:00",
    "ultimo_ok": "2026-12-24T12:29:28+00:00",
    "messaggio": "object has no attribute 'title'"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-27T11:49:10+00:00",
-   "ultimo_ok": "2026-12-27T11:49:10+00:00"
+   "controllato": "2026-12-27T18:52:58+00:00",
+   "ultimo_ok": "2026-12-27T18:52:58+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 28,
-   "controllato": "2026-12-27T11:49:10+00:00",
-   "ultimo_ok": "2026-12-27T11:49:10+00:00"
+   "voci": 29,
+   "controllato": "2026-12-27T18:52:58+00:00",
+   "ultimo_ok": "2026-12-27T18:52:58+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-12-27T11:49:10+00:00",
-   "ultimo_ok": "2026-12-27T11:49:10+00:00"
+   "controllato": "2026-12-27T18:52:58+00:00",
+   "ultimo_ok": "2026-12-27T18:52:58+00:00"
   }
  },
  "notizie": [
@@ -88,6 +88,24 @@
     "studenti"
    ],
    "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/riforma-istituti-tecnici-aumentano-le-compresenze-degli-itp-scienze-sperimentali-un-unico-insegnamento-per-fisica-chimica-biologia-e-scienze-della-terra-il-nodo-della-valutazione/",
+   "titolo": "Riforma istituti tecnici, aumentano le compresenze degli ITP. Scienze sperimentali: un unico insegnamento per fisica, chimica, biologia e scienze della Terra. Il nodo della valutazione",
+   "abstract": "A illustrare le novità è stata Patrizia Basilli, rappresentante della Gilda degli Insegnanti, durante la diretta di Orizzonte Scuola del 18 dicembre dedicata alla riforma degli istituti tecnici. L'articolo Riforma istituti tecnici, aumentano le compresenze degli ITP. Scienze…",
+   "data": "2026-12-27",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "85b91782b6c8",
+   "raccolto": "2026-12-27",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": true
   },
   {
    "url": "https://www.tecnicadellascuola.it/pei-e-verbali-del-glo-la-scuola-deve-garantire-ai-genitori-laccesso-agli-atti",
@@ -229,6 +247,25 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/concorso-new-design-2026-27-per-gli-studenti-dei-licei-artistici-architettura-e-design-per-la-generazione-alfa-adesioni-entro-il-15-gennaio/",
+   "titolo": "Concorso New Design 2026/27 per gli studenti dei licei artistici: architettura e design per la Generazione Alfa. Adesioni entro il 15 gennaio",
+   "abstract": "Con nota del 23 dicembre, il Ministero dell'Istruzione e del Merito comunica l'avvio della XV edizione del concorso New Design, rivolto agli studenti del terzo, quarto e quinto anno di tutti gli indirizzi dei licei artistici statali e paritari. L'articolo Concorso New Design…",
+   "data": "2026-12-27",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Studenti"
+   ],
+   "id": "e8cdaa38739f",
+   "raccolto": "2026-12-27",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
    "url": "https://www.tecnicadellascuola.it/come-coinvolgere-la-classe-il-carisma-centra-poco-ecco-le-strategie-da-usare",
    "titolo": "Come coinvolgere la classe? Il carisma c’entra poco: ecco le strategie da usare",
    "abstract": "Coinvolgere una classe non è una questione di carisma o di talento innato. Eppure ai docenti si chiede continuamente di catturare l’attenzione, stimolare la curiosità e rendere gli studenti protagonisti. Ma con quali strumenti? La buona volontà non basta: servono metodi…",
@@ -305,6 +342,25 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/borse-di-studio-inps-its-academy-2026-27-per-i-figli-dei-dipendenti-pubblici-e-pensionati-domande-dal-27-gennaio-i-requisiti/",
+   "titolo": "Borse di studio INPS ITS Academy 2026/27 per i figli dei dipendenti pubblici e pensionati: domande dal 27 gennaio. I requisiti",
+   "abstract": "Bando di concorso INPS per l'assegnazione di borse di studio per la frequenza degli ITS Academy nell'anno accademico 2026/27. L'articolo Borse di studio INPS ITS Academy 2026/27 per i figli dei dipendenti pubblici e pensionati: domande dal 27 gennaio. I requisiti sembra essere…",
+   "data": "2026-12-27",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "8469378d26f7",
+   "raccolto": "2026-12-27",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
    "url": "https://www.tecnicadellascuola.it/bocciatura-dopo-le-prove-di-recupero-esiti-non-comunicati-e-contestazioni-sul-pdp-famiglia-fa-ricorso-al-tar",
    "titolo": "Bocciatura dopo le prove di recupero, esiti non comunicati e contestazioni sul PDP: famiglia fa ricorso al TAR",
    "abstract": "La mancata comunicazione degli esiti delle prove di recupero dei debiti formativi e il rispetto delle misure previste dal Piano didattico personalizzato (PDP) sono al centro dell’ordinanza n. 5757 del 21 dicembre 2026 del TAR Lombardia, Sezione Quinta, relativa alla non…",
@@ -320,6 +376,25 @@
    "raccolto": "2026-12-27",
    "sezioni": [
     "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/anno-di-formazione-e-prova-docenti-2026-27-tornano-in-presenza-i-laboratori-attesa-per-lapertura-della-piattaforma-indire/",
+   "titolo": "Anno di formazione e prova docenti 2026/27, tornano in presenza i laboratori. Attesa per l’apertura della piattaforma INDIRE",
+   "abstract": "Le novità sono state illustrate da Chiara Cozzetto, rappresentante della segreteria nazionale ANIEF, durante la diretta di Orizzonte Scuola del 16 dicembre, condotta da Andrea Carlino. L'articolo Anno di formazione e prova docenti 2026/27, tornano in presenza i laboratori…",
+   "data": "2026-12-27",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Diventare Insegnanti"
+   ],
+   "id": "77e02c0725c9",
+   "raccolto": "2026-12-27",
+   "sezioni": [
+    "riforme",
+    "personale",
+    "innovazione"
    ],
    "superiori": false
   },
