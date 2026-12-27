@@ -1,36 +1,36 @@
 {
- "aggiornato": "2026-12-27T18:52:58+00:00",
+ "aggiornato": "2026-12-27T23:56:10+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-27T18:52:58+00:00",
-   "ultimo_ok": "2026-12-27T18:52:58+00:00"
+   "controllato": "2026-12-27T23:56:10+00:00",
+   "ultimo_ok": "2026-12-27T23:56:10+00:00"
   },
   "gu": {
    "esito": "errore",
    "voci": 0,
-   "controllato": "2026-12-27T18:52:58+00:00",
+   "controllato": "2026-12-27T23:56:10+00:00",
    "ultimo_ok": "2026-12-24T12:29:28+00:00",
    "messaggio": "object has no attribute 'title'"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-27T18:52:58+00:00",
-   "ultimo_ok": "2026-12-27T18:52:58+00:00"
+   "controllato": "2026-12-27T23:56:10+00:00",
+   "ultimo_ok": "2026-12-27T23:56:10+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 29,
-   "controllato": "2026-12-27T18:52:58+00:00",
-   "ultimo_ok": "2026-12-27T18:52:58+00:00"
+   "voci": 30,
+   "controllato": "2026-12-27T23:56:10+00:00",
+   "ultimo_ok": "2026-12-27T23:56:10+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-12-27T18:52:58+00:00",
-   "ultimo_ok": "2026-12-27T18:52:58+00:00"
+   "controllato": "2026-12-27T23:56:10+00:00",
+   "ultimo_ok": "2026-12-27T23:56:10+00:00"
   }
  },
  "notizie": [
@@ -49,6 +49,23 @@
    "sezioni": [
     "studenti",
     "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/spoiler-dallaltare-alla-messa-dei-bambini-babbo-natale-non-esiste-gesu-si-e-scoppia-la-rivolta-dei-genitori-educare-alla-fede-significa-anche-saper-rispettare-i-tempi/",
+   "titolo": "Spoiler dall’altare alla Messa dei bambini: “Babbo Natale non esiste, Gesù sì”. E scoppia la rivolta dei genitori: “Educare alla fede significa anche saper rispettare i tempi”",
+   "abstract": "C’era chi si aspettava una storia sul bue e l’asinello e chi si è ritrovato con il più brusco degli spoiler natalizi, servito direttamente dall’altare alle quattro e mezza del pomeriggio del 24 dicembre. L'articolo Spoiler dall’altare alla Messa dei bambini: “Babbo Natale non…",
+   "data": "2026-12-27",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori"
+   ],
+   "id": "d50af5963c7e",
+   "raccolto": "2026-12-27",
+   "sezioni": [
+    "studenti"
    ],
    "superiori": false
   },
@@ -88,6 +105,24 @@
     "studenti"
    ],
    "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/riforma-istituti-tecnici-tagli-a-italiano-e-matematica-tre-ore-di-italiano-in-quinta-eliminati-i-complementi-di-matematica-le-conseguenze-sulle-cattedre/",
+   "titolo": "Riforma istituti tecnici, tagli a italiano e matematica: tre ore di italiano in quinta, eliminati i Complementi di matematica. Le conseguenze sulle cattedre",
+   "abstract": "Le modifiche sono state illustrate da Patrizia Basilli, rappresentante della Gilda degli Insegnanti, durante la diretta di Orizzonte Scuola del 18 dicembre dedicata alla riforma degli istituti tecnici. L'articolo Riforma istituti tecnici, tagli a italiano e matematica: tre ore…",
+   "data": "2026-12-27",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "0a22643fd293",
+   "raccolto": "2026-12-27",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": true
   },
   {
    "url": "https://www.orizzontescuola.it/riforma-istituti-tecnici-aumentano-le-compresenze-degli-itp-scienze-sperimentali-un-unico-insegnamento-per-fisica-chimica-biologia-e-scienze-della-terra-il-nodo-della-valutazione/",
