@@ -1,39 +1,512 @@
 {
- "aggiornato": "2026-12-27T23:56:10+00:00",
+ "aggiornato": "2026-12-28T14:19:50+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-27T23:56:10+00:00",
-   "ultimo_ok": "2026-12-27T23:56:10+00:00"
+   "controllato": "2026-12-28T14:19:50+00:00",
+   "ultimo_ok": "2026-12-28T14:19:50+00:00"
   },
   "gu": {
    "esito": "errore",
    "voci": 0,
-   "controllato": "2026-12-27T23:56:10+00:00",
+   "controllato": "2026-12-28T14:19:50+00:00",
    "ultimo_ok": "2026-12-24T12:29:28+00:00",
    "messaggio": "object has no attribute 'title'"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-27T23:56:10+00:00",
-   "ultimo_ok": "2026-12-27T23:56:10+00:00"
+   "controllato": "2026-12-28T14:19:50+00:00",
+   "ultimo_ok": "2026-12-28T14:19:50+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-12-27T23:56:10+00:00",
-   "ultimo_ok": "2026-12-27T23:56:10+00:00"
+   "controllato": "2026-12-28T14:19:50+00:00",
+   "ultimo_ok": "2026-12-28T14:19:50+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-12-27T23:56:10+00:00",
-   "ultimo_ok": "2026-12-27T23:56:10+00:00"
+   "controllato": "2026-12-28T14:19:50+00:00",
+   "ultimo_ok": "2026-12-28T14:19:50+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.orizzontescuola.it/pronta-a-morire-sulla-lavagna-alunna-13enne-minacciata-in-terza-media-scatta-la-denuncia-ai-carabinieri-il-padre-dove-sono-i-genitori-delle-bulle/",
+   "titolo": "“Pronta a morire” sulla lavagna, alunna 13enne minacciata in terza media, scatta la denuncia ai Carabinieri. Il padre: “Dove sono i genitori delle bulle?”",
+   "abstract": "Una studentessa di 13 anni, frequentante la terza media in una scuola, in provincia di Ascoli Piceno, ha ricevuto la scritta minacciosa \"Pronta a morire\" sulla lavagna interattiva della propria classe, davanti ai compagni e alla presenza di un’insegnante. L'articolo “Pronta a…",
+   "data": "2026-12-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "c5989743120e",
+   "raccolto": "2026-12-28",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/ascolteremo-studenti-e-docenti-la-linea-di-valditara-nella-lettera-sulla-commissione-per-il-disagio-giovanile-nessun-ragazzo-lasciato-solo-una-delle-grandi-sfide-educativ/",
+   "titolo": "“Ascolteremo studenti e docenti”, la linea di Valditara nella lettera sulla Commissione per il disagio giovanile: “Nessun ragazzo lasciato solo, una delle grandi sfide educative”",
+   "abstract": "Il ministro dell’Istruzione e del Merito, Giuseppe Valditara, ha difeso l’istituzione della Commissione nazionale per il contrasto del disagio giovanile e per la promozione del benessere scolastico con una lettera inviata al Giornale di Brescia, in risposta al dibattito…",
+   "data": "2026-12-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "187bc416e5bc",
+   "raccolto": "2026-12-28",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/violenza-sessuale-a-scuola-condanna-definitiva-2-anni-di-carcere-e-licenziamento-per-un-ex-docente-rapporto-di-fiducia-leso-definitivamente-i-ragazzi-vanno-educati-e-protetti/",
+   "titolo": "Violenza sessuale a scuola, condanna definitiva: 2 anni di carcere e licenziamento per un ex docente: “Rapporto di fiducia leso definitivamente. I ragazzi vanno educati e protetti”",
+   "abstract": "È definitiva la condanna a due anni di reclusione per violenza sessuale nei confronti di una studentessa di 17 anni e resta confermato il licenziamento per un ex docente 53enne di un liceo di Pistoia. L'articolo Violenza sessuale a scuola, condanna definitiva: 2 anni di carcere…",
+   "data": "2026-12-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "bf80f0499f0c",
+   "raccolto": "2026-12-28",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/una-studentessa-compra-i-regali-ai-genitori-occhiuto-celebra-il-reddito-di-merito-in-calabria/",
+   "titolo": "Una studentessa compra i regali ai genitori, Occhiuto celebra il Reddito di merito in Calabria",
+   "abstract": "Una studentessa universitaria calabrese ha acquistato i regali di Natale per i propri genitori utilizzando i fondi ottenuti tramite il Reddito di merito regionale. L'articolo Una studentessa compra i regali ai genitori, Occhiuto celebra il Reddito di merito in Calabria sembra…",
+   "data": "2026-12-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "238db6ebbc15",
+   "raccolto": "2026-12-28",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/sostegno-la-storia-di-davide-11enne-con-paralisi-celebrale-e-felice-di-andare-a-scuola-tuttaltra-cosa-rispetto-allistruzione-domiciliare",
+   "titolo": "Sostegno, la storia di Davide, 11enne con paralisi celebrale: “È felice di andare a scuola, tutt’altra cosa rispetto all’istruzione domiciliare”",
+   "abstract": "Una bella storia di sostegno e inclusione scolastica, proprio sotto le festività natalizie. A raccontarla a la Repubblica è Valentina, mamma di Davide, un ragazzo bolognese di 11 anni, affetto da paralisi celebrale. “Ha avuto un’emorragia cerebrale a nove giorni di vita. Non ha…",
+   "data": "2026-12-28",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Studenti e genitori",
+    "disabilità",
+    "Inclusione scolastica",
+    "Sostegno"
+   ],
+   "id": "f796a3e6f764",
+   "raccolto": "2026-12-28",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/sempre-piu-difficile-organizzare-gite-scolastiche-ecco-i-motivi/",
+   "titolo": "Sempre più difficile organizzare gite scolastiche. Ecco i motivi",
+   "abstract": "Per portare una classe in gita servono docenti accompagnatori, trasporti e hotel a cifre ragionevoli e abbastanza studenti che aderiscano. L'articolo Sempre più difficile organizzare gite scolastiche. Ecco i motivi sembra essere il primo su Orizzonte Scuola Notizie .",
+   "data": "2026-12-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Docenti",
+    "Studenti"
+   ],
+   "id": "074a1c85ec9a",
+   "raccolto": "2026-12-28",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/scuola-del-futuro-quasi-7-studenti-su-10-favorevoli-allintelligenza-artificiale-contro-il-45-dei-docenti/",
+   "titolo": "Scuola del futuro, quasi 7 studenti su 10 favorevoli all’intelligenza artificiale contro il 45% dei docenti",
+   "abstract": "Una generazione che chiede di essere ascoltata e coinvolta nelle decisioni sul proprio futuro, mentre la scuola affronta il calo demografico, le disuguaglianze educative e le trasformazioni introdotte dall'intelligenza artificiale. L'articolo Scuola del futuro, quasi 7 studenti…",
+   "data": "2026-12-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Studenti"
+   ],
+   "id": "186aabc9df29",
+   "raccolto": "2026-12-28",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/riforma-istituti-tecnici-cosa-cambia-per-le-classi-di-concorso-salvaguardia-delle-titolarita-insegnamenti-atipici-distribuzione-delle-ore-e-cattedre-esterne/",
+   "titolo": "Riforma istituti tecnici, cosa cambia per le classi di concorso: salvaguardia delle titolarità, insegnamenti atipici, distribuzione delle ore e cattedre esterne",
+   "abstract": "A fare il punto è stata Patrizia Basilli, rappresentante della Gilda degli Insegnanti, durante la diretta di Orizzonte Scuola del 18 dicembre dedicata alla riforma degli istituti tecnici. L'articolo Riforma istituti tecnici, cosa cambia per le classi di concorso: salvaguardia…",
+   "data": "2026-12-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "fdb945d3ac51",
+   "raccolto": "2026-12-28",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/riforma-istituti-tecnici-agrari-la-classe-di-concorso-a051-recupera-ore-le-prospettive-per-gli-insegnamenti-professionalizzanti/",
+   "titolo": "Riforma istituti tecnici agrari, la classe di concorso A051 recupera ore. Le prospettive per gli insegnamenti professionalizzanti",
+   "abstract": "L'indicazione arriva da Patrizia Basilli, rappresentante della Gilda degli Insegnanti, intervenuta durante la diretta di Orizzonte Scuola del 18 dicembre dedicata alla riforma degli istituti tecnici. L'articolo Riforma istituti tecnici agrari, la classe di concorso A051 recupera…",
+   "data": "2026-12-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "1fea3f0872f7",
+   "raccolto": "2026-12-28",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/religione-cattolica-e-attivita-alternative-quando-effettuare-le-scelte-per-il-2027-2028",
+   "titolo": "Religione cattolica e attività alternative, quando effettuare le scelte per il 2027/2028?",
+   "abstract": "In occasione delle iscrizioni scolastiche per l’a.s. 2027/2028, le famiglie e gli studenti sono chiamati a esercitare la facoltà di avvalersi o meno dell’insegnamento della religione cattolica. La Nota prot. n. 222952 del 22 dicembre 2026 distingue i tempi e le modalità di…",
+   "data": "2026-12-28",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "attività alternative religione",
+    "insegnamento religione cattolica",
+    "Iscrizioni",
+    "iscrizioni 2027/2028"
+   ],
+   "id": "525a66ceb04b",
+   "raccolto": "2026-12-28",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/prove-invalsi-2027-scuola-secondaria-di-ii-grado-fascicolo-d-organizzazione-delle-rilevazioni-cbt-e-modulistica-operativa-per-il-grado-10-e-il-grado-13-con-12-documenti-da-scaricare/",
+   "titolo": "PROVE INVALSI 2027: Scuola secondaria di II grado – Fascicolo D. Organizzazione delle rilevazioni CBT e modulistica operativa per il grado 10 e il grado 13. Con 12 documenti da scaricare",
+   "abstract": "Come organizzare le prove INVALSI 2027 nelle classi seconde e quinte della scuola secondaria di secondo grado? Quali sono le differenze tra le rilevazioni? La partecipazione è obbligatoria per l’ammissione alla maturità? Come gestire la rilevazione DIGCOMP, gli studenti dei…",
+   "data": "2026-12-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Gestire la scuola"
+   ],
+   "id": "3d7dc606fa9d",
+   "raccolto": "2026-12-28",
+   "sezioni": [
+    "esami",
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/oltre-meta-dei-siciliani-senza-diploma-i-dati-istat-fotografano-il-divario-scolastico-e-universitario/",
+   "titolo": "Oltre metà dei siciliani senza diploma, i dati ISTAT fotografano il divario scolastico e universitario",
+   "abstract": "Oltre la metà dei residenti in Sicilia con più di nove anni (52,3%) non possiede un diploma di scuola superiore e la quota dei laureati si ferma al 14,6%, contro il 16,7% della media nazionale. È quanto emerge dal Censimento permanente della popolazione 2025, diffuso dall'Istat…",
+   "data": "2026-12-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Nessuna categoria"
+   ],
+   "id": "494046e54b3c",
+   "raccolto": "2026-12-28",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/molotov-davanti-una-scuola-sotto-natale-due-minorenni-indagati-per-procurato-pericolo-genitori-informati-dei-fatti",
+   "titolo": "Molotov davanti una scuola sotto Natale, due minorenni indagati per procurato pericolo. Genitori informati dei fatti",
+   "abstract": "Nemmeno per le festività i vandali vanno in vacanza. E continuano a prendere di mira le scuole, causando danni agli edifici e agli strumenti didattici utilizzati giorno dopo giorno da studenti e docenti. L’ultimo caso arriva da Capodistria, città italofona della Slovenia, dove…",
+   "data": "2026-12-28",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità"
+   ],
+   "id": "2dc7ac850de2",
+   "raccolto": "2026-12-28",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/minacce-di-morte-sulla-lavagna-contro-una-ragazza-di-tredici-anni-il-caso-in-una-scuola-media-il-papa-chi-tace-e-complice",
+   "titolo": "Minacce di morte sulla lavagna contro una ragazza di tredici anni, il caso in una scuola media. Il papà: “Chi tace è complice”",
+   "abstract": "Una scritta recante “minacce di morte”, in bella vista sulla lavagna. Destinataria, una ragazza di 13 anni, che frequenta una secondaria di primo grado ad Ascoli Piceno, nelle Marche. A riferire i fatti è Il Resto del Carlino, secondo cui la giovane “dopo quanto successo, vive…",
+   "data": "2026-12-28",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Studenti e genitori",
+    "Minacce",
+    "violenza a scuola"
+   ],
+   "id": "9efa5bb7f78e",
+   "raccolto": "2026-12-28",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/lotta-allabbandono-scolastico-nuovo-fondo-da-2-milioni-nella-manovra-2027-biblioteche-teatri-e-impianti-sportivi-a-disposizione-dei-ragazzi/",
+   "titolo": "Lotta all’abbandono scolastico, nuovo fondo da 2 milioni nella Manovra 2027: biblioteche, teatri e impianti sportivi a disposizione dei ragazzi",
+   "abstract": "Arrivano nuove risorse nella Legge di Bilancio 2027 per il contrasto alla dispersione scolastica e all’abbandono precoce dei percorsi di istruzione e formazione. La manovra prevede l’istituzione di un fondo dedicato da 1 milione di euro per il 2027 e 1 milione di euro per il…",
+   "data": "2026-12-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Politica scolastica",
+    "Scuole",
+    "Studenti",
+    "Legge di bilancio"
+   ],
+   "id": "0133a5d4d35b",
+   "raccolto": "2026-12-28",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/istruzione-degli-adulti-2027-2028-chi-puo-iscriversi-ai-percorsi-dei-cpia-e-ai-corsi-di-secondo-livello",
+   "titolo": "Istruzione degli adulti 2027/2028, chi può iscriversi ai percorsi dei CPIA e ai corsi di secondo livello",
+   "abstract": "I percorsi di istruzione degli adulti offrono la possibilità di conseguire titoli di studio, completare l’obbligo di istruzione e acquisire competenze linguistiche anche dopo l’interruzione del percorso scolastico ordinario. La Nota prot. n. 222952 del 22 dicembre 2026richiama…",
+   "data": "2026-12-28",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "cpia",
+    "Iscrizioni",
+    "iscrizioni 2027/2028",
+    "istruzione adulti"
+   ],
+   "id": "47d9fd4a7630",
+   "raccolto": "2026-12-28",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/iscrizioni-studenti-2027-28-basta-un-solo-genitore-per-il-via-libera-ecco-cosa-rischia-chi-non-chiede-il-consenso-per-la-scuola/",
+   "titolo": "Iscrizioni studenti 2027-28, basta un solo genitore per il via libera? Ecco cosa rischia chi non chiede il consenso per la scuola",
+   "abstract": "Per l’anno scolastico 2027/2028 l’iscrizione a scuola richiede il consenso di entrambi i genitori, indipendentemente da chi invii materialmente la domanda online. L'articolo Iscrizioni studenti 2027-28, basta un solo genitore per il via libera? Ecco cosa rischia chi non chiede…",
+   "data": "2026-12-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Studenti",
+    "iscrizioni"
+   ],
+   "id": "cb58977f4d3e",
+   "raccolto": "2026-12-28",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/insulti-minacce-e-scarpe-nel-cestino-oltre-21mila-euro-di-risarcimento-allalunno-bullizzato-ma-il-giudice-taglia-il-20-perche-ha-reagito/",
+   "titolo": "Insulti, minacce e scarpe nel cestino: oltre 21mila euro di risarcimento all’alunno bullizzato, ma il giudice taglia il 20% perché ha reagito",
+   "abstract": "Oltre 21mila euro di risarcimento diretto, più gli interessi e le spese processuali per entrambe le controparti. È questo il conto salatissimo presentato dal Tribunale di Milano al Ministero dopo una pesante vicenda di bullismo a scuola consumata tra i banchi di una seconda…",
+   "data": "2026-12-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Sentenze"
+   ],
+   "id": "6a28b0821e1f",
+   "raccolto": "2026-12-28",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/il-97-degli-studenti-alfabetizzati-a-mare-la-scuola-di-rio-de-janeiro-vince-il-worlds-best-school-prize-2026/",
+   "titolo": "Il 97% degli studenti alfabetizzati a Maré: la scuola di Rio de Janeiro vince il World’s Best School Prize 2026",
+   "abstract": "La scuola primaria pubblica Escola Municipal GET IV Centenario di Rio de Janeiro, situata nel complesso di Maré, ha vinto il premio World’s Best School 2026 nella categoria “Superamento delle avversità”. L'articolo Il 97% degli studenti alfabetizzati a Maré: la scuola di Rio de…",
+   "data": "2026-12-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "8865a833e616",
+   "raccolto": "2026-12-28",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/elezioni-2027-voto-fuori-sede-per-studenti-docenti-e-ata-domanda-entro-il-31-dicembre/",
+   "titolo": "Elezioni 2027, voto fuori sede per studenti, docenti e ATA: domanda entro il 31 dicembre",
+   "abstract": "Scade giovedì 31 dicembre il termine per presentare la domanda di iscrizione nell'elenco degli elettori fuori sede, per gli studenti e i lavoratori, compresi docenti e personale ATA, che già si trovano nelle condizioni previste dalla normativa. L'articolo Elezioni 2027, voto…",
+   "data": "2026-12-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "ATA",
+    "Docenti",
+    "Studenti",
+    "elezioni"
+   ],
+   "id": "1edcd8627a75",
+   "raccolto": "2026-12-28",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/educazione-civica-studenti-e-docenti-a-lezione-di-gestione-delle-risorse-pubbliche-incontri-seminari-e-giornate-formative-protocollo-mim-corte-dei-conti/",
+   "titolo": "Educazione civica, studenti e docenti a lezione di gestione delle risorse pubbliche: incontri, seminari e giornate formative. Protocollo MIM-Corte dei conti",
+   "abstract": "Educare gli studenti alla legalità finanziaria, alla trasparenza e al corretto utilizzo delle risorse pubbliche, attraverso incontri, seminari e attività formative dedicate anche ai docenti. L'articolo Educazione civica, studenti e docenti a lezione di gestione delle risorse…",
+   "data": "2026-12-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Educazione civica"
+   ],
+   "id": "5b681859298a",
+   "raccolto": "2026-12-28",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/e-se-lo-facessero-tutte-le-scuole-da-forli-lesempio-del-doposcuola-con-pulmino-incluso-che-aiuta-genitori-e-studenti/",
+   "titolo": "E se lo facessero tutte le scuole? Da Forlì l’esempio del doposcuola con pulmino incluso che aiuta genitori e studenti",
+   "abstract": "A Forlì è attivo un servizio di doposcuola con trasporto dedicato direttamente dai plessi scolastici alla struttura educativa, una formula che offre una risposta concreta alla conciliazione famiglia-lavoro e che si propone come possibile modello replicabile anche in altre…",
+   "data": "2026-12-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "3c92bc763d71",
+   "raccolto": "2026-12-28",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/calo-delle-nascite-lemilia-romagna-approva-una-legge-per-la-natalita-dai-nidi-alle-scuole-aperte-destate-38-milioni-in-tre-anni",
+   "titolo": "Calo delle nascite, l’Emilia-Romagna approva una legge per la natalità. Dai nidi alle scuole aperte d’estate, 38 milioni in tre anni",
+   "abstract": "Dal 2014 ad oggi l’Italia ha perso circa un milione e mezzo di abitanti. Nel 2025 il numero medio di figli per donna ha raggiunto il minimo storico di 1,14. E anche i primi dati provvisori dell’Istat relativi ai primi sette mesi del 2026 registrano un’ulteriore diminuzione delle…",
+   "data": "2026-12-28",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Studenti e genitori",
+    "denatalità",
+    "Emilia Romagna",
+    "Nidi"
+   ],
+   "id": "668aab37ef8a",
+   "raccolto": "2026-12-28",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/avviso-n-26165-del-28-dicembre-2026",
+   "titolo": "Avviso n. 26165 del 28 dicembre 2026",
+   "abstract": "Interpello per incarico dirigenziale non generale di direzione dell'Ufficio IV - A.T.P. di Terni dell'USR per l'Umbria Scadenza presentazione domande: entro le ore 23:59 del 7 gennaio 2027",
+   "data": "2026-12-28",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "6bc6bcb51bd5",
+   "raccolto": "2026-12-28",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/assunzioni-docenti-2027-da-gps-prima-fascia-domanda-insieme-alle-150-preferenze-si-potranno-scegliere-scuole-comuni-e-distretti-ammessi-anche-gli-elenchi-aggiuntivi/",
+   "titolo": "Assunzioni docenti 2027 da GPS prima fascia, domanda insieme alle 150 preferenze. Si potranno scegliere scuole, comuni e distretti. Ammessi anche gli elenchi aggiuntivi",
+   "abstract": "A illustrare il funzionamento della procedura è stata Chiara Cozzetto, rappresentante della segreteria nazionale ANIEF, durante la diretta di Orizzonte Scuola del 16 dicembre, condotta da Andrea Carlino, dopo l'informativa ministeriale sulla bozza del decreto attuativo…",
+   "data": "2026-12-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Diventare Insegnanti"
+   ],
+   "id": "de0680cbd790",
+   "raccolto": "2026-12-28",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.orizzontescuola.it/studenti-iperconnessi-attenzione-a-picco-cosa-dicono-le-neuroscienze-e-cosa-funziona-davvero-a-scuola-4-micro-routine-a-costo-zero-per-riattivare-la-classe-gia-alla-prima-ora/",
    "titolo": "Studenti iperconnessi, attenzione a picco: cosa dicono le neuroscienze e cosa funziona davvero a scuola. 4 micro-routine a costo zero per riattivare la classe già alla prima ora",
