@@ -1,38 +1,308 @@
 {
- "aggiornato": "2026-12-29T01:06:03+00:00",
+ "aggiornato": "2026-12-29T13:33:06+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-29T01:06:03+00:00",
-   "ultimo_ok": "2026-12-29T01:06:03+00:00"
+   "controllato": "2026-12-29T13:33:06+00:00",
+   "ultimo_ok": "2026-12-29T13:33:06+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-12-29T01:06:03+00:00",
-   "ultimo_ok": "2026-12-29T01:06:03+00:00"
+   "controllato": "2026-12-29T13:33:06+00:00",
+   "ultimo_ok": "2026-12-29T13:33:06+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-29T01:06:03+00:00",
-   "ultimo_ok": "2026-12-29T01:06:03+00:00"
+   "controllato": "2026-12-29T13:33:06+00:00",
+   "ultimo_ok": "2026-12-29T13:33:06+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 30,
-   "controllato": "2026-12-29T01:06:03+00:00",
-   "ultimo_ok": "2026-12-29T01:06:03+00:00"
+   "voci": 26,
+   "controllato": "2026-12-29T13:33:06+00:00",
+   "ultimo_ok": "2026-12-29T13:33:06+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 28,
-   "controllato": "2026-12-29T01:06:03+00:00",
-   "ultimo_ok": "2026-12-29T01:06:03+00:00"
+   "controllato": "2026-12-29T13:33:06+00:00",
+   "ultimo_ok": "2026-12-29T13:33:06+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.tecnicadellascuola.it/presepi-on-the-road-lottava-edizione-della-mostra-nella-scuola-pugliese-le-opere-e-il-messaggio-educativo",
+   "titolo": "“Presepi on the road”, l’ottava edizione della mostra nella scuola pugliese: le opere e il messaggio educativo",
+   "abstract": "Educare non significa soltanto trasmettere nozioni, ma guidare gli studenti a spogliare la realtà dagli orpelli superficiali per riscoprire l’essenza più autentica e fragile dell’essere umani. È questo il cuore del percorso realizzato dalla Scuola Secondaria di I Grado “San…",
+   "data": "2026-12-29",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Natale",
+    "Presepe"
+   ],
+   "id": "ac8bf55ff0b4",
+   "raccolto": "2026-12-29",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/non-e-un-tavolo-sulla-salute-mentale-valditara-chiarisce-il-ruolo-della-nuova-commissione-contro-il-disagio-giovanile-e-risponde-alle-polemiche/",
+   "titolo": "“Non è un tavolo sulla salute mentale”, Valditara chiarisce il ruolo della nuova Commissione contro il disagio giovanile e risponde alle polemiche",
+   "abstract": "Il Ministro dell’Istruzione e del Merito, Giuseppe Valditara, ha istituito con un decreto la Commissione nazionale per il contrasto del disagio giovanile e per la promozione del benessere scolastico, un gruppo di lavoro composto da 18 esperti che opererà a titolo gratuito per…",
+   "data": "2026-12-29",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "0b09c1f38c68",
+   "raccolto": "2026-12-29",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/valditara-il-cellulare-non-deve-essere-usato-in-classe-ma-se-un-alunno-deve-documentare-un-fatto-che-viola-norme-ha-il-diritto-di-farlo",
+   "titolo": "Valditara: “Il cellulare non deve essere usato in classe ma se un alunno deve documentare un fatto che viola norme ha il diritto di farlo”",
+   "abstract": "Il caso dell’audio di una docente contro Meloni ha avuto importanti aggiornamenti negli scorsi giorni: la studentessa che lo ha registrato in classe è stata sospesa per cinque giorni. La ragazza e la sua famiglia hanno ricevuto il supporto del centrodestra a livello locale e…",
+   "data": "2026-12-29",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Giuseppe Valditara"
+   ],
+   "id": "f0b8f3e4cfae",
+   "raccolto": "2026-12-29",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/universal-design-for-learning-se-uno-studente-non-riesce-ad-apprendere-il-problema-e-sempre-suo-principi-fondamenti-scientifici-normativa-e-strategie-operative-per-i-docenti/",
+   "titolo": "Universal Design for Learning: se uno studente non riesce ad apprendere, il problema è sempre suo. Principi, fondamenti scientifici, normativa e strategie operative per i docenti",
+   "abstract": "Una delle più grandi contraddizioni della scuola contemporanea risiede nella distanza che ancora separa il riconoscimento teorico della diversità degli studenti dall’organizzazione concreta delle attività didattiche. Pur nella consapevolezza che ogni persona apprende attraverso…",
+   "data": "2026-12-29",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Didattica",
+    "Metodologie didattiche"
+   ],
+   "id": "57d13db6ba76",
+   "raccolto": "2026-12-29",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/registrare-il-docente-col-cellulare-in-classe-per-valditara-e-un-diritto-se-serve-a-documentare-un-fatto-che-viola-le-norme-diritto-o-violazione-del-divieto/",
+   "titolo": "Registrare il docente in classe: per Valditara è un diritto se viola le norme. Tutela o infrazione al divieto?",
+   "abstract": "Il ministro dell'Istruzione e del Merito, Giuseppe Valditara, è intervenuto sulla vicenda della studentessa pugliese sospesa per aver registrato in aula la lezione di un'insegnante, affermando in un'intervista al quotidiano Libero che gli studenti hanno il diritto di segnalare —…",
+   "data": "2026-12-29",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "50f8eb2e045d",
+   "raccolto": "2026-12-29",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/manovra-2027-verso-il-via-libera-definitivo-ok-del-senato-alla-fiducia-salvi-quasi-7mila-posti-nella-scuola-cosa-e-previsto-su-bonus-famiglie-pensioni-bollo-e-rottamazione/",
+   "titolo": "Manovra 2027, via libera definitivo. Salvi quasi 7mila posti nella scuola: cosa è previsto su bonus famiglie, pensioni, bollo e rottamazione",
+   "abstract": "Via libera definitivo alla manovra 2027. Dopo l'ok della Camera, prima di Natale, è arrivato quello del Senato con 107 sì, 60 voti contrari e nessun astenuto. Prima dell'approvazione definitiva del provvedimento, l'aula di palazzo Madama aveva dato il via libera alla fiducia…",
+   "data": "2026-12-29",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica",
+    "Legge di bilancio"
+   ],
+   "id": "62164745f90f",
+   "raccolto": "2026-12-29",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/libri-digitali-lo-sconto-del-50-slitta-al-2028-2029-sasso-fnv-si-scarica-il-conto-sulle-famiglie-che-anche-lanno-prossimo-continueranno-a-pagare-i-libri-a-prezzo-pieno/",
+   "titolo": "Libri digitali, lo sconto del 50% slitta al 2028/2029. Sasso (FNV): “Si scarica il conto sulle famiglie che anche l’anno prossimo continueranno a pagare i libri a prezzo pieno”",
+   "abstract": "Rossano Sasso non condivide il rinvio dello sconto sui libri digitali. L'articolo Libri digitali, lo sconto del 50% slitta al 2028/2029. Sasso (FNV): “Si scarica il conto sulle famiglie che anche l’anno prossimo continueranno a pagare i libri a prezzo pieno” sembra essere il…",
+   "data": "2026-12-29",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "4d207cae340d",
+   "raccolto": "2026-12-29",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/in-cattedra-oltre-i-70-anni-per-necessita-economica-cnddu-urgente-una-riforma-delle-politiche-di-fine-carriera",
+   "titolo": "In cattedra oltre i 70 anni per necessità economica, Cnddu: “Urgente una riforma delle politiche di fine carriera”",
+   "abstract": "“Forte preoccupazione per le contraddizioni di un sistema previdenziale e occupazionale che rischia di compromettere la sostenibilità della professione docente e la funzionalità delle istituzioni scolastiche”. Il Coordinamento Nazionale Docenti della disciplina dei Diritti Umani…",
+   "data": "2026-12-29",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Carriera docente",
+    "diritti umani",
+    "pensione"
+   ],
+   "id": "59f2395782f7",
+   "raccolto": "2026-12-29",
+   "sezioni": [
+    "riforme",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/genitori-autorevoli-non-amici-dei-figli-la-psicologa-il-bambino-ha-necessita-di-sentirsi-amato-anche-quando-viene-rimproverato/",
+   "titolo": "Genitori autorevoli, non amici dei figli. La psicologa: “Il bambino ha necessità di sentirsi amato anche quando viene rimproverato”",
+   "abstract": "Sostenere i figli nelle difficoltà non significa rinunciare alle regole o assumere il ruolo di amici. Bambini e adolescenti hanno bisogno di figure adulte capaci di offrire riferimenti stabili e, contemporaneamente, sicurezza affettiva. L'articolo Genitori autorevoli, non amici…",
+   "data": "2026-12-29",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "7da86968fcec",
+   "raccolto": "2026-12-29",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/fino-al-31-gennaio-disponibile-la-consultazione-pubblica-sull-impatto-della-normativa-in-materia-di-insegnamento-scolastico-dell-educazione-civica",
+   "titolo": "Fino al 31 gennaio disponibile la consultazione pubblica sull’impatto della normativa in materia di insegnamento scolastico dell’educazione civica",
+   "abstract": "Il Ministero dell’Istruzione e del Merito ha avviato una consultazione pubblica sull’impatto della normativa in materia di insegnamento scolastico dell’educazione civica con l’obiettivo di raccogliere la voce dei cittadini, conoscere gli impatti delle scelte normative…",
+   "data": "2026-12-29",
+   "fonte": "mim",
+   "tipo": "notizia",
+   "categorie": [
+    "Scuola"
+   ],
+   "id": "b364530f1bdc",
+   "raccolto": "2026-12-29",
+   "abstract_tentato": true,
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/dopo-piu-di-50-anni-chiude-lhampshire-college-lateneo-americano-che-ai-voti-preferiva-i-giudizi-scritti-gli-studenti-si-costruivano-da-soli-il-piano-di-studi/",
+   "titolo": "Dopo più di 50 anni chiude l’Hampshire College, l’ateneo americano che ai voti preferiva i giudizi scritti: gli studenti si costruivano da soli il piano di studi",
+   "abstract": "Chiude definitivamente l'Hampshire College, un piccolo ateneo del Massachusetts che al posto dei voti dava giudizi scritti. Erano gli studenti a costruirsi il piano di studi, con l'aiuto dei docenti. L'articolo Dopo più di 50 anni chiude l’Hampshire College, l’ateneo americano…",
+   "data": "2026-12-29",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "1749d32a0460",
+   "raccolto": "2026-12-29",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-ministeriale-n-155-del-31-luglio-2026",
+   "titolo": "Decreto Ministeriale n. 155 del 31 luglio 2026",
+   "abstract": "",
+   "data": "2026-12-29",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "384ef084469d",
+   "raccolto": "2026-12-29",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/carta-valore-per-i-diplomati-niente-isee-o-100-100-ma-manca-ancora-esatta-cifra-dellimporto-cosa-sappiamo-finora/",
+   "titolo": "Carta valore per i diplomati, niente ISEE o 100/100, ma manca ancora esatta cifra dell’importo. Cosa sappiamo finora",
+   "abstract": "La Carta della Cultura Giovani e la Carta del Merito vengono sostituite dalla «Carta valore» (chiamata nel testo normativo «Bonus valore cultura» e nei documenti parlamentari «Carta elettronica Valore»), uno strumento unico introdotto dalla legge di bilancio 2026 (legge 30…",
+   "data": "2026-12-29",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti"
+   ],
+   "id": "fb82ff1bf21a",
+   "raccolto": "2026-12-29",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/audio-docente-contro-meloni-valditara-invita-gli-studenti-a-fare-segnalazioni-ai-dirigenti-no-a-indottrinamenti-a-scuola",
+   "titolo": "Audio docente contro Meloni, Valditara invita gli studenti a fare segnalazioni ai dirigenti: “No a indottrinamenti a scuola”",
+   "abstract": "Il caso dell’audio di una docente contro Meloni ha avuto importanti aggiornamenti negli scorsi giorni: la studentessa che lo ha registrato in classe è stata sospesa per cinque giorni. La ragazza e la sua famiglia hanno ricevuto il supporto del centrodestra a livello locale e…",
+   "data": "2026-12-29",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Giuseppe Valditara"
+   ],
+   "id": "2949106e0839",
+   "raccolto": "2026-12-29",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/alunna-sospesa-dopo-aver-registrato-la-docente-che-criticava-il-governo-valditara-e-un-diritto-segnalare-i-professori-che-fanno-comizi-in-aul-un-diritto-segnalare-i-professori-che-fanno-comizi-in/",
+   "titolo": "Alunna sospesa dopo aver registrato la docente che criticava il Governo, Valditara: “È un diritto segnalare i professori che fanno comizi in aula”",
+   "abstract": "Parte un procedimento disciplinare nei confronti della docente supplente al centro del caso di San Severo, mentre il ministro dell’Istruzione e del Merito, Giuseppe Valditara, invita ufficialmente gli studenti a segnalare chi fa politica in aula. L'articolo Alunna sospesa dopo…",
+   "data": "2026-12-29",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "01207abb0a57",
+   "raccolto": "2026-12-29",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.orizzontescuola.it/sufficienza-in-latino-e-greco-ma-sei-debiti-formativi-alunno-bocciao-fa-ricorso-ma-il-tar-dice-no-per-i-giudici-non-contano-solo-le-materie-dindirizzo/",
    "titolo": "Sufficienza in latino e greco ma ben 6 debiti formativi. Alunno bocciato fa ricorso, ma il TAR dice no: per i giudici non contano solo le materie d’indirizzo",
