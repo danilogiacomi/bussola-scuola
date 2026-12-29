@@ -1,39 +1,377 @@
 {
- "aggiornato": "2026-12-28T14:19:50+00:00",
+ "aggiornato": "2026-12-29T01:06:03+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-28T14:19:50+00:00",
-   "ultimo_ok": "2026-12-28T14:19:50+00:00"
+   "controllato": "2026-12-29T01:06:03+00:00",
+   "ultimo_ok": "2026-12-29T01:06:03+00:00"
   },
   "gu": {
-   "esito": "errore",
+   "esito": "ok",
    "voci": 0,
-   "controllato": "2026-12-28T14:19:50+00:00",
-   "ultimo_ok": "2026-12-24T12:29:28+00:00",
-   "messaggio": "object has no attribute 'title'"
+   "controllato": "2026-12-29T01:06:03+00:00",
+   "ultimo_ok": "2026-12-29T01:06:03+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-28T14:19:50+00:00",
-   "ultimo_ok": "2026-12-28T14:19:50+00:00"
+   "controllato": "2026-12-29T01:06:03+00:00",
+   "ultimo_ok": "2026-12-29T01:06:03+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-12-28T14:19:50+00:00",
-   "ultimo_ok": "2026-12-28T14:19:50+00:00"
+   "controllato": "2026-12-29T01:06:03+00:00",
+   "ultimo_ok": "2026-12-29T01:06:03+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
-   "voci": 30,
-   "controllato": "2026-12-28T14:19:50+00:00",
-   "ultimo_ok": "2026-12-28T14:19:50+00:00"
+   "voci": 28,
+   "controllato": "2026-12-29T01:06:03+00:00",
+   "ultimo_ok": "2026-12-29T01:06:03+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.orizzontescuola.it/sufficienza-in-latino-e-greco-ma-sei-debiti-formativi-alunno-bocciao-fa-ricorso-ma-il-tar-dice-no-per-i-giudici-non-contano-solo-le-materie-dindirizzo/",
+   "titolo": "Sufficienza in latino e greco ma ben 6 debiti formativi. Alunno bocciato fa ricorso, ma il TAR dice no: per i giudici non contano solo le materie d’indirizzo",
+   "abstract": "Un liceo classico non può promuovere uno studente con sei insufficienze nemmeno se le materie di indirizzo risultano sufficienti, perché la legge impone il sei in tutte le discipline e il voto di scrutinio non è la semplice media matematica delle prove. Questo è il principio…",
+   "data": "2026-12-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Sentenze"
+   ],
+   "id": "3ca80198eabd",
+   "raccolto": "2026-12-29",
+   "sezioni": [
+    "altro"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/semestre-filtro-medicina-bassetti-i-risultati-raccontano-un-percorso-che-sta-migliorando/",
+   "titolo": "Semestre filtro Medicina, Bassetti: “I risultati raccontano un percorso che sta migliorando”",
+   "abstract": "Il semestre filtro di Medicina funziona meglio di un anno fa. L'articolo Semestre filtro Medicina, Bassetti: “I risultati raccontano un percorso che sta migliorando” sembra essere il primo su Orizzonte Scuola Notizie .",
+   "data": "2026-12-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti",
+    "Università"
+   ],
+   "id": "efe8d1e33c79",
+   "raccolto": "2026-12-29",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/riforma-istituti-tecnici-grafica-e-comunicazione-come-cambiano-le-discipline-e-le-ore-delle-classi-a010-a065-a061-e-a041/",
+   "titolo": "Riforma istituti tecnici, Grafica e comunicazione: come cambiano le discipline e le ore delle classi A010, A065, A061 e A041",
+   "abstract": "Le indicazioni sono state fornite da Patrizia Basilli, rappresentante della Gilda degli Insegnanti, durante la diretta di Orizzonte Scuola del 18 dicembre dedicata ai nuovi quadri orari degli istituti tecnici. L'articolo Riforma istituti tecnici, Grafica e comunicazione: come…",
+   "data": "2026-12-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "14a841866b0e",
+   "raccolto": "2026-12-29",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/ricostruzione-di-carriera-istanze-online",
+   "titolo": "Ricostruzione di carriera Istanze Online, domanda entro il 31 dicembre: chi può presentarla e come",
+   "abstract": "La ricostruzione di carriera è un procedimento amministrativo che a seguito della riforma introdotta dal decreto 69 del 2023 convertito in legge n° 103 dello stesso anno, ha riscritto la valutazione del servizio pre ruolo per docenti e ATA, introducendo un principio di equità…",
+   "data": "2026-12-28",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Ricostruzione di carriera"
+   ],
+   "id": "2bb8dc032f82",
+   "raccolto": "2026-12-29",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/nidi-e-infanzia-in-valle-daosta-arriva-un-finanziamento-da-767mila-euro",
+   "titolo": "Nidi e infanzia, in Valle d’Aosta arriva un finanziamento da 767mila euro",
+   "abstract": "Più continuità tra asilo nido e scuola dell’infanzia, aiuti alle famiglie ed edifici più sicuri. La Giunta regionale della Valle d’Aosta ha approvato i criteri per programmare gli interventi a favore del sistema integrato zero-sei anni, cioè l’insieme dei servizi di educazione e…",
+   "data": "2026-12-28",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "asili nido",
+    "Infanzia",
+    "Valle d'Aosta"
+   ],
+   "id": "358663fc1c12",
+   "raccolto": "2026-12-29",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/lassistenza-agli-alunni-nei-servizi-igienici-rientra-tra-le-mansioni-dei-collaboratori-scolastici-anief-non-possono-fare-tutto-da-soli",
+   "titolo": "L’assistenza agli alunni nei servizi igienici rientra tra le mansioni dei collaboratori scolastici. Anief: “Non possono fare tutto da soli”",
+   "abstract": "L’assistenza agli alunni nei servizi igienici e nell’igiene personale rientra tra le mansioni dei collaboratori scolastici e può comprendere pulizia, lavaggio e cambio dei pannolini. Lo ribadisce un orientamento applicativo dell’ARAN del novembre 2024. Per ANIEF il diritto degli…",
+   "data": "2026-12-28",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "ATA",
+    "anief",
+    "Collaboratori scolastici"
+   ],
+   "id": "3ad0186d5cad",
+   "raccolto": "2026-12-29",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/laddio-al-16enne-accoltellato-a-milano-la-bara-bianca-portata-dai-compagni-di-scuola",
+   "titolo": "L’addio al 16enne accoltellato a Milano: la bara bianca portata dai compagni di scuola",
+   "abstract": "A Milano l’ultimo saluto al 16enne ucciso con una coltellata la sera dell’8 dicembre si è trasformato in un grande abbraccio. La bara bianca è arrivata alla chiesa di Santa Maria del Rosario portata in spalla dai compagni di scuola, tra la commozione di una chiesa gremita e la…",
+   "data": "2026-12-28",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Milano",
+    "studenti aggrediti"
+   ],
+   "id": "6a09a76fdafc",
+   "raccolto": "2026-12-29",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/iscrizioni-scuola-2027-28-in-trentino-domande-entro-il-16-febbraio-orari-documenti-per-dsa-e-disabilita-e-criteri-per-le-classi-circolare/",
+   "titolo": "Iscrizioni scuola 2027/28 in Trentino, domande dal 19 gennaio al 16 febbraio: orari, documenti per DSA e disabilità e criteri per le classi. CIRCOLARE",
+   "abstract": "Cambia la scadenza per le iscrizioni all'anno scolastico 2027/2028 nella Provincia autonoma di Trento. Le famiglie potranno presentare domanda dalle ore 8:00 del 19 gennaio alle ore 17:00 del 16 febbraio 2027, anziché entro il 15 febbraio, come inizialmente comunicato…",
+   "data": "2026-12-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Scuole",
+    "iscrizioni"
+   ],
+   "id": "b0135b4faedb",
+   "raccolto": "2026-12-29",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/insegna-per-tre-mesi-in-un-liceo-ma-non-riceve-lo-stipendio-impossibile-emetterlo-per-mancanza-di-fondi-il-caso",
+   "titolo": "Insegna per tre mesi in un liceo, ma non riceve lo stipendio: “Impossibile emetterlo per mancanza di fondi”. Il caso",
+   "abstract": "Insegnare per mesi senza ricevere lo stipendio. E senza comprenderne la ragione, cosa che forse è persino peggiore. È il caso di un giovane docente nella scuola superiore di secondo grado, che da dodici settimane non vede retribuita la supplenza che sta effettuando in un liceo…",
+   "data": "2026-12-28",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Docenti",
+    "Regione",
+    "stipendi"
+   ],
+   "id": "3a7047a47e2d",
+   "raccolto": "2026-12-29",
+   "sezioni": [
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/educatori-scolastici-perche-non-possiamo-gestire-la-classe-quando-manca-il-docente/",
+   "titolo": "Educatori scolastici: “Perché non possiamo gestire la classe quando manca il docente?”",
+   "abstract": "\"Non siamo degli scappati di casa, sappiamo gestire i bambini\". Con questo sfogo lucido e diretto, la pagina Instagram Lelucidell’educazione ha riportato al centro dell’attenzione una delle contraddizioni più evidenti della scuola inclusiva italiana: il ruolo — spesso sospeso a…",
+   "data": "2026-12-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "Personale educativo"
+   ],
+   "id": "ce0421a08813",
+   "raccolto": "2026-12-29",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dipartimentale-n-2764-del-25-novembre-2026",
+   "titolo": "Decreto dipartimentale n. 2764 del 25 novembre 2026",
+   "abstract": "",
+   "data": "2026-12-28",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "14d66ebf7e80",
+   "raccolto": "2026-12-29",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/compiti-scritti-dallia-il-timore-si-sgonfia-un-anno-fa-preoccupava-il-22-di-chi-la-usa-oggi-il-16-la-ricerca/",
+   "titolo": "Compiti scritti dall’IA, il timore si sgonfia: un anno fa preoccupava il 22% di chi la usa, oggi il 16%. La ricerca",
+   "abstract": "Che uno studente si faccia scrivere un tema dall'intelligenza artificiale preoccupa meno di prima. Nel 2025 il rischio di imbrogliare nei compiti era indicato dal 22% degli adulti che usano l'IA negli Stati Uniti; quest'anno la quota è scesa al 16%, la più bassa tra gli otto…",
+   "data": "2026-12-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Studenti"
+   ],
+   "id": "0f9ff2349ec1",
+   "raccolto": "2026-12-29",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/bullismo-a-scuola-alunno-di-una-primaria-ottiene-risarcimento-ma-ridotto-del-20-perche-ha-reagito-alle-aggressioni",
+   "titolo": "Bullismo a scuola, alunno di una primaria ottiene risarcimento, ma ridotto del 20% perché ha reagito alle aggressioni",
+   "abstract": "Risarcimento per gli episodi di bullismo subiti a scuola, sì, ma con una riduzione per aver reagito. È la vicenda di uno studente di una scuola primaria dell’hinterland milanese, che secondo Open è stato indennizzato per le violenze di cui è stato oggetto in classe, ma con una…",
+   "data": "2026-12-28",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Studenti e genitori",
+    "aggressioni studenti",
+    "Bullismo"
+   ],
+   "id": "425dbc437475",
+   "raccolto": "2026-12-29",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/assunzioni-da-gps-prima-fascia-contratto-a-tempo-determinato-anno-di-prova-e-lezione-simulata-attenzione-alla-rinuncia-si-rischia-di-perdere-anche-le-supplenze/",
+   "titolo": "Assunzioni da GPS prima fascia, contratto a tempo determinato, anno di prova e lezione simulata. Attenzione alla rinuncia: si rischia di perdere anche le supplenze",
+   "abstract": "Il funzionamento è stato illustrato da Chiara Cozzetto, rappresentante della segreteria nazionale ANIEF, durante la diretta di Orizzonte Scuola del 16 dicembre, condotta da Andrea Carlino. L'articolo Assunzioni da GPS prima fascia, contratto a tempo determinato, anno di prova e…",
+   "data": "2026-12-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Diventare Insegnanti"
+   ],
+   "id": "abb1dfcf394f",
+   "raccolto": "2026-12-29",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/assunzioni-2027-da-gps-i-posti-residui-si-conosceranno-soltanto-ad-agosto-domanda-al-buio-niente-mini-call-veloce-e-possibili-scorrimenti-ripetuti/",
+   "titolo": "Assunzioni 2027 da GPS, i posti residui si conosceranno soltanto ad agosto. Domanda “al buio”, niente mini call veloce e possibili scorrimenti ripetuti",
+   "abstract": "Ne ha parlato Chiara Cozzetto, rappresentante della segreteria nazionale ANIEF, durante la diretta di Orizzonte Scuola del 16 dicembre, condotta da Andrea Carlino, a seguito dell'informativa ministeriale sul nuovo sistema di reclutamento. L'articolo Assunzioni 2027 da GPS, i…",
+   "data": "2026-12-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Diventare Insegnanti"
+   ],
+   "id": "44ad305c7955",
+   "raccolto": "2026-12-29",
+   "sezioni": [
+    "riforme",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/assistenza-igienica-agli-alunni-anief-i-collaboratori-scolastici-non-possono-farsi-carico-di-tutto-senza-organici-formazione-e-riconoscimento-economico/",
+   "titolo": "Assistenza igienica agli alunni, Anief: i collaboratori scolastici non possono farsi carico di tutto senza organici, formazione e riconoscimento economico",
+   "abstract": "L'assistenza agli alunni nell'uso dei servizi igienici e nella cura dell'igiene personale rientra tra le mansioni dei collaboratori scolastici, e può comprendere anche la pulizia, il lavaggio degli alunni e il cambio dei pannolini. L'articolo Assistenza igienica agli alunni…",
+   "data": "2026-12-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Comunicati stampa"
+   ],
+   "id": "895693ef987d",
+   "raccolto": "2026-12-29",
+   "sezioni": [
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/assegni-inps-fino-a-1-000-euro-per-figli-e-orfani-degli-iscritti-alla-gestione-magistrale-domande-entro-il-30-dicembre-alle-ore-12/",
+   "titolo": "Assegni INPS fino a 1.000 euro per figli e orfani degli iscritti alla Gestione magistrale: domande entro il 30 dicembre alle ore 12",
+   "abstract": "Ultimi giorni per partecipare al bando INPS “Assegni di frequenza e contributi formativi 2026”, rivolto a determinate categorie di figli e orfani degli iscritti alla Gestione Assistenza magistrale. L'articolo Assegni INPS fino a 1.000 euro per figli e orfani degli iscritti alla…",
+   "data": "2026-12-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Inps"
+   ],
+   "id": "f356ea7380a3",
+   "raccolto": "2026-12-29",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/asili-nido-e-scuole-dellinfanzia-in-valle-daosta-767mila-euro-per-edifici-piu-sicuri-arredi-e-aiuti-alle-famiglie-i-comuni-possono-fare-domanda-entro-il-22-febbraio-2027/",
+   "titolo": "Asili nido e scuole dell’infanzia, in Valle d’Aosta 767mila euro per edifici più sicuri, arredi e aiuti alle famiglie: i Comuni possono fare domanda entro il 22 febbraio 2027",
+   "abstract": "La Valle d'Aosta ha oltre 767mila euro da destinare ai servizi per i bambini da zero a sei anni. La Giunta regionale ha difatti approvato i criteri per programmare gli interventi del 2026. L'articolo Asili nido e scuole dell’infanzia, in Valle d’Aosta 767mila euro per edifici…",
+   "data": "2026-12-28",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "504685add701",
+   "raccolto": "2026-12-29",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.orizzontescuola.it/pronta-a-morire-sulla-lavagna-alunna-13enne-minacciata-in-terza-media-scatta-la-denuncia-ai-carabinieri-il-padre-dove-sono-i-genitori-delle-bulle/",
    "titolo": "“Pronta a morire” sulla lavagna, alunna 13enne minacciata in terza media, scatta la denuncia ai Carabinieri. Il padre: “Dove sono i genitori delle bulle?”",
@@ -42591,24 +42929,6 @@
    "raccolto": "2026-11-05",
    "sezioni": [
     "personale"
-   ],
-   "superiori": false,
-   "abstract_tentato": true
-  },
-  {
-   "url": "https://www.mim.gov.it/web/guest/-/-corrilibera2025-il-messaggio-del-ministro-valditara",
-   "titolo": "#CorriLibera2025, il messaggio del Ministro Valditara",
-   "abstract": "Il messaggio del Ministro Valditara, sulla pagina YouTube del MIM, in occasione di #CorriLibera2025.",
-   "data": "2025-11-23",
-   "fonte": "mim",
-   "tipo": "notizia",
-   "categorie": [
-    "Scuola"
-   ],
-   "id": "5cbe32f8e7b3",
-   "raccolto": "2026-11-05",
-   "sezioni": [
-    "altro"
    ],
    "superiori": false,
    "abstract_tentato": true
