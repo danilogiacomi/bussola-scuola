@@ -1,35 +1,35 @@
 {
- "aggiornato": "2026-12-30T12:52:00+00:00",
+ "aggiornato": "2026-12-30T20:47:19+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-30T12:52:00+00:00",
-   "ultimo_ok": "2026-12-30T12:52:00+00:00"
+   "controllato": "2026-12-30T20:47:19+00:00",
+   "ultimo_ok": "2026-12-30T20:47:19+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-12-30T12:52:00+00:00",
-   "ultimo_ok": "2026-12-30T12:52:00+00:00"
+   "controllato": "2026-12-30T20:47:19+00:00",
+   "ultimo_ok": "2026-12-30T20:47:19+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-30T12:52:00+00:00",
-   "ultimo_ok": "2026-12-30T12:52:00+00:00"
+   "controllato": "2026-12-30T20:47:19+00:00",
+   "ultimo_ok": "2026-12-30T20:47:19+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
    "voci": 29,
-   "controllato": "2026-12-30T12:52:00+00:00",
-   "ultimo_ok": "2026-12-30T12:52:00+00:00"
+   "controllato": "2026-12-30T20:47:19+00:00",
+   "ultimo_ok": "2026-12-30T20:47:19+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-12-30T12:52:00+00:00",
-   "ultimo_ok": "2026-12-30T12:52:00+00:00"
+   "controllato": "2026-12-30T20:47:19+00:00",
+   "ultimo_ok": "2026-12-30T20:47:19+00:00"
   }
  },
  "notizie": [
@@ -53,6 +53,24 @@
     "personale"
    ],
    "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/sanzioni-per-chi-fa-comizi-la-risposta-di-valditara-alla-gilda-studenti-liberi-di-segnalare-al-preside-che-tradisce-il-ruolo-di-educatore/",
+   "titolo": "“Sanzioni per chi fa comizi”, la risposta di Valditara alla Gilda: “Studenti liberi di segnalare al preside chi tradisce il ruolo di educatore”",
+   "abstract": "Il Ministro dell’Istruzione e del Merito, Giuseppe Valditara, ha risposto all’appello del coordinatore della Gilda degli Insegnanti, Carlo Castellana, ribadendo il diritto degli studenti a segnalare al dirigente scolastico eventuali comportamenti di propaganda politica in classe…",
+   "data": "2026-12-30",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "4dc59d52287e",
+   "raccolto": "2026-12-30",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
   },
   {
    "url": "https://www.orizzontescuola.it/valditara-ce-bisogno-di-una-scuola-che-sappia-motivare-che-sappia-creare-entusiasmo-il-ministro-parla-di-talenti-ed-empatia/",
@@ -130,6 +148,23 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/studenti-e-futuro-enrico-galiano-vi-auguro-un-anno-di-idee-poco-chiare-il-messaggio-a-chi-non-sa-ancora-che-cosa-fare-da-grande/",
+   "titolo": "Studenti e futuro, Enrico Galiano: “Vi auguro un anno di idee poco chiare”. Il messaggio a chi non sa ancora che cosa fare da grande",
+   "abstract": "Tra i messaggi per il nuovo anno, quello di Enrico Galiano agli studenti va nel verso opposto a tutti gli altri: “Vi auguro di non sapere che strada prendere. Vi auguro di non avere idea di chi volete diventare”. L'articolo Studenti e futuro, Enrico Galiano: “Vi auguro un anno…",
+   "data": "2026-12-30",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti"
+   ],
+   "id": "cecbf3b46656",
+   "raccolto": "2026-12-30",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.orizzontescuola.it/social-laustralia-li-vieta-sotto-i-16-anni-ma-i-ragazzi-sono-ancora-li-per-nove-intervistati-su-dieci-non-e-cambiato-niente-lo-studio/",
    "titolo": "Social, l’Australia li vieta sotto i 16 anni ma i ragazzi sono ancora lì: per 9 intervistati su 10 non è cambiato niente. Lo studio",
    "abstract": "Instagram, TikTok, Snapchat: in Australia, sotto i 16 anni, non si potrebbe più. Eppure, quando un gruppo di ricerca è andato a chiedere ai ragazzi che cosa fosse cambiato nel loro uso dei social, il 91% ha risposto: niente. L'articolo Social, l’Australia li vieta sotto i 16…",
@@ -144,6 +179,31 @@
    "raccolto": "2026-12-30",
    "sezioni": [
     "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/quale-scuola-nel-2027-concorsi-assunzioni-contratto-pensioni-nuove-indicazioni-nazionali-tante-novita-in-arrivo-video",
+   "titolo": "Quale scuola nel 2027? Concorsi, assunzioni, contratto, pensioni, Nuove Indicazioni Nazionali: tante novità in arrivo – VIDEO",
+   "abstract": "Il 2026 va in archivio, pronto a lasciare spazio al nuovo anno. Il 2027 sta per iniziare e come sempre, sono tanti i temi legati alla scuola. Il vecchio anno lascerà in eredità alcune novità in arrivo dal Decreto scuola (ad esempio il tetto del 30% degli alunni stranieri in…",
+   "data": "2026-12-30",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Concorsi scuola",
+    "contratto scuola",
+    "Immissioni in ruolo",
+    "nuove indicazioni nazionali secondo ciclo",
+    "pensioni scuola"
+   ],
+   "id": "da422a4698a1",
+   "raccolto": "2026-12-30",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale",
+    "inclusione"
    ],
    "superiori": false
   },
@@ -272,6 +332,23 @@
    "superiori": true
   },
   {
+   "url": "https://www.orizzontescuola.it/istituti-tecnici-e-professionali-quali-competenze-serviranno-alle-imprese-del-futuro-dalla-robotica-alla-transizione-energetica-dallagricoltura-alla-logistica/",
+   "titolo": "Istituti tecnici e professionali, quali competenze serviranno alle imprese del futuro: dalla robotica alla transizione energetica, dall’agricoltura alla logistica",
+   "abstract": "Il Future of Jobs Report 2027 del World Economic Forum offre una panoramica delle prospettive professionali e delle competenze maggiormente richieste nei diversi settori economici. L'articolo Istituti tecnici e professionali, quali competenze serviranno alle imprese del futuro…",
+   "data": "2026-12-30",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "9b540ef25779",
+   "raccolto": "2026-12-30",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": true
+  },
+  {
    "url": "https://www.tecnicadellascuola.it/iscrizioni-scuola-2027-2028-anche-senza-codice-fiscale-e-possibile-iscrivere-i-figli-ecco-cosa-prevede-il-mim",
    "titolo": "Iscrizioni scuola 2027/2028, anche senza codice fiscale è possibile iscrivere i figli: ecco cosa prevede il MIM",
    "abstract": "Anche i genitori stranieri privi di codice fiscale e le famiglie con figli appena arrivati in Italia possono procedere con l’iscrizione scolastica. In alcuni casi, però, è necessario rivolgersi direttamente alla scuola, mentre per i minori in affidamento pre-adottivo sono…",
@@ -288,6 +365,67 @@
    "sezioni": [
     "studenti",
     "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/i-docenti-non-possono-fare-politica-in-classe-vale-anche-per-valditara-quando-entra-nelle-scuole-laltola-di-corlazzoli-sul-fatto-quotidiano",
+   "titolo": "I docenti non possono fare politica in classe, vale anche per Valditara quando entra nelle scuole. L’altolà di Corlazzoli sul Fatto Quotidiano",
+   "abstract": "Se gli studenti devono denunciare episodi di indottrinamento da parte dei propri insegnanti, gli stessi dovrebbero denunciare anche i ministri che entrano nelle scuole con le spillette di partito facendo propaganda. È questa la provocazione di Alex Corlazzoli, insegnante e firma…",
+   "data": "2026-12-30",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "alex corlazzoli",
+    "audio docente",
+    "Giuseppe Valditara",
+    "Politica"
+   ],
+   "id": "50a7620031ce",
+   "raccolto": "2026-12-30",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/figlio-investe-anziana-in-bici-non-bastano-i-bei-voti-a-scuola-pagano-i-genitori-non-basta-dimostrare-che-e-un-bravo-ragazzo-risarcimento-di-oltre-15mila-euro/",
+   "titolo": "Figlio investe anziana in bici, i bei voti non salvano i genitori: oltre 15mila euro di risarcimento. I giudici: “Educazione inadeguata, non basta sia un bravo ragazzo”",
+   "abstract": "Una distrazione fatale in sella alla bicicletta, una donna anziana travolta in pieno pomeriggio e una frattura al gomito che finisce dritta sul tavolo di un giudice. Quella avvenuta il 30 settembre 2023 in una piazza ciclopedonale del Milanese è una vicenda capace di interrogare…",
+   "data": "2026-12-30",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Sentenze"
+   ],
+   "id": "121a92106194",
+   "raccolto": "2026-12-30",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/educazione-ambientale-non-basta-parlarne-in-aula-la-gita-alla-casa-delle-farfalle-a-viagrande-un-luogo-magico-per-alunni-e-docenti",
+   "titolo": "Educazione ambientale, non basta parlarne in aula: la gita alla Casa delle Farfalle a Viagrande, un luogo magico per alunni e docenti",
+   "abstract": "Avvicinare gli studenti alla biodiversità significa aiutarli a comprendere quanto sia prezioso e delicato l’equilibrio della natura. Ma per trasmettere davvero il rispetto per l’ambiente non basta parlarne sui libri: occorre dare ai ragazzi la possibilità di osservare da vicino…",
+   "data": "2026-12-30",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "La Tecnica consiglia",
+    "Gite scolastiche",
+    "Sicilia"
+   ],
+   "id": "b745dbf8611c",
+   "raccolto": "2026-12-30",
+   "sezioni": [
+    "studenti",
+    "personale"
    ],
    "superiori": false
   },
@@ -397,6 +535,82 @@
    "abstract_tentato": true,
    "sezioni": [
     "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/caregiver-familiari-ecco-cosa-prevede-la-nuova-legge-tutti-gli-esempi-pratici-come-funziona-davvero-per-congedi-orari-e-part-time/",
+   "titolo": "Caregiver familiari, cosa prevede la nuova legge. Tutti gli esempi pratici: come funziona per congedi, orari e part-time",
+   "abstract": "È entrata in vigore la legge 29 dicembre 2026, n. 239 (pubblicata nella Gazzetta Ufficiale n. 301 del 29 dicembre), che introduce una disciplina organica per il riconoscimento e la tutela dei caregiver familiari. L'articolo Caregiver familiari, cosa prevede la nuova legge. Tutti…",
+   "data": "2026-12-30",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "ATA",
+    "Cronaca",
+    "Docenti",
+    "Genitori",
+    "invalidità"
+   ],
+   "id": "c566fccbe150",
+   "raccolto": "2026-12-30",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/buffon-diploma-comprato",
+   "titolo": "Buffon torna a scuola dopo il diploma comprato: “Sto studiando fino a sette ore al giorno, la notte penso a Rosso Malpelo”",
+   "abstract": "Il portiere campione del mondo del 2006 Gianluigi Buffon, 48 anni, ha rilasciato un’intervista a Will Media nel podcast “Mezzo Pieno“, in cui ha parlato del suo grande rammarico, quello di aver comprato un diploma di maturità falso, annunciando di aver ripreso gli studi. Buffon…",
+   "data": "2026-12-30",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Calcio",
+    "Diplomi falsi"
+   ],
+   "id": "1a559d0afc65",
+   "raccolto": "2026-12-30",
+   "sezioni": [
+    "esami"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/avviso-n-24463-del-30-dicembre-2026",
+   "titolo": "Avviso n. 24463 del 30 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-30",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "b592acf9e1b8",
+   "raccolto": "2026-12-30",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/assegno-unico-figli-a-carico-ecco-il-calendario-inps-dei-pagamenti-tutte-le-date-da-gennaio-a-dicembre/",
+   "titolo": "Assegno unico figli a carico, ecco il calendario INPS dei pagamenti 2027: tutte le date da gennaio a dicembre",
+   "abstract": "Con il messaggio 30 dicembre 2026, n. 4388, l'INPS comunica il calendario dei pagamenti dell'Assegno unico e universale (AUU) per il 2027, indicando le finestre temporali nelle quali saranno accreditate le somme spettanti alle famiglie con figli a carico. L'articolo Assegno…",
+   "data": "2026-12-30",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Assegno unico figli a carico",
+    "Inps"
+   ],
+   "id": "ea417ee232cf",
+   "raccolto": "2026-12-30",
+   "sezioni": [
+    "studenti"
    ],
    "superiori": false
   },
