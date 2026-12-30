@@ -1,38 +1,441 @@
 {
- "aggiornato": "2026-12-29T21:13:38+00:00",
+ "aggiornato": "2026-12-30T12:52:00+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-29T21:13:38+00:00",
-   "ultimo_ok": "2026-12-29T21:13:38+00:00"
+   "controllato": "2026-12-30T12:52:00+00:00",
+   "ultimo_ok": "2026-12-30T12:52:00+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-12-29T21:13:38+00:00",
-   "ultimo_ok": "2026-12-29T21:13:38+00:00"
+   "controllato": "2026-12-30T12:52:00+00:00",
+   "ultimo_ok": "2026-12-30T12:52:00+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-29T21:13:38+00:00",
-   "ultimo_ok": "2026-12-29T21:13:38+00:00"
+   "controllato": "2026-12-30T12:52:00+00:00",
+   "ultimo_ok": "2026-12-30T12:52:00+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 26,
-   "controllato": "2026-12-29T21:13:38+00:00",
-   "ultimo_ok": "2026-12-29T21:13:38+00:00"
+   "voci": 29,
+   "controllato": "2026-12-30T12:52:00+00:00",
+   "ultimo_ok": "2026-12-30T12:52:00+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-12-29T21:13:38+00:00",
-   "ultimo_ok": "2026-12-29T21:13:38+00:00"
+   "controllato": "2026-12-30T12:52:00+00:00",
+   "ultimo_ok": "2026-12-30T12:52:00+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.orizzontescuola.it/verifica-se-le-idee-che-hai-in-testa-stanno-in-piedi-perche-secondo-galimberti-la-filosofia-va-introdotta-in-tutti-gli-ordini-di-scuola/",
+   "titolo": "“Verifica se le idee che hai in testa stanno in piedi”: perché secondo Galimberti la filosofia va introdotta in tutti gli ordini di scuola",
+   "abstract": "Con la riforma degli istituti tecnici spesso ci si interroga, tra le altre cose, sul perché della denominazione di tutte le scuole superiori a licei dal momento che non hanno alcune caratteristiche proprie degli studi liceali, tra cui in primis la filosofia: in questo contesto…",
+   "data": "2026-12-30",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "4a3396e4deb0",
+   "raccolto": "2026-12-30",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/valditara-ce-bisogno-di-una-scuola-che-sappia-motivare-che-sappia-creare-entusiasmo-il-ministro-parla-di-talenti-ed-empatia/",
+   "titolo": "Valditara: “C’è bisogno di una scuola che sappia motivare, che sappia creare entusiasmo”. Il ministro parla di talenti ed empatia",
+   "abstract": "“La gran parte dei ragazzi ha il sorriso, ha voglia di costruirsi un grande futuro”: è da qui che vuole partire Giuseppe Valditara, ministro dell'Istruzione e del Merito, in un video pubblicato sui suoi social. L'articolo Valditara: “C’è bisogno di una scuola che sappia…",
+   "data": "2026-12-30",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Studenti"
+   ],
+   "id": "49ff99e246f6",
+   "raccolto": "2026-12-30",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/valditara-crediamo-nei-giovani-nei-loro-talenti-e-nei-loro-sogni",
+   "titolo": "Valditara: “Crediamo nei giovani, nei loro talenti e nei loro sogni”",
+   "abstract": "“Crediamo nei nostri giovani, nei loro talenti, nei loro sogni”. È il messaggio che il ministro dell’Istruzione e del Merito, Giuseppe Valditara, ha affidato ai social con un video che celebra le nuove generazioni, assicurando l’impegno per una scuola capace di “entusiasmarli e…",
+   "data": "2026-12-30",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Giovani",
+    "Giuseppe Valditara"
+   ],
+   "id": "eb6ce7268781",
+   "raccolto": "2026-12-30",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/valditara-a-orizzonte-scuola-nel-2027-assumeremo-almeno-37mila-docenti-e-12-13mila-ata-aumenti-stipendiali-intelligenza-artificiale-e-supporto-psicologico-agli-studenti-le-sfide-del-202/",
+   "titolo": "Valditara a Orizzonte Scuola: “Nel 2027 assumeremo almeno 37mila docenti e 12-13mila ATA”. Aumenti stipendiali, intelligenza artificiale e supporto psicologico agli studenti: le sfide del 2027. INTERVISTA",
+   "abstract": "Il ministro dell’Istruzione e del Merito, Giuseppe Valditara, ospite della rubrica “I protagonisti” di Orizzonte Scuola, intervistato da Francesco Bunetto, traccia un bilancio delle politiche scolastiche del 2026 e illustra le prospettive per il nuovo anno. Dall’intelligenza…",
+   "data": "2026-12-30",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "62cbca3edd34",
+   "raccolto": "2026-12-30",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/studenti-registrano-i-docenti-in-classe-e-bufera-valditara-legittima-le-segnalazioni-ma-sui-social-scoppia-la-rivolta-sul-clima-di-controllo/",
+   "titolo": "Studenti registrano i docenti in classe, è bufera: Valditara “legittima” le segnalazioni, ma sui social scoppia la rivolta sul “clima di controllo”",
+   "abstract": "Tutto è iniziato con uno smartphone acceso di nascosto tra i banchi e la voce di un’insegnante che critica il governo Meloni. Da quel video, registrato da una studentessa durante una lezione e finito al centro del dibattito nazionale, è esploso uno scontro politico e culturale…",
+   "data": "2026-12-30",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "aa0c6f66363b",
+   "raccolto": "2026-12-30",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/social-laustralia-li-vieta-sotto-i-16-anni-ma-i-ragazzi-sono-ancora-li-per-nove-intervistati-su-dieci-non-e-cambiato-niente-lo-studio/",
+   "titolo": "Social, l’Australia li vieta sotto i 16 anni ma i ragazzi sono ancora lì: per 9 intervistati su 10 non è cambiato niente. Lo studio",
+   "abstract": "Instagram, TikTok, Snapchat: in Australia, sotto i 16 anni, non si potrebbe più. Eppure, quando un gruppo di ricerca è andato a chiedere ai ragazzi che cosa fosse cambiato nel loro uso dei social, il 91% ha risposto: niente. L'articolo Social, l’Australia li vieta sotto i 16…",
+   "data": "2026-12-30",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Studenti"
+   ],
+   "id": "0e6593f6c53c",
+   "raccolto": "2026-12-30",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/prove-invalsi-2027-venti-casi-concreti-criticita-procedurali-e-soluzioni-operative-con-20-documenti-da-scaricare/",
+   "titolo": "Prove INVALSI 2027: Venti casi concreti, criticità procedurali e soluzioni operative. Con 20 documenti da scaricare",
+   "abstract": "Come gestire le anomalie durante le prove INVALSI 2027? Cosa fare in caso di errori nelle anagrafiche, assenza dei somministratori, problemi tecnici o rifiuto delle famiglie? Quali misure adottare per gli alunni con disabilità, DSA e altri BES? Come verificare la partecipazione…",
+   "data": "2026-12-30",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Gestire la scuola"
+   ],
+   "id": "b25d9fd95b0d",
+   "raccolto": "2026-12-30",
+   "sezioni": [
+    "esami",
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/prof-registrata-in-classe-manzi-pd-valditara-smetta-di-alimentare-clima-di-sospetto-distrugge-la-fiducia-tra-ragazzi-e-docenti",
+   "titolo": "Prof. registrata in classe, Manzi (PD): “Valditara smetta di alimentare clima di sospetto, distrugge la fiducia tra ragazzi e docenti”",
+   "abstract": "“Il ministro Valditara invita gli studenti a denunciare i propri insegnanti e la chiama libertà. È l’esatto contrario: è la scuola in cui il docente è un sospettato, lo studente un informatore e l’aula un luogo da sorvegliare. Un’idea che respingiamo con forza”. Lo scrive in una…",
+   "data": "2026-12-30",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Docenti"
+   ],
+   "id": "f098017e9eaa",
+   "raccolto": "2026-12-30",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/prof-registrata-in-classe-eurodeputato-di-fdi-invita-la-studentessa-sospesa-a-bruxelles-difendiamo-liberta-di-pensiero-dei-giovani",
+   "titolo": "Prof registrata in classe, eurodeputato di Fdi invita la studentessa sospesa a Bruxelles: “Difendiamo libertà di pensiero dei giovani”",
+   "abstract": "Non si placano le polemiche sul caso della docente registrata da una sua alunna durante una lezione, mentre criticava il governo Meloni. Dopo la sospensione di cinque giorni a carico della giovane, e dopo l’intervento del ministro dell’Istruzione e del Merito Giuseppe Valditara…",
+   "data": "2026-12-30",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Studenti e genitori",
+    "Cellulare a scuola",
+    "Fratelli D'Italia",
+    "Giuseppe Valditara"
+   ],
+   "id": "74efbce53ab0",
+   "raccolto": "2026-12-30",
+   "sezioni": [
+    "riforme",
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/partecipare-e-superare-il-concorso-ordinario-solo-per-avere-i-12-punti-nella-graduatoria-interna-di-istituto-si-puo/",
+   "titolo": "Partecipare (e superare) il concorso ordinario solo per avere i 12 punti nella graduatoria interna di istituto: si può",
+   "abstract": "Ultimo giorno di iscrizioni al concorso docenti 2027 bandito con DDG n. 2864/2026 per infanzia e primaria e DDG n. 2865/2026 per la scuola secondaria. Gli ultimi quesiti per la presentazione della domanda che scade oggi 30 dicembre ore 23.59. L'articolo Partecipare (e superare)…",
+   "data": "2026-12-30",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Diventare Insegnanti",
+    "Concorso secondaria"
+   ],
+   "id": "4f0b9bdf645f",
+   "raccolto": "2026-12-30",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/liceo-del-made-in-italy-pronta-la-seconda-prova-ecco-come-sara-la-maturita-dal-2028-29-ok-del-cspi-al-decreto/",
+   "titolo": "Liceo del Made in Italy, pronta la seconda prova: ecco come sarà la Maturità dal 2028/29. Ok del CSPI al decreto",
+   "abstract": "Il Consiglio Superiore della Pubblica Istruzione, riunitosi in modalità telematica il 29 dicembre, nella seduta plenaria n. 179, ha espresso all'unanimità parere positivo sullo schema di decreto ministeriale che definisce il quadro di riferimento e la griglia di valutazione per…",
+   "data": "2026-12-30",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Scuole",
+    "Studenti"
+   ],
+   "id": "99c6a789e3b4",
+   "raccolto": "2026-12-30",
+   "sezioni": [
+    "esami",
+    "riforme",
+    "studenti",
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/legge-di-bilancio-2027-le-misure-per-la-scuola-organici-docenti-ata-inclusione-dispersione-pensioni-e-finanziamenti-lo-speciale-con-la-nostra-scheda-operativa/",
+   "titolo": "Legge di Bilancio 2027, le misure per la scuola: organici, docenti, ATA, inclusione, dispersione, pensioni e finanziamenti. Lo SPECIALE con la nostra scheda operativa",
+   "abstract": "Il 29 dicembre 2026 il Senato ha approvato in via definitiva il disegno di legge di Bilancio per l’anno finanziario 2027 e per il triennio 2027-2029, atto S. 2132, già licenziato dalla Camera dei deputati il 22 dicembre. L’analisi deve perciò riferirsi al testo trasmesso a…",
+   "data": "2026-12-30",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori",
+    "Scuole",
+    "Legge di bilancio",
+    "Speciali"
+   ],
+   "id": "0e620c1dc1c5",
+   "raccolto": "2026-12-30",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/iscrizioni-scuola-2027-2028-anche-senza-codice-fiscale-e-possibile-iscrivere-i-figli-ecco-cosa-prevede-il-mim",
+   "titolo": "Iscrizioni scuola 2027/2028, anche senza codice fiscale è possibile iscrivere i figli: ecco cosa prevede il MIM",
+   "abstract": "Anche i genitori stranieri privi di codice fiscale e le famiglie con figli appena arrivati in Italia possono procedere con l’iscrizione scolastica. In alcuni casi, però, è necessario rivolgersi direttamente alla scuola, mentre per i minori in affidamento pre-adottivo sono…",
+   "data": "2026-12-30",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Iscrizioni",
+    "iscrizioni 2027/2028"
+   ],
+   "id": "a08bb34ec4ea",
+   "raccolto": "2026-12-30",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/dopo-una-vita-da-precario-ottenuta-la-nomina-linsegnante-torna-ad-essere-in-prova-per-conquistare-il-ruolo-lettera/",
+   "titolo": "Dopo una vita da precario, ottenuta la nomina, l’insegnante torna ad essere “in prova” per conquistare il ruolo. Lettera",
+   "abstract": "inviata da Mario Borrata, docente A giugno, un supplente decide insieme ai colleghi se uno studente è pronto per passare al quinto anno. Può farlo per tanti anni da precario. Poi vince il concorso ed è in prova. L'articolo Dopo una vita da precario, ottenuta la nomina…",
+   "data": "2026-12-30",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Lettere in redazione"
+   ],
+   "id": "62f69c10e407",
+   "raccolto": "2026-12-30",
+   "sezioni": [
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/docente-registrata-in-classe-luigi-sofia-contro-valditara-e-se-la-propaganda-la-facesse-proprio-il-ministro",
+   "titolo": "Docente registrata in classe, Luigi Sofia contro Valditara: “E se la propaganda la facesse proprio il ministro?”",
+   "abstract": "“Nessun docente dovrebbe indottrinare i propri studenti. Ma educare al pensiero critico significa anche insegnare a mettere in discussione il potere e le sue scelte, indipendentemente da chi governa”. Sono le parole affidate ai social da Luigi Sofia, docente, content creator e…",
+   "data": "2026-12-30",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Docenti",
+    "Cellulari a scuola"
+   ],
+   "id": "d21598fef8f2",
+   "raccolto": "2026-12-30",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/divieto-dellutilizzo-del-cellulare-in-classe-troppo-spesso-viene-infranto-come-anche-i-recenti-casi-di-cronaca-dimostrano",
+   "titolo": "Divieto dell’utilizzo del cellulare in classe, troppo spesso viene infranto come anche i recenti casi di cronaca dimostrano",
+   "abstract": "Non sono passati nemmeno due anni da quando il Ministro dell’istruzione del Merito, Giuseppe Valditara, aveva emanato la circolare MIM n. 3392 del 16 giugno 2025 sul divieto dell’utilizzo dei cellulari in classe. Tale divieto è già stato recepito da tutte le scuole italiane a…",
+   "data": "2026-12-30",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Divieto cellulari",
+    "smartphone a scuola"
+   ],
+   "id": "d75664d39f92",
+   "raccolto": "2026-12-30",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/disabilita-e-legge-di-bilancio-2027-piu-risorse-per-scuola-autismo-e-caregiver-le-misure-e-il-lavoro-della-ministra-alessandra-locatelli/",
+   "titolo": "Disabilità e Legge di Bilancio 2027: più risorse per scuola, autismo e caregiver. Le misure e il lavoro della ministra Alessandra Locatelli",
+   "abstract": "La Legge di Bilancio 2027, approvata definitivamente dal Senato della Repubblica il 29 dicembre 2026, introduce interventi destinati a incidere sulle politiche nazionali per le persone con disabilità, sul sostegno alle famiglie, sull’assistenza scolastica, sui servizi…",
+   "data": "2026-12-30",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori"
+   ],
+   "id": "4bb65d2eafac",
+   "raccolto": "2026-12-30",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-2900-del-14-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 2900 del 14 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-30",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "0fd38f22b5da",
+   "raccolto": "2026-12-30",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-2848-del-9-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 2848 del 9 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-30",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "6e58c7dd9c7a",
+   "raccolto": "2026-12-30",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/alunna-sospesa-dopo-aver-registrato-la-docente-che-criticava-il-governo-castellana-lasciamo-la-scuola-in-pace-studenti-trasformati-in-sentinelle-ideologiche-cosi-non-va-bene/",
+   "titolo": "Alunna sospesa dopo aver registrato la docente che criticava il Governo, Castellana: “Lasciamo la scuola in pace. Studenti trasformati in sentinelle ideologiche, così non va bene”",
+   "abstract": "Il caso della registrazione audio di una docente diffusa sui social continua a far discutere, accendendo lo scontro tra chi invoca provvedimenti e chi difende l'autonomia della scuola. L'articolo Alunna sospesa dopo aver registrato la docente che criticava il Governo…",
+   "data": "2026-12-30",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "7a44f1d42cfe",
+   "raccolto": "2026-12-30",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/studentessa-documenta-le-critiche-della-docente-contro-il-governo-il-centro-destra-la-difende-sara-necessario-sentire-la-corte-costituzionale",
+   "titolo": "Studentessa “documenta” le critiche della docente contro il Governo; il centro-destra la difende, sarà necessario sentire la Corte Costituzionale?",
+   "abstract": "Il caso della studentessa di un liceo pugliese che ha usato il cellulare per riprendere uno stralcio dell’intervento di un insegnante che aveva criticato il Governo Meloni ha provocato anche la reazione del ministro Valditara che ha tentato una soluzione “salomonica” della…",
+   "data": "2026-12-29",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Cellulare a scuola",
+    "Libertà di insegnamento"
+   ],
+   "id": "9f6a6ebca3a4",
+   "raccolto": "2026-12-30",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": true
+  },
   {
    "url": "https://www.tecnicadellascuola.it/presepi-on-the-road-lottava-edizione-della-mostra-nella-scuola-pugliese-le-opere-e-il-messaggio-educativo",
    "titolo": "“Presepi on the road”, l’ottava edizione della mostra nella scuola pugliese: le opere e il messaggio educativo",
@@ -43600,42 +44003,6 @@
    "raccolto": "2026-11-05",
    "sezioni": [
     "altro"
-   ],
-   "superiori": false,
-   "abstract_tentato": true
-  },
-  {
-   "url": "https://www.mim.gov.it/web/guest/news/-/asset_publisher/iN8BfUdw8tJl/content/rilevazione-dati-generali-a-s-2025-2026-scuole-statali-e-non-statali-e-cpia-1?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_iN8BfUdw8tJl_redirect=https%3A%2F%2Fwww.mim.gov.it%2Fweb%2Fguest%2Fnews%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_iN8BfUdw8tJl%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_iN8BfUdw8tJl_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_iN8BfUdw8tJl_assetEntryId%3D10194724",
-   "titolo": "Rilevazione \"Dati generali\" A.S. 2025/2026 - scuole statali e non statali e Cpia",
-   "abstract": "",
-   "data": "2025-11-24",
-   "fonte": "mim",
-   "tipo": "notizia",
-   "categorie": [
-    "Scuola"
-   ],
-   "id": "330b3b9f89f6",
-   "raccolto": "2026-11-05",
-   "sezioni": [
-    "altro"
-   ],
-   "superiori": false,
-   "abstract_tentato": true
-  },
-  {
-   "url": "https://www.mim.gov.it/web/guest/-/comparto-e-area-istruzione-e-ricerca-settore-scuola-dati-definitivi-di-adesione-allo-sciopero-dell-intera-giornata-del-4-novembre-2025",
-   "titolo": "Comparto e Area Istruzione e Ricerca - settore scuola: dati definitivi di adesione allo sciopero dell'intera giornata del 4 novembre 2025",
-   "abstract": "",
-   "data": "2025-11-24",
-   "fonte": "mim",
-   "tipo": "notizia",
-   "categorie": [
-    "Ministero"
-   ],
-   "id": "110251f2b9d7",
-   "raccolto": "2026-11-05",
-   "sezioni": [
-    "personale"
    ],
    "superiori": false,
    "abstract_tentato": true
