@@ -1,38 +1,506 @@
 {
- "aggiornato": "2026-12-30T20:47:19+00:00",
+ "aggiornato": "2026-12-31T13:08:22+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-30T20:47:19+00:00",
-   "ultimo_ok": "2026-12-30T20:47:19+00:00"
+   "controllato": "2026-12-31T13:08:22+00:00",
+   "ultimo_ok": "2026-12-31T13:08:22+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-12-30T20:47:19+00:00",
-   "ultimo_ok": "2026-12-30T20:47:19+00:00"
+   "controllato": "2026-12-31T13:08:22+00:00",
+   "ultimo_ok": "2026-12-31T13:08:22+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-30T20:47:19+00:00",
-   "ultimo_ok": "2026-12-30T20:47:19+00:00"
+   "controllato": "2026-12-31T13:08:22+00:00",
+   "ultimo_ok": "2026-12-31T13:08:22+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 29,
-   "controllato": "2026-12-30T20:47:19+00:00",
-   "ultimo_ok": "2026-12-30T20:47:19+00:00"
+   "voci": 25,
+   "controllato": "2026-12-31T13:08:22+00:00",
+   "ultimo_ok": "2026-12-31T13:08:22+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-12-30T20:47:19+00:00",
-   "ultimo_ok": "2026-12-30T20:47:19+00:00"
+   "controllato": "2026-12-31T13:08:22+00:00",
+   "ultimo_ok": "2026-12-31T13:08:22+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.tecnicadellascuola.it/vi-auguro-di-perdervi-tutte-le-volte-che-sara-necessario-la-lettera-di-fine-anno-di-enrico-galiano-ai-giovani",
+   "titolo": "“Vi auguro di perdervi tutte le volte che sarà necessario”: la lettera di fine anno di Enrico Galiano ai giovani",
+   "abstract": "“Vi auguro di non sapere che strada prendere. Vi auguro di non avere idea di chi volete diventare”. È il messaggio di fine anno rivolto ai ragazzi da Enrico Galiano, docente, scrittore e content creator, su Il Libriaio. Auguri non convenzionali, rivendica l’autore. “Lo so, in…",
+   "data": "2026-12-31",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Studenti e genitori",
+    "enrico galiano"
+   ],
+   "id": "88ee1fa87246",
+   "raccolto": "2026-12-31",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/non-mi-devi-toccare-da-gennaio-nelle-scuole-liniziativa-del-centro-dedicato-alla-studentessa-vittima-di-femminicidio",
+   "titolo": "“Non mi devi toccare”, da gennaio nelle scuole l’iniziativa del centro dedicato alla studentessa vittima di femminicidio",
+   "abstract": "“Non mi devi toccare”. Quattro semplici parole che contengono il messaggio più importante, quello per l’educazione e il rispetto, che a partire da gennaio sarà portato nelle scuole italiane dal Centro culturale giovanile Chiara Gualzetti di Crespellano (frazione di Valsamoggia…",
+   "data": "2026-12-31",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Studenti e genitori",
+    "Violenza di genere",
+    "Violenza sulle donne"
+   ],
+   "id": "990f9f43c08a",
+   "raccolto": "2026-12-31",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/giovani-talenti-sicilia-come-funziona-il-bonus-da-30mila-euro-requisiti-isee-e-tempi-per-la-domanda/",
+   "titolo": "“Giovani talenti Sicilia”, come funziona il bonus da 30mila euro: requisiti, Isee e tempi per la domanda",
+   "abstract": "Il massimo dei voti alla laurea magistrale è il biglietto d'ingresso, ma da solo non garantisce l'incasso dei trentamila euro promessi dalla Regione. L'articolo “Giovani talenti Sicilia”, come funziona il bonus da 30mila euro: requisiti, Isee e tempi per la domanda sembra essere…",
+   "data": "2026-12-31",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti"
+   ],
+   "id": "5c53e2f4d359",
+   "raccolto": "2026-12-31",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/valditara-gli-auguri-alla-scuola-per-il-2027-avete-dei-talenti-straordinari-siatene-consapevoli/",
+   "titolo": "Valditara, gli auguri alla scuola per il 2027: “Avete dei talenti straordinari, siatene consapevoli”",
+   "abstract": "Il ministro dell'Istruzione e del Merito, Giuseppe Valditara, ha affidato a un breve video sui social i suoi auguri di buon anno al mondo della scuola. L'articolo Valditara, gli auguri alla scuola per il 2027: “Avete dei talenti straordinari, siatene consapevoli” sembra essere…",
+   "data": "2026-12-31",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Docenti",
+    "Studenti"
+   ],
+   "id": "3bf08885c64f",
+   "raccolto": "2026-12-31",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/una-classe-difficile-puo-cambiare-in-14-giorni-il-metodo-della-micro-sperimentazione-modificare-una-sola-variabile-osservare-e-verificare-i-risultati/",
+   "titolo": "Una classe difficile può cambiare in 14 giorni? Il metodo della micro-sperimentazione: modificare una sola variabile, osservare e verificare i risultati",
+   "abstract": "Una classe può essere silenziosa e non apprendere. Può essere ordinata e lasciare indietro alcuni studenti. Può essere tecnologicamente avanzata e continuare a riprodurre pratiche didattiche incapaci di coinvolgere, motivare e valorizzare le differenze. È da questa…",
+   "data": "2026-12-31",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "faad6c9396f1",
+   "raccolto": "2026-12-31",
+   "sezioni": [
+    "studenti",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/studenti-caregiver-valorizzazione-alla-maturita-e-corsi-nel-ptof-ma-niente-bonus-automatici-in-voto-o-pcto/",
+   "titolo": "Studenti caregiver, valorizzazione alla maturità e corsi nel PTOF, ma niente bonus automatici in voto o PCTO",
+   "abstract": "Gli studenti che assistono un familiare con disabilità o non autosufficiente possono valorizzare le competenze maturate nell’attività di cura durante il colloquio dell’esame di maturità, senza però ottenere un punteggio aggiuntivo automatico. L'articolo Studenti caregiver…",
+   "data": "2026-12-31",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti",
+    "invalidità"
+   ],
+   "id": "6287a36d4008",
+   "raccolto": "2026-12-31",
+   "sezioni": [
+    "esami",
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/studenti-caregiver-dal-2027-previsto-il-riconoscimento-delle-competenze-anche-allesame-di-maturita-cosa-prevede-la-legge-239-2026",
+   "titolo": "Studenti caregiver, dal 2027 previsto il riconoscimento delle competenze anche all’esame di Maturità: cosa prevede la legge 239/2026",
+   "abstract": "L’esperienza acquisita dagli studenti che assistono un familiare con disabilità o in condizioni di non autosufficienza potrà essere valorizzata durante il percorso di istruzione e formazione, anche ai fini del successivo inserimento professionale. A prevederlo è l’art. 7 della…",
+   "data": "2026-12-31",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Sostegno e inclusione",
+    "CAREGIVER",
+    "disabilità"
+   ],
+   "id": "dd5b166b6b17",
+   "raccolto": "2026-12-31",
+   "sezioni": [
+    "esami",
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/prof-registrata-valditara-risponde-a-castellana-studenti-liberi-di-segnalare",
+   "titolo": "Prof registrata, Valditara risponde a Castellana: “Studenti liberi di segnalare”",
+   "abstract": "Il ministro dell’Istruzione e del Merito, Giuseppe Valditara, ha replicato sui social a Vito Carlo Castellana, coordinatore nazionale della Gilda degli Insegnanti, citando l’articolo della Tecnica della Scuola che ne riportava l’appello sul caso della docente di San Severo…",
+   "data": "2026-12-31",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "audio docente",
+    "Giuseppe Valditara",
+    "Vito Carlo Castellana"
+   ],
+   "id": "aba03e9a110e",
+   "raccolto": "2026-12-31",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/per-chi-votano-gli-studenti-italiani-cinque-stelle-al-primo-posto-poi-fratelli-ditalia-e-alleanza-verdi-e-sinistra-i-dati",
+   "titolo": "Per chi votano gli studenti italiani? Cinque Stelle al primo posto, poi Fratelli d’Italia e Alleanza Verdi e Sinistra – I dati",
+   "abstract": "Per chi votano gli studenti italiani? In maggioranza per il Movimento Cinque Stelle, ma anche per Fratelli d’Italia, Alleanza Verdi e Sinistra e in misura minore per gli altri partiti dell’arco costituzionale. A riferirlo è un’analisi a firma di Nando Pagnoncelli pubblicata dal…",
+   "data": "2026-12-31",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Studenti e genitori"
+   ],
+   "id": "f773949c0132",
+   "raccolto": "2026-12-31",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/non-regalate-gratta-e-vinci-ai-minori-li-usa-il-763-degli-studenti-che-giocano-dazzardo-secondo-il-nuovo-rapporto-espad-italia/",
+   "titolo": "Non regalate gratta e vinci ai minori: li usa il 76,3% degli studenti che giocano d’azzardo. I dati ESPAD Italia",
+   "abstract": "Tra gli studenti minorenni che praticano il gioco d’azzardo in Italia, il 76,3% utilizza il gratta e vinci, il formato più diffuso rispetto al 37,1% registrato per le scommesse calcistiche. L'articolo Non regalate gratta e vinci ai minori: li usa il 76,3% degli studenti che…",
+   "data": "2026-12-31",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "6dcd1464ee93",
+   "raccolto": "2026-12-31",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/mobilita-docenti-2027-2028-il-bonus-una-tantum-di-3-punti-per-la-prima-volta-vale-solo-per-la-mobilita-volontaria",
+   "titolo": "Mobilità docenti 2027/2028, il bonus una tantum di 3 punti per la prima volta. Vale solo per la mobilità volontaria",
+   "abstract": "Per la prima volta da quando è stato istituito il punteggio aggiuntivo di 3 punti per avere assolto alla funzione triennale di docente orientarore o docente tutor per l’orientamento potrà essere utilizzato per la mobilità territoriale dei docenti 2027/2028. Questo bonus di 3…",
+   "data": "2026-12-31",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Bonus",
+    "docente orientatore",
+    "docenti tutor",
+    "mobilità 2027/2028",
+    "Punteggio aggiuntivo"
+   ],
+   "id": "07b48950a523",
+   "raccolto": "2026-12-31",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/iscrizioni-scolastiche-2027-2028-nessuna-precedenza-a-chi-presenta-prima-la-domanda-vale-anche-lultimo-giorno-utile",
+   "titolo": "Iscrizioni scolastiche 2027/2028, nessuna precedenza a chi presenta prima la domanda: vale anche l’ultimo giorno utile",
+   "abstract": "Presentare la domanda di iscrizione scolastica il primo giorno oppure aspettare l’ultimo giorno utile non fa alcuna differenza: le richieste vengono trattate senza tenere conto dell’ordine cronologico di presentazione. A chiarirlo è il Ministero dell’Istruzione e del Merito…",
+   "data": "2026-12-31",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Iscrizioni",
+    "iscrizioni 2027/2028"
+   ],
+   "id": "82bb4fc78b82",
+   "raccolto": "2026-12-31",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/iscrizioni-scolastiche-2027-2028-istruzioni-operative-e-scadenze-per-le-scuole",
+   "titolo": "Iscrizioni scolastiche 2027/2028, istruzioni operative e scadenze per le scuole",
+   "abstract": "Le segreterie sono ormai ai blocchi di partenza e le attività fervono negli uffici in vista della tornata annuale delle iscrizioni alla scuola dell’infanzia e alle classi iniziali della scuola primaria e secondaria di primo e secondo grado. Con la nota n. 9124 del 22 dicembre…",
+   "data": "2026-12-31",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Studenti e genitori"
+   ],
+   "id": "7e5aa89cb89b",
+   "raccolto": "2026-12-31",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/in-sardegna-gli-studenti-scoprono-il-medioevo-con-un-gioco-da-tavolo-guidato-da-unapp-domande-sfide-e-strategia-nellisola-dei-quattro-giudicati/",
+   "titolo": "In Sardegna gli studenti scoprono il Medioevo con un gioco da tavolo guidato da un’app: domande, sfide e strategia nell’isola dei quattro giudicati",
+   "abstract": "A Bonarcado la storia della Sardegna si potrà scoprire anche giocando. Il paese ha ricevuto in dono Judikes, un gioco didattico pensato per far conoscere il Medioevo dell'isola, e i primi a cui è destinato sono gli studenti. L'articolo In Sardegna gli studenti scoprono il…",
+   "data": "2026-12-31",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Studenti"
+   ],
+   "id": "4349d90cbcf9",
+   "raccolto": "2026-12-31",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/imparare-la-storia-a-scuola-con-un-gioco-da-tavolo-liniziativa-in-sardegna-strumento-con-un-importante-valore-educativo",
+   "titolo": "Imparare la storia a scuola con un gioco da tavolo: l’iniziativa in Sardegna. “Strumento con un importante valore educativo”",
+   "abstract": "Imparare la storia attraverso un gioco da tavolo. È l’iniziativa messa in campo dal Comune di Bonarcado, poco più di 1.500 abitanti in provincia di Oristano, per approfondire la conoscenza della storia e del patrimonio culturale della Sardegna nelle scuole. A raccontarlo è…",
+   "data": "2026-12-31",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Studenti e genitori",
+    "Storia"
+   ],
+   "id": "7a962e1e615d",
+   "raccolto": "2026-12-31",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/inps-portale-della-famiglia-arriva-la-personalizzazione-dei-contenuti-servizi-e-prestazioni-in-base-alle-esigenze-dei-genitori/",
+   "titolo": "INPS, Portale della Famiglia: arriva la personalizzazione dei contenuti. Servizi e prestazioni in base alle esigenze dei genitori",
+   "abstract": "Novità per il Portale della Famiglia e della Genitorialità dell'INPS. Con il messaggio n. 4389 del 30 dicembre 2026, l'Istituto annuncia l'introduzione di una nuova funzionalità che consente agli utenti di personalizzare i contenuti attraverso un percorso guidato. L'articolo…",
+   "data": "2026-12-31",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Inps"
+   ],
+   "id": "837f6540f4f9",
+   "raccolto": "2026-12-31",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/disabilita-dal-1-gennaio-nuove-procedure-in-tutta-italia-come-richiedere-il-progetto-di-vita-tramite-inps/",
+   "titolo": "Disabilità, dal 1° gennaio nuove procedure in tutta Italia: come richiedere il progetto di vita tramite INPS",
+   "abstract": "Dal 1° gennaio 2027 la riforma della disabilità entra a regime su tutto il territorio nazionale. L'INPS, con il messaggio n. 4371 del 29 dicembre , comunica l'estensione dei servizi telematici SISDA a tutte le province italiane. L'articolo Disabilità, dal 1° gennaio nuove…",
+   "data": "2026-12-31",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Genitori",
+    "Inps",
+    "invalidità"
+   ],
+   "id": "70a2456871b1",
+   "raccolto": "2026-12-31",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-ministeriale-n-242-del-9-dicembre-2026",
+   "titolo": "Decreto Ministeriale n. 242 del 9 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-31",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "2995530a8f8a",
+   "raccolto": "2026-12-31",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-2943-del-31-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 2943 del 31 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-31",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "fa3843098f42",
+   "raccolto": "2026-12-31",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-direttoriale-n-2942-del-31-dicembre-2026",
+   "titolo": "Decreto Direttoriale n. 2942 del 31 dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-31",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "3e16ee8d5323",
+   "raccolto": "2026-12-31",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dipartimentale-n-2887-del-14-12-2026",
+   "titolo": "Decreto Dipartimentale n. 2887 del 14.12.2026",
+   "abstract": "",
+   "data": "2026-12-31",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "a75f70e678ac",
+   "raccolto": "2026-12-31",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.mim.gov.it/web/guest/-/decreto-dipartimentale-n-2803-del-1-dicembre-2026",
+   "titolo": "Decreto Dipartimentale n. 2803 del 1° dicembre 2026",
+   "abstract": "",
+   "data": "2026-12-31",
+   "fonte": "mim",
+   "tipo": "atto",
+   "categorie": [],
+   "id": "93bb59724911",
+   "raccolto": "2026-12-31",
+   "abstract_tentato": true,
+   "sezioni": [
+    "norme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/carnevale-2027-ecco-le-regioni-che-faranno-ponte",
+   "titolo": "Carnevale 2027, ecco le regioni che faranno ponte",
+   "abstract": "Studenti e docenti guardano già al nuovo anno in cerca delle prossime vacanze prolungate. Il 2027, almeno in primavera, concede poco sul fronte delle festività nazionali: il 25 aprile cade di domenica, il 1° maggio di sabato e il 2 giugno di mercoledì. Le pause più lunghe…",
+   "data": "2026-12-31",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "calendario scolastico",
+    "ponti scuola"
+   ],
+   "id": "507d2bcaaa87",
+   "raccolto": "2026-12-31",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/capodanno-foto-e-video-dei-bambini-sui-social-e-nei-gruppi-whatsapp-i-rischi-e-i-consigli-del-garante-privacy/",
+   "titolo": "Capodanno, foto e video dei bambini sui social e nei gruppi WhatsApp: i rischi e i consigli del Garante Privacy",
+   "abstract": "Con l'arrivo del nuovo anno, tra cenoni, festeggiamenti e incontri con amici e parenti, si moltiplicano le fotografie e i video condivisi sui social network e nelle applicazioni di messaggistica. Non sempre, però, chi compare nelle immagini desidera essere riconosciuto o rendere…",
+   "data": "2026-12-31",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "privacy"
+   ],
+   "id": "f91170fdfc6c",
+   "raccolto": "2026-12-31",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/cspi-quattro-pareri-su-licei-maturita-e-gps-la-sintesi-della-cisl-scuola",
+   "titolo": "CSPI, quattro pareri su licei, maturità e GPS: la sintesi della CISL Scuola",
+   "abstract": "Due sperimentazioni liceali, la seconda prova del Made in Italy e una nuova procedura di assunzione: sono i temi dei quattro pareri approvati all’unanimità dal Consiglio Superiore della Pubblica Istruzione (CSPI) nella plenaria telematica del 29 dicembre. A illustrarne i…",
+   "data": "2026-12-31",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Cisl Scuola",
+    "CSPI"
+   ],
+   "id": "eadfdecd20d5",
+   "raccolto": "2026-12-31",
+   "sezioni": [
+    "esami",
+    "personale"
+   ],
+   "superiori": true
+  },
   {
    "url": "https://www.orizzontescuola.it/verifica-se-le-idee-che-hai-in-testa-stanno-in-piedi-perche-secondo-galimberti-la-filosofia-va-introdotta-in-tutti-gli-ordini-di-scuola/",
    "titolo": "“Verifica se le idee che hai in testa stanno in piedi”: perché secondo Galimberti la filosofia va introdotta in tutti gli ordini di scuola",
@@ -44163,60 +44631,6 @@
    "raccolto": "2026-11-05",
    "sezioni": [
     "studenti"
-   ],
-   "superiori": false,
-   "abstract_tentato": true
-  },
-  {
-   "url": "https://www.mim.gov.it/web/guest/-/-pola-un-simbolo-dell-esodo-istriano-fiumano-dalmata-e-vergarolla-prima-strage-dell-italia-repubblicana-18-agosto-1946-la-frontiera-adriatica-le-viole",
-   "titolo": "“Pola, un simbolo dell’Esodo Istriano, Fiumano, Dalmata e Vergarolla, prima strage dell’Italia repubblicana, 18 agosto 1946. La Frontiera Adriatica, le violenze del comunismo titino nei confronti degli Italiani. Partenze e abbandoni, ritorno e memoria nel nuovo contesto di pace e rispetto dell’Europa Adriatica”",
-   "abstract": "",
-   "data": "2025-11-25",
-   "fonte": "mim",
-   "tipo": "notizia",
-   "categorie": [
-    "Scuola"
-   ],
-   "id": "0c0b17cfc202",
-   "raccolto": "2026-11-05",
-   "sezioni": [
-    "altro"
-   ],
-   "superiori": false,
-   "abstract_tentato": true
-  },
-  {
-   "url": "https://www.mim.gov.it/web/guest/-/concorso-pubblico-per-titoli-ed-esami-per-l-assunzione-a-tempo-indeterminato-di-n-145-dirigenti-tecnici-di-seconda-fascia-con-funzioni-ispettive-avv-4",
-   "titolo": "Concorso pubblico, per titoli ed esami, per l’assunzione a tempo indeterminato di n. 145 dirigenti tecnici di seconda fascia con funzioni ispettive. Avviso calendario e sedi prova asincrona",
-   "abstract": "Si avvisano i candidati che sulla piattaforma InPA e sul portale reclutamento, nella sezione info bando relativa a \"Concorso pubblico, per titoli ed esami, per l’assunzione a tempo indeterminato di n. 145 dirigenti tecnici per le esigenze dell’Amministrazione centrale e…",
-   "data": "2025-11-25",
-   "fonte": "mim",
-   "tipo": "notizia",
-   "categorie": [
-    "Ministero"
-   ],
-   "id": "321c90400d2f",
-   "raccolto": "2026-11-05",
-   "sezioni": [
-    "personale"
-   ],
-   "superiori": false,
-   "abstract_tentato": true
-  },
-  {
-   "url": "https://www.mim.gov.it/web/guest/-/25-novembre-giornata-internazionale-per-l-eliminazione-della-violenza-contro-le-donne-il-videomessaggio-del-ministro-valditara",
-   "titolo": "25 novembre, Giornata internazionale per l’eliminazione della violenza contro le donne: il videomessaggio del Ministro Valditara",
-   "abstract": "“Oggi è la Giornata internazionale per la eliminazione della violenza contro le donne e il fatto che l’Assemblea generale delle Nazioni Unite abbia scelto proprio questa formulazione per designarla è sommamente significativo. Essa, infatti, non si limita a descrivere la…",
-   "data": "2025-11-25",
-   "fonte": "mim",
-   "tipo": "notizia",
-   "categorie": [
-    "Ministero"
-   ],
-   "id": "91ff045b7d4e",
-   "raccolto": "2026-11-05",
-   "sezioni": [
-    "altro"
    ],
    "superiori": false,
    "abstract_tentato": true
