@@ -1,35 +1,35 @@
 {
- "aggiornato": "2026-12-31T13:08:22+00:00",
+ "aggiornato": "2026-12-31T20:56:23+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2026-12-31T13:08:22+00:00",
-   "ultimo_ok": "2026-12-31T13:08:22+00:00"
+   "controllato": "2026-12-31T20:56:23+00:00",
+   "ultimo_ok": "2026-12-31T20:56:23+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2026-12-31T13:08:22+00:00",
-   "ultimo_ok": "2026-12-31T13:08:22+00:00"
+   "controllato": "2026-12-31T20:56:23+00:00",
+   "ultimo_ok": "2026-12-31T20:56:23+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2026-12-31T13:08:22+00:00",
-   "ultimo_ok": "2026-12-31T13:08:22+00:00"
+   "controllato": "2026-12-31T20:56:23+00:00",
+   "ultimo_ok": "2026-12-31T20:56:23+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 25,
-   "controllato": "2026-12-31T13:08:22+00:00",
-   "ultimo_ok": "2026-12-31T13:08:22+00:00"
+   "voci": 30,
+   "controllato": "2026-12-31T20:56:23+00:00",
+   "ultimo_ok": "2026-12-31T20:56:23+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2026-12-31T13:08:22+00:00",
-   "ultimo_ok": "2026-12-31T13:08:22+00:00"
+   "controllato": "2026-12-31T20:56:23+00:00",
+   "ultimo_ok": "2026-12-31T20:56:23+00:00"
   }
  },
  "notizie": [
@@ -73,6 +73,25 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/mamma-ho-paura-della-professoressa-come-devono-comportarsi-i-genitori-quando-il-figlio-riferisce-difficolta-con-un-insegnante/",
+   "titolo": "“Mamma, ho paura della professoressa”. Come devono comportarsi i genitori quando il figlio riferisce difficoltà con un insegnante?",
+   "abstract": "È il suggerimento di Elisabetta Rita Pasqualetto, psicologa e psicoterapeuta, esperta di disagio psicologico, adolescenza e relazioni familiari, durante Scuola in ascolto, la rubrica di Orizzonte Scuola condotta da Francesco Bunetto. L'articolo “Mamma, ho paura della…",
+   "data": "2026-12-31",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "468f221b5921",
+   "raccolto": "2026-12-31",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.orizzontescuola.it/giovani-talenti-sicilia-come-funziona-il-bonus-da-30mila-euro-requisiti-isee-e-tempi-per-la-domanda/",
    "titolo": "“Giovani talenti Sicilia”, come funziona il bonus da 30mila euro: requisiti, Isee e tempi per la domanda",
    "abstract": "Il massimo dei voti alla laurea magistrale è il biglietto d'ingresso, ma da solo non garantisce l'incasso dei trentamila euro promessi dalla Regione. L'articolo “Giovani talenti Sicilia”, come funziona il bonus da 30mila euro: requisiti, Isee e tempi per la domanda sembra essere…",
@@ -88,6 +107,24 @@
     "studenti"
    ],
    "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/classe-genitoriale-fatiscente-bruzzone-spiega-perche-molti-genitori-non-sanno-gestire-le-difficolta-dei-ragazzi-bambini-adulti-che-fanno-figli-dovrebbero-pensare-prima/",
+   "titolo": "“Classe genitoriale fatiscente”, Bruzzone spiega perché molti genitori non sanno gestire le difficoltà dei ragazzi: “Bambini-adulti che fanno figli, dovrebbero pensare prima”",
+   "abstract": "L’aumento dei reati commessi da minorenni in Italia è legato, oltre che a fattori sociali, all’immaturità dei genitori, spesso incapaci di gestire le difficoltà emotive dei figli. È la tesi ribadita da Roberta Bruzzone durante la trasmissione “Lezioni private”, sul NOVE, dove…",
+   "data": "2026-12-31",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori"
+   ],
+   "id": "ec41969f8235",
+   "raccolto": "2026-12-31",
+   "sezioni": [
+    "esami",
+    "studenti"
+   ],
+   "superiori": true
   },
   {
    "url": "https://www.orizzontescuola.it/valditara-gli-auguri-alla-scuola-per-il-2027-avete-dei-talenti-straordinari-siatene-consapevoli/",
@@ -125,6 +162,30 @@
     "studenti",
     "personale",
     "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/telefono-cellulare-proibito-a-scuola-la-regola-salta-se-il-docente-parla-a-vanvera-valditara-gli-studenti-hanno-diritto-di-registrare-un-prof-indottrinatore-pagato-dai-contribuenti",
+   "titolo": "Telefono cellulare proibito a scuola, la regola salta se il docente parla a vanvera. Valditara: gli studenti hanno diritto di registrare un prof indottrinatore pagato dai contribuenti",
+   "abstract": "“Il cellulare non deve essere utilizzato in classe, e lo ribadisco, ma se uno studente deve documentare un fatto che viola norme ha il diritto di farlo. Sia perché collabora con le istituzioni, sia perché esercita un proprio diritto primario. Anche quello all’istruzione lo è…",
+   "data": "2026-12-31",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Studenti e genitori",
+    "Cellulari a scuola",
+    "Giuseppe Valditara",
+    "Sanzioni disciplinari",
+    "smartphone a scuola"
+   ],
+   "id": "b54558b1064c",
+   "raccolto": "2026-12-31",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "personale"
    ],
    "superiori": false
   },
@@ -170,6 +231,27 @@
    "superiori": true
   },
   {
+   "url": "https://www.tecnicadellascuola.it/strumenti-musicali-dalla-manovra-500-euro-di-sconto-per-16mila-studenti-che-vorranno-acquistarlo-la-ministra-bernini-la-bellezza-simpara-si-comincia-con-una-chitarra",
+   "titolo": "Strumenti musicali, dalla Manovra 500 euro di sconto per 16mila studenti che vorranno acquistarli. La ministra Bernini: la bellezza s’impara, si comincia con una chitarra",
+   "abstract": "Un contributo fino a 500 euro annui per l’acquisto di uno strumento musicale nell’anno 2027: a beneficiarne saranno gli studenti iscritti al primo anno dei conservatori e dei licei musicali e coreutici statali: a permetterlo è uno degli emendamenti approvati in extremis nella…",
+   "data": "2026-12-31",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Anna Maria Bernini",
+    "conservatori",
+    "liceo coreutico",
+    "Strumenti musicali"
+   ],
+   "id": "a8fd855bd548",
+   "raccolto": "2026-12-31",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
    "url": "https://www.tecnicadellascuola.it/prof-registrata-valditara-risponde-a-castellana-studenti-liberi-di-segnalare",
    "titolo": "Prof registrata, Valditara risponde a Castellana: “Studenti liberi di segnalare”",
    "abstract": "Il ministro dell’Istruzione e del Merito, Giuseppe Valditara, ha replicato sui social a Vito Carlo Castellana, coordinatore nazionale della Gilda degli Insegnanti, citando l’articolo della Tecnica della Scuola che ne riportava l’appello sul caso della docente di San Severo…",
@@ -202,6 +284,42 @@
     "Studenti e genitori"
    ],
    "id": "f773949c0132",
+   "raccolto": "2026-12-31",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/pensioni-2027-aumenti-del-32-da-gennaio-pensione-minima-a-63143-euro-ecco-i-nuovi-importi-e-le-date-dei-pagamenti-inps/",
+   "titolo": "Pensioni 2027, aumenti del 3,2% da gennaio: pensione minima a 631,43 euro. Ecco i nuovi importi e le date dei pagamenti INPS",
+   "abstract": "Dal 1° gennaio 2027 scatta la rivalutazione delle pensioni del 3,2% per l'adeguamento al costo della vita. L'articolo Pensioni 2027, aumenti del 3,2% da gennaio: pensione minima a 631,43 euro. Ecco i nuovi importi e le date dei pagamenti INPS sembra essere il primo su Orizzonte…",
+   "data": "2026-12-31",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Pensioni",
+    "Inps"
+   ],
+   "id": "51bbef750f54",
+   "raccolto": "2026-12-31",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/orfani-per-crimini-domestici-istituito-il-registro-nazionale-scuole-coinvolte-nei-percorsi-di-assistenza-e-tutela-la-legge-in-gazzetta/",
+   "titolo": "Orfani per crimini domestici, istituito il Registro nazionale: scuole coinvolte nei percorsi di assistenza e tutela. La legge in Gazzetta",
+   "abstract": "Pubblicata in Gazzetta Ufficiale la legge n. 240 del 28 dicembre 2026, che istituisce il Registro nazionale degli orfani per crimini domestici, con particolare attenzione agli orfani di femminicidio. L'articolo Orfani per crimini domestici, istituito il Registro nazionale…",
+   "data": "2026-12-31",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Scuole"
+   ],
+   "id": "9aa0acade43e",
    "raccolto": "2026-12-31",
    "sezioni": [
     "studenti"
@@ -317,6 +435,25 @@
     "Storia"
    ],
    "id": "7a962e1e615d",
+   "raccolto": "2026-12-31",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/isee-2027-nuovo-modello-dsu-dal-1-gennaio-cambiano-le-istruzioni-per-la-compilazione-messaggio-inps/",
+   "titolo": "ISEE 2027, nuovo modello DSU dal 1° gennaio: cambiano le istruzioni per la compilazione. Messaggio INPS",
+   "abstract": "Dal 1° gennaio 2027 entra in vigore il nuovo modello della Dichiarazione Sostitutiva Unica (DSU), necessario per il calcolo dell'ISEE. L'INPS, con il messaggio n. 4399 del 30 dicembre 2026, illustra le novità. L'articolo ISEE 2027, nuovo modello DSU dal 1° gennaio: cambiano le…",
+   "data": "2026-12-31",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Genitori",
+    "Inps",
+    "ISEE"
+   ],
+   "id": "803d2beb3fa6",
    "raccolto": "2026-12-31",
    "sezioni": [
     "studenti"
@@ -444,6 +581,26 @@
    "superiori": false
   },
   {
+   "url": "https://www.tecnicadellascuola.it/carta-docente-ridotta-contratto-scuola-firmato-stop-agli-istituti-tecnici-nuove-indicazioni-nazionali-il-2026-per-i-docenti",
+   "titolo": "Carta Docente ridotta, contratto scuola firmato, stop agli istituti tecnici, Nuove Indicazioni Nazionali: il 2026 per i docenti",
+   "abstract": "Il 2026 è stato un anno particolarmente intenso per la scuola italiana. Non si è trattato soltanto di un susseguirsi di novità amministrative, ma di un periodo nel quale sono intervenuti cambiamenti destinati a incidere sulla didattica, sull’organizzazione degli istituti, sul…",
+   "data": "2026-12-31",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "carta docente 2026",
+    "Nuove Indicazioni Nazionali primo ciclo"
+   ],
+   "id": "f04497fa62d2",
+   "raccolto": "2026-12-31",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": true
+  },
+  {
    "url": "https://www.tecnicadellascuola.it/carnevale-2027-ecco-le-regioni-che-faranno-ponte",
    "titolo": "Carnevale 2027, ecco le regioni che faranno ponte",
    "abstract": "Studenti e docenti guardano già al nuovo anno in cerca delle prossime vacanze prolungate. Il 2027, almeno in primavera, concede poco sul fronte delle festività nazionali: il 25 aprile cade di domenica, il 1° maggio di sabato e il 2 giugno di mercoledì. Le pause più lunghe…",
@@ -462,6 +619,31 @@
     "personale"
    ],
    "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/caregiver-familiari-domande-dal-4-gennaio-novita-per-la-scuola-competenze-alla-maturita-e-tutele-per-docenti-e-ata-circolare-inps/",
+   "titolo": "Caregiver familiari, domande dal 4 gennaio: novità per la scuola, competenze alla Maturità e tutele per docenti e ATA. Circolare INPS",
+   "abstract": "Dal 4 gennaio 2027 sarà possibile presentare domanda all'INPS per ottenere il riconoscimento formale della qualifica di caregiver familiare. L'articolo Caregiver familiari, domande dal 4 gennaio: novità per la scuola, competenze alla Maturità e tutele per docenti e ATA…",
+   "data": "2026-12-31",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "ATA",
+    "Docenti",
+    "Genitori",
+    "Scuole",
+    "Inps",
+    "invalidità",
+    "legge 104/92"
+   ],
+   "id": "b5811c9bbd29",
+   "raccolto": "2026-12-31",
+   "sezioni": [
+    "esami",
+    "studenti",
+    "personale"
+   ],
+   "superiori": true
   },
   {
    "url": "https://www.orizzontescuola.it/capodanno-foto-e-video-dei-bambini-sui-social-e-nei-gruppi-whatsapp-i-rischi-e-i-consigli-del-garante-privacy/",
