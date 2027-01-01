@@ -1,35 +1,35 @@
 {
- "aggiornato": "2027-01-01T13:40:43+00:00",
+ "aggiornato": "2027-01-01T21:20:34+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2027-01-01T13:40:43+00:00",
-   "ultimo_ok": "2027-01-01T13:40:43+00:00"
+   "controllato": "2027-01-01T21:20:34+00:00",
+   "ultimo_ok": "2027-01-01T21:20:34+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2027-01-01T13:40:43+00:00",
-   "ultimo_ok": "2027-01-01T13:40:43+00:00"
+   "controllato": "2027-01-01T21:20:34+00:00",
+   "ultimo_ok": "2027-01-01T21:20:34+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2027-01-01T13:40:43+00:00",
-   "ultimo_ok": "2027-01-01T13:40:43+00:00"
+   "controllato": "2027-01-01T21:20:34+00:00",
+   "ultimo_ok": "2027-01-01T21:20:34+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
    "voci": 30,
-   "controllato": "2027-01-01T13:40:43+00:00",
-   "ultimo_ok": "2027-01-01T13:40:43+00:00"
+   "controllato": "2027-01-01T21:20:34+00:00",
+   "ultimo_ok": "2027-01-01T21:20:34+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
-   "voci": 30,
-   "controllato": "2027-01-01T13:40:43+00:00",
-   "ultimo_ok": "2027-01-01T13:40:43+00:00"
+   "voci": 28,
+   "controllato": "2027-01-01T21:20:34+00:00",
+   "ultimo_ok": "2027-01-01T21:20:34+00:00"
   }
  },
  "notizie": [
@@ -105,6 +105,24 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/glielo-dia-dice-galimberti-perche-secondo-il-filosofo-negare-il-cellulare-in-quarta-elementare-isola-i-bambini-dalla-classe/",
+   "titolo": "“Glielo dia”, dice Galimberti: perché secondo il filosofo negare il cellulare in quarta elementare isola i bambini dalla classe",
+   "abstract": "Intervenuto nel programma Lezioni private di Luca Sommi per approfondire il tema della paura e dell'angoscia, il filosofo Umberto Galimberti ha analizzato il modo in cui la tecnologia ha trasformato l'esistenza contemporanea, soffermandosi sulle ricadute sociali e psicologiche…",
+   "data": "2027-01-01",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "b96113b37aa3",
+   "raccolto": "2027-01-01",
+   "sezioni": [
+    "riforme",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.orizzontescuola.it/giudicare-il-compito-e-non-la-persona-la-proposta-di-daniela-lucangeli-per-superare-il-blocco-da-prestazione-lo-sbaglio-non-e-una-colpa-le-emozioni-guidano-ogni-apprendimento/",
    "titolo": "“Giudicare il compito e non la persona”, la proposta di Daniela Lucangeli per superare il blocco da prestazione: “Lo sbaglio non è una colpa. Le emozioni guidano ogni apprendimento”",
    "abstract": "Ansia, paura dell’errore e sensazione di inadeguatezza non sono semplici stati d’animo passeggeri, ma freni biologici capaci di ostacolare la memoria e il ragionamento logico. L'articolo “Giudicare il compito e non la persona”, la proposta di Daniela Lucangeli per superare il…",
@@ -117,6 +135,44 @@
    "id": "87bff0ce3e7c",
    "raccolto": "2027-01-01",
    "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/abbiamo-fatto-un-guaio-enorme-nicola-gratteri-contro-le-serie-tv-violente-imitate-dai-ragazzi-si-dia-spazio-a-figure-positive-come-docenti-poliziotti-o-sacerdoti/",
+   "titolo": "“Abbiamo fatto un guaio enorme”, Gratteri contro le serie TV violente imitate dai ragazzi: “Si dia spazio a figure positive come docenti, poliziotti o sacerdoti”",
+   "abstract": "Nel corso della puntata di Lezioni private condotta da Luca Sommi e dedicata al tema della paura, il procuratore Nicola Gratteri ha tracciato un quadro ampio e diretto del rapporto tra criminalità organizzata e nuove generazioni. L'articolo “Abbiamo fatto un guaio enorme”…",
+   "data": "2027-01-01",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "3ed258442784",
+   "raccolto": "2027-01-01",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/smartphone-50-minuti-a-notte-per-gli-adolescenti-anche-se-il-giorno-dopo-ce-scuola-e-lui-a-rubare-il-sonno-o-lo-si-usa-perche-non-si-dorme-lo-studio/",
+   "titolo": "Smartphone, 50 minuti a notte per gli adolescenti anche se il giorno dopo c’è scuola: è lui a rubare il sonno o lo si usa perché non si dorme? Lo studio",
+   "abstract": "Cinquanta minuti. È il tempo che un gruppo di adolescenti americani ha passato in media con lo smartphone in mano tra le dieci di sera e le sei del mattino, nelle notti in cui il giorno dopo c'era scuola. L'articolo Smartphone, 50 minuti a notte per gli adolescenti anche se il…",
+   "data": "2027-01-01",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Genitori",
+    "Studenti"
+   ],
+   "id": "f3b82b93dbd9",
+   "raccolto": "2027-01-01",
+   "sezioni": [
+    "riforme",
     "studenti"
    ],
    "superiori": false
@@ -223,6 +279,25 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/perche-leggere-ai-bambini-e-un-dono-magico-le-tre-dimensioni-della-lettura-condivisa-spiegate-da-alberto-pellai/",
+   "titolo": "Perché leggere ai bambini è “un dono magico”: le tre dimensioni della lettura condivisa spiegate da Alberto Pellai",
+   "abstract": "Sfogliare un albo illustrato insieme a un bambino non è soltanto un piacevole passatempo prima della nanna, ma uno degli strumenti più efficaci per accompagnarne la crescita interiore. Ospite della trasmissione Geo su Rai Tre, lo psicoterapeuta dell’età evolutiva e scrittore…",
+   "data": "2027-01-01",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Genitori"
+   ],
+   "id": "c572202cc3a5",
+   "raccolto": "2027-01-01",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.orizzontescuola.it/nuovi-bonus-in-arrivo-dal-2027-sconti-su-scuole-paritarie-strumenti-musicali-casa-e-famiglie-con-il-via-libera-alla-manovra/",
    "titolo": "Nuovi bonus in arrivo: dal 2027 sconti su scuole paritarie, strumenti musicali, casa e famiglie con il via libera alla Manovra",
    "abstract": "Con il via libera definitivo del Senato alla nuova Manovra finanziaria per il 2027 e la pubblicazione in Gazzetta Ufficiale entrano in vigore e vengono prorogate numerose agevolazioni fiscali e contributi diretti destinati a famiglie, studenti, anziani e imprese. Le misure…",
@@ -234,6 +309,24 @@
     "Bonus"
    ],
    "id": "31e1323b6f0a",
+   "raccolto": "2027-01-01",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/minori-piu-di-1-su-4-a-rischio-poverta-o-esclusione-sociale-il-report-unicef/",
+   "titolo": "Minori, più di 1 su 4 a rischio povertà o esclusione sociale: il report Unicef",
+   "abstract": "In Italia più di un minore su quattro vive a rischio di povertà o di esclusione sociale. Sono circa 2,4 milioni tra bambini e ragazzi, un po' meno dell'anno precedente. L'articolo Minori, più di 1 su 4 a rischio povertà o esclusione sociale: il report Unicef sembra essere il…",
+   "data": "2027-01-01",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Studenti"
+   ],
+   "id": "4217ab843428",
    "raccolto": "2027-01-01",
    "sezioni": [
     "studenti"
@@ -280,6 +373,46 @@
    "superiori": false
   },
   {
+   "url": "https://www.tecnicadellascuola.it/la-scuola-non-deve-soltanto-insegnare-a-conoscere-deve-insegnare-a-convivere",
+   "titolo": "La scuola non deve soltanto insegnare a conoscere: deve insegnare a convivere",
+   "abstract": "C’è una questione che meriterebbe di essere affrontata con maggiore attenzione nel dibattito sulla scuola italiana: quella della presenza, nelle classi, di alunni provenienti da nazionalità, culture ed etnie differenti. Da tempo, nel discorso istituzionale, viene riproposta…",
+   "data": "2027-01-01",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Alunni stranieri",
+    "Intercultura"
+   ],
+   "id": "03ad4ca531d8",
+   "raccolto": "2027-01-01",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/la-scuola-dal-2026-al-2027-18-riforme-e-cambiamenti-tra-nuove-indicazioni-nazionali-reclutamento-stipendi-inclusione-e-intelligenza-artificiale/",
+   "titolo": "La scuola dal 2026 al 2027: 18 riforme e cambiamenti tra nuove Indicazioni nazionali, reclutamento, stipendi, inclusione e intelligenza artificiale",
+   "abstract": "Il 2026 si conclude consegnando alla scuola italiana un significativo patrimonio di interventi legislativi, riforme ordinamentali, innovazioni organizzative e scelte di politica scolastica che hanno contribuito a ridefinire alcuni tratti fondamentali del sistema nazionale di…",
+   "data": "2027-01-01",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "fc26cdb61a47",
+   "raccolto": "2027-01-01",
+   "sezioni": [
+    "riforme",
+    "personale",
+    "innovazione",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.tecnicadellascuola.it/iscrizioni-scuola-2027-2028-scelta-del-liceo-classico-tre-domande-da-fare-agli-studenti-del-biennio-durante-lopen-day",
    "titolo": "Iscrizioni scuola 2027/2028, scelta del liceo classico: tre domande da fare agli studenti del biennio durante l’open day",
    "abstract": "Il greco è difficile? Questa è spesso la prima domanda che le famiglie rivolgono ai docenti durante l’open day. E la risposta non può che essere affermativa, perché è complesso all’inizio, come ogni lingua che comincia da un alfabeto nuovo. Saperlo, però, aiuta poco a scegliere…",
@@ -300,6 +433,52 @@
    "superiori": true
   },
   {
+   "url": "https://www.tecnicadellascuola.it/il-prof-valuta-4-la-prova-di-matematica-ma-il-ds-si-impone-dautorita-per-modificare-la-valutazione-grave-illecito",
+   "titolo": "Il prof valuta 4 la prova di matematica, ma il ds si impone d’autorità per modificare la valutazione. Grave illecito",
+   "abstract": "Un docente X ci racconta una storia totalmente incredibile. Il suo dirigente scolastico lo convoca più volte in ufficio di presidenza per chiedere la modifica del voto di una prova di matematica di uno studente. In tale prova scritta il prof aveva dato una valutazione…",
+   "data": "2027-01-01",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Dirigenti",
+    "Docenti",
+    "Atti amministrativi",
+    "Consiglio di Stato",
+    "Registro elettronico"
+   ],
+   "id": "8ba8c8e9d384",
+   "raccolto": "2027-01-01",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/educazione-civica-in-diretta-educazione-alla-legalita-e-al-rispetto-i-due-incontri-in-programma-nel-2027",
+   "titolo": "Educazione civica in diretta, educazione alla legalità e al rispetto: i due incontri in programma nel 2027",
+   "abstract": "Prosegue anche in questo anno scolastico l’iniziativa gratuita della Tecnica della Scuola per gli studenti e le scuole superiori. Due anni fa, con DM 183 del 7 settembre 2024, il Ministero dell’Istruzione e del Merito ha pubblicato le nuove Linee Guida per l’insegnamento…",
+   "data": "2027-01-01",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Educazione civica",
+    "Intelligenza artificiale",
+    "Legalità",
+    "Pace",
+    "Rispetto"
+   ],
+   "id": "5d6fb8368468",
+   "raccolto": "2027-01-01",
+   "sezioni": [
+    "riforme",
+    "studenti",
+    "innovazione"
+   ],
+   "superiori": true
+  },
+  {
    "url": "https://www.orizzontescuola.it/dal-1-gennaio-2027-entra-in-vigore-in-tutto-il-paese-la-riforma-dopo-due-anni-di-sperimentazione-locatelli-una-svolta-non-solo-organizzativa-ma-culturale/",
    "titolo": "Disabilità, dal 1° gennaio 2027 entra in vigore in tutto il Paese la riforma dopo due anni di sperimentazione. Locatelli: “Una svolta non solo organizzativa, ma culturale”",
    "abstract": "Da oggi, 1° gennaio 2027, entra ufficialmente in vigore su tutto il territorio italiano la piena applicazione della riforma sulla disabilità. Ad annunciarlo, attraverso un video diffuso sui social, è stata il Ministro per le Disabilità Alessandra Locatelli, al termine di un…",
@@ -314,6 +493,25 @@
    "sezioni": [
     "riforme",
     "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/borse-di-studio-inps-per-universita-e-specializzazione-2024-25-domande-dal-26-gennaio-al-25-febbraio/",
+   "titolo": "Borse di studio INPS per università e specializzazione 2024/25, domande dal 26 gennaio al 25 febbraio",
+   "abstract": "L'INPS ha pubblicato il bando di concorso “Borse di studio per corsi universitari di laurea e corsi universitari di specializzazione post lauream 2024-2025”, destinato a sostenere gli studenti nei percorsi di formazione universitaria e di specializzazione. L'articolo Borse di…",
+   "data": "2027-01-01",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Inps"
+   ],
+   "id": "fbdddcee55fa",
+   "raccolto": "2027-01-01",
+   "sezioni": [
+    "studenti",
+    "personale"
    ],
    "superiori": false
   },
