@@ -1,38 +1,276 @@
 {
- "aggiornato": "2027-01-01T21:20:34+00:00",
+ "aggiornato": "2027-01-02T12:15:46+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2027-01-01T21:20:34+00:00",
-   "ultimo_ok": "2027-01-01T21:20:34+00:00"
+   "controllato": "2027-01-02T12:15:46+00:00",
+   "ultimo_ok": "2027-01-02T12:15:46+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2027-01-01T21:20:34+00:00",
-   "ultimo_ok": "2027-01-01T21:20:34+00:00"
+   "controllato": "2027-01-02T12:15:46+00:00",
+   "ultimo_ok": "2027-01-02T12:15:46+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2027-01-01T21:20:34+00:00",
-   "ultimo_ok": "2027-01-01T21:20:34+00:00"
+   "controllato": "2027-01-02T12:15:46+00:00",
+   "ultimo_ok": "2027-01-02T12:15:46+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
-   "voci": 30,
-   "controllato": "2027-01-01T21:20:34+00:00",
-   "ultimo_ok": "2027-01-01T21:20:34+00:00"
+   "voci": 27,
+   "controllato": "2027-01-02T12:15:46+00:00",
+   "ultimo_ok": "2027-01-02T12:15:46+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
    "voci": 28,
-   "controllato": "2027-01-01T21:20:34+00:00",
-   "ultimo_ok": "2027-01-01T21:20:34+00:00"
+   "controllato": "2027-01-02T12:15:46+00:00",
+   "ultimo_ok": "2027-01-02T12:15:46+00:00"
   }
  },
  "notizie": [
+  {
+   "url": "https://www.tecnicadellascuola.it/ecampus-30-cfu-ex-art-13-iscrizioni-aperte-scadenze-bando-e-informazioni-utili",
+   "titolo": "eCampus 30 Cfu ex art.13, iscrizioni aperte: scadenze, bando e informazioni utili",
+   "abstract": "I percorsi abilitanti da 30 CFU, molto attesi da tanti docenti di ruolo che aspirano a prendere l’abilitazione per un’altra classe di concorso e successivamente utilizzarla ai fini del passaggio di ruolo o di cattedra, sono ripartiti. Al momento è possibile iscriversi alla…",
+   "data": "2027-01-02",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "percorsi abilitanti 30 cfu"
+   ],
+   "id": "925badfff343",
+   "raccolto": "2027-01-02",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/valutazione-dirigenti-scolastici-come-funziona-i-target-e-chi-se-ne-occupa",
+   "titolo": "Valutazione dirigenti scolastici: come funziona? I target e chi se ne occupa",
+   "abstract": "A partire dall’anno scolastico 2024-2025 è stata introdotta la valutazione dei dirigenti scolastici attraverso un Sistema nazionale che tiene conto dei risultati, definiti e misurati, raggiunti dai singoli dirigenti scolastici. Tale valutazione è effettuata sulla base di…",
+   "data": "2027-01-02",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Dirigenti",
+    "Consiglio di Istituto"
+   ],
+   "id": "2ca7aec8309b",
+   "raccolto": "2027-01-02",
+   "sezioni": [
+    "riforme",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/valutazione-dirigenti-scolastici-2025-26-l11-gennaio-arriva-la-notifica-del-punteggio-fino-al-21-per-accettare-o-chiedere-il-riesame/",
+   "titolo": "Valutazione dirigenti scolastici 2025/26, l’11 gennaio arriva la notifica del punteggio: fino al 21 per accettare o chiedere il riesame",
+   "abstract": "Lunedì 11 gennaio tutti i dirigenti scolastici riceveranno via e-mail la notifica della scheda di valutazione relativa all'anno scolastico 2025/2026. L'articolo Valutazione dirigenti scolastici 2025/26, l’11 gennaio arriva la notifica del punteggio: fino al 21 per accettare o…",
+   "data": "2027-01-02",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Dirigenti scolastici",
+    "Scuole"
+   ],
+   "id": "f33e2fc73f2f",
+   "raccolto": "2027-01-02",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/semestre-filtro-medicina-2026-27-seconda-prova-l11-gennaio-iscrizioni-fino-all8-31-domande-per-materia-cosa-sapere/",
+   "titolo": "Semestre filtro Medicina 2026/27: seconda prova l’11 gennaio, iscrizioni fino all’8. 31 domande per materia, cosa sapere",
+   "abstract": "Dopo il primo appello del 10 dicembre 2026, si avvicina il secondo appuntamento con gli esami del semestre filtro per l'anno accademico 2026/2027. L'articolo Semestre filtro Medicina 2026/27: seconda prova l’11 gennaio, iscrizioni fino all’8. 31 domande per materia, cosa sapere…",
+   "data": "2027-01-02",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti",
+    "Università"
+   ],
+   "id": "cb6add1a137f",
+   "raccolto": "2027-01-02",
+   "sezioni": [
+    "esami",
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/occupano-la-scuola-e-saltano-le-lezioni-il-dirigente-scolastico-dispone-incontri-obbligatori-con-esperti-di-diritto-e-con-le-forze-dellordine",
+   "titolo": "Occupano la scuola e saltano le lezioni, il Dirigente scolastico dispone incontri obbligatori con esperti di diritto e con le Forze dell’ordine",
+   "abstract": "Incontri obbligatori di educazione alla legalità, tenuti da esperti di diritto e rappresentanti delle Forze dell’ordine, per gli studenti che hanno partecipato ad assenze collettive reiterate e all’occupazione dei locali scolastici. È quanto disposto dal dirigente scolastico di…",
+   "data": "2027-01-02",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "Dirigente scolastico",
+    "Occupazioni",
+    "Sanzioni disciplinari"
+   ],
+   "id": "cacce137e586",
+   "raccolto": "2027-01-02",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/il-dirigente-scolastico-e-i-suoi-collaboratori-hanno-lobbligo-di-prevenire-e-contrastare-il-clima-stressogeno-a-scuola",
+   "titolo": "Il dirigente scolastico e i suoi collaboratori hanno l’obbligo di prevenire e contrastare il clima stressogeno a scuola",
+   "abstract": "Una docente X ci scrive denunciando che nella sua scuola c’è un clima altamente stressogeno generato dalla poca attenzione organizzativa da parte del dirigente scolastico e dei suoi collaboratori. Ordini di servizio che arrivano all’ultimo momento sul cellulare privato, richiami…",
+   "data": "2027-01-02",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Dirigenti",
+    "Docenti",
+    "Collaboratori dei Dirigenti scolastici",
+    "Stress a scuola",
+    "Stress da lavoro correlato"
+   ],
+   "id": "fbe313296915",
+   "raccolto": "2027-01-02",
+   "sezioni": [
+    "riforme",
+    "personale",
+    "innovazione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/graduatorie-ata-2027-ciad-in-scadenza-nel-2028-bisognera-rinnovarla-durante-il-triennio-il-chiarimento-dellanief/",
+   "titolo": "Graduatorie ATA 2027, CIAD in scadenza nel 2028: bisognerà rinnovarla durante il triennio? Il chiarimento dell’ANIEF",
+   "abstract": "Che cosa accade se la certificazione internazionale di alfabetizzazione digitale, necessaria per l'accesso a determinati profili ATA, è valida al momento della domanda di aggiornamento del 2027 ma scade nel corso del successivo triennio? Sarà necessario rinnovarla immediatamente…",
+   "data": "2027-01-02",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "ATA"
+   ],
+   "id": "44325ab05b9c",
+   "raccolto": "2027-01-02",
+   "sezioni": [
+    "personale",
+    "innovazione"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/erasmus-dal-1-gennaio-sono-tornati-svizzera-e-regno-unito-nuove-opportunita-per-studenti-docenti-e-scuole/",
+   "titolo": "Erasmus+, dal 1° gennaio sono tornati Svizzera e Regno Unito: nuove opportunità per studenti, docenti e scuole",
+   "abstract": "Dal 1° gennaio 2027 Svizzera e Regno Unito sono tornati nel programma Erasmus+, ampliando le opportunità di studio, formazione e cooperazione internazionale per studenti, docenti, personale educativo e organizzazioni. L'articolo Erasmus+, dal 1° gennaio sono tornati Svizzera e…",
+   "data": "2027-01-02",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti",
+    "Scuole",
+    "erasmus+"
+   ],
+   "id": "f304603402d1",
+   "raccolto": "2027-01-02",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/dispersione-scolastica-a-torino-il-quartiere-in-cui-si-cresce-e-le-risorse-familiari-pesano",
+   "titolo": "Dispersione scolastica, a Torino il quartiere in cui si cresce e le risorse familiari pesano",
+   "abstract": "A Torino il quartiere in cui si cresce e le risorse familiari pesano sul percorso scolastico. Lo mostra la ricerca pubblicata su Ricreazione, rivista curata dal presidente Invalsi Roberto Ricci, sulla dispersione implicita, che riguarda chi ottiene il diploma senza raggiungere…",
+   "data": "2027-01-02",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Dispersione scolastica",
+    "Torino"
+   ],
+   "id": "ea94ba3c642b",
+   "raccolto": "2027-01-02",
+   "sezioni": [
+    "esami",
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/dsa-e-pdp-attenzione-alla-privacy-anche-le-informazioni-sulle-misure-compensative-e-dispensative-sono-dati-relativi-alla-salute/",
+   "titolo": "DSA e PDP: attenzione alla privacy. Anche le informazioni sulle misure compensative e dispensative sono dati relativi alla salute",
+   "abstract": "Le informazioni relative ai disturbi specifici dell’apprendimento e alle misure compensative e dispensative previste dai Piani didattici personalizzati (PDP) costituiscono dati personali relativi alla salute degli studenti. L'articolo DSA e PDP: attenzione alla privacy. Anche le…",
+   "data": "2027-01-02",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Scuole",
+    "pdp",
+    "privacy"
+   ],
+   "id": "d8d731a7cf11",
+   "raccolto": "2027-01-02",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/bocciatura-di-unalunna-con-fobia-scolastica-il-tar-esclude-il-risarcimento-dei-danni",
+   "titolo": "Bocciatura di un’alunna con fobia scolastica, il TAR esclude il risarcimento dei danni",
+   "abstract": "Con la sentenza n. 600 del 24 dicembre 2026, il TAR Abruzzo, sezione staccata di Pescara, ha respinto la richiesta di risarcimento dei danni avanzata dai genitori di un’alunna che, inizialmente non ammessa all’Esame di Stato conclusivo del primo ciclo di istruzione, non aveva…",
+   "data": "2027-01-02",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Ansia",
+    "Bocciatura",
+    "Tar"
+   ],
+   "id": "12aebacb9d54",
+   "raccolto": "2027-01-02",
+   "sezioni": [
+    "esami",
+    "studenti"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.orizzontescuola.it/alunna-con-fobia-scolastica-non-ammessa-allesame-di-terza-media-i-genitori-fanno-ricorso-il-tar-nega-il-risarcimento/",
+   "titolo": "Alunna con fobia scolastica non ammessa all’esame di terza media, i genitori fanno ricorso: il TAR nega il risarcimento",
+   "abstract": "Un'alunna con una fobia scolastica documentata ha sostenuto l'esame di terza media a ottobre, in una sessione organizzata apposta per ordine di un tribunale. L'articolo Alunna con fobia scolastica non ammessa all’esame di terza media, i genitori fanno ricorso: il TAR nega il…",
+   "data": "2027-01-02",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Sentenze"
+   ],
+   "id": "fe1c0f85a507",
+   "raccolto": "2027-01-02",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
   {
    "url": "https://www.orizzontescuola.it/senza-frustrazione-non-si-cresce-il-monito-di-paolo-crepet-contro-liperprotezione-adulta-spianare-la-strada-indebolisce-i-giovani-il-fallimento-forma-il-carattere/",
    "titolo": "“Senza frustrazione non si cresce”, il monito di Paolo Crepet contro l’iperprotezione adulta: “Spianare la strada indebolisce i giovani, il fallimento forma il carattere”",
