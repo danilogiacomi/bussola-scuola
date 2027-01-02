@@ -1,35 +1,35 @@
 {
- "aggiornato": "2027-01-02T12:15:46+00:00",
+ "aggiornato": "2027-01-02T19:28:27+00:00",
  "fonti": {
   "mim": {
    "esito": "ok",
    "voci": 406,
-   "controllato": "2027-01-02T12:15:46+00:00",
-   "ultimo_ok": "2027-01-02T12:15:46+00:00"
+   "controllato": "2027-01-02T19:28:27+00:00",
+   "ultimo_ok": "2027-01-02T19:28:27+00:00"
   },
   "gu": {
    "esito": "ok",
    "voci": 0,
-   "controllato": "2027-01-02T12:15:46+00:00",
-   "ultimo_ok": "2027-01-02T12:15:46+00:00"
+   "controllato": "2027-01-02T19:28:27+00:00",
+   "ultimo_ok": "2027-01-02T19:28:27+00:00"
   },
   "indire": {
    "esito": "ok",
    "voci": 40,
-   "controllato": "2027-01-02T12:15:46+00:00",
-   "ultimo_ok": "2027-01-02T12:15:46+00:00"
+   "controllato": "2027-01-02T19:28:27+00:00",
+   "ultimo_ok": "2027-01-02T19:28:27+00:00"
   },
   "orizzontescuola": {
    "esito": "ok",
    "voci": 27,
-   "controllato": "2027-01-02T12:15:46+00:00",
-   "ultimo_ok": "2027-01-02T12:15:46+00:00"
+   "controllato": "2027-01-02T19:28:27+00:00",
+   "ultimo_ok": "2027-01-02T19:28:27+00:00"
   },
   "tecnicadellascuola": {
    "esito": "ok",
-   "voci": 28,
-   "controllato": "2027-01-02T12:15:46+00:00",
-   "ultimo_ok": "2027-01-02T12:15:46+00:00"
+   "voci": 27,
+   "controllato": "2027-01-02T19:28:27+00:00",
+   "ultimo_ok": "2027-01-02T19:28:27+00:00"
   }
  },
  "notizie": [
@@ -92,6 +92,24 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/valditara-la-liberta-di-insegnamento-non-e-liberta-di-indottrinamento-continuero-a-difendere-studenti-e-docenti/",
+   "titolo": "Valditara: “La libertà di insegnamento non è libertà di indottrinamento. Continuerò a difendere studenti e docenti”",
+   "abstract": "\"Contro ogni invito all'omertà, contro ogni intimidazione, continuerò a difendere il diritto degli studenti ad avere una istruzione seria e pluralista, capace di favorire la libertà di giudizio e lo spirito critico di ogni giovane\". L'articolo Valditara: “La libertà di…",
+   "data": "2027-01-02",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica"
+   ],
+   "id": "af21ebb464bb",
+   "raccolto": "2027-01-02",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.orizzontescuola.it/semestre-filtro-medicina-2026-27-seconda-prova-l11-gennaio-iscrizioni-fino-all8-31-domande-per-materia-cosa-sapere/",
    "titolo": "Semestre filtro Medicina 2026/27: seconda prova l’11 gennaio, iscrizioni fino all’8. 31 domande per materia, cosa sapere",
    "abstract": "Dopo il primo appello del 10 dicembre 2026, si avvicina il secondo appuntamento con gli esami del semestre filtro per l'anno accademico 2026/2027. L'articolo Semestre filtro Medicina 2026/27: seconda prova l’11 gennaio, iscrizioni fino all’8. 31 domande per materia, cosa sapere…",
@@ -111,6 +129,44 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/riforma-istituti-tecnici-il-ministero-i-tagli-fesserie-solo-polemiche-strumentali-le-scuole-non-hanno-bisogno-di-ricette-ma-di-orientamenti-chiari/",
+   "titolo": "Riforma istituti tecnici, il Ministero: “I tagli? Fesserie, solo polemiche strumentali. Le scuole non hanno bisogno di ricette, ma di orientamenti chiari”",
+   "abstract": "Un intervento franco, dichiarato fin dalle premesse come \"meno politicamente corretto\", quello di Ettore Acerra, Direttore generale per l'istruzione tecnica e professionale e per la formazione tecnica superiore del Ministero dell'Istruzione e del Merito. Nel suo intervento, a…",
+   "data": "2027-01-02",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Politica scolastica",
+    "Riforme"
+   ],
+   "id": "862f08cdf5df",
+   "raccolto": "2027-01-02",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": true
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/registrazioni-in-classe-usb-contro-valditara-la-scuola-non-e-il-grande-fratello",
+   "titolo": "Registrazioni in classe, USB contro Valditara: “La scuola non è il Grande Fratello”",
+   "abstract": "Il caso della registrazione in classe di una docente che avrebbe criticato il Governo continua a far discutere. USB Scuola contesta il ministro dell’Istruzione Giuseppe Valditara, secondo cui uno studente può usare il cellulare per documentare un fatto che viola le norme. Per il…",
+   "data": "2027-01-02",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "audio docente",
+    "Giuseppe Valditara",
+    "Usb Scuola"
+   ],
+   "id": "4476fd84e433",
+   "raccolto": "2027-01-02",
+   "sezioni": [
+    "riforme"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.tecnicadellascuola.it/occupano-la-scuola-e-saltano-le-lezioni-il-dirigente-scolastico-dispone-incontri-obbligatori-con-esperti-di-diritto-e-con-le-forze-dellordine",
    "titolo": "Occupano la scuola e saltano le lezioni, il Dirigente scolastico dispone incontri obbligatori con esperti di diritto e con le Forze dell’ordine",
    "abstract": "Incontri obbligatori di educazione alla legalità, tenuti da esperti di diritto e rappresentanti delle Forze dell’ordine, per gli studenti che hanno partecipato ad assenze collettive reiterate e all’occupazione dei locali scolastici. È quanto disposto dal dirigente scolastico di…",
@@ -124,6 +180,43 @@
     "Sanzioni disciplinari"
    ],
    "id": "cacce137e586",
+   "raccolto": "2027-01-02",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.tecnicadellascuola.it/nuovi-criteri-per-determinare-gli-organico-nella-scuola-italiana-la-proposta-di-scuola-bene-comune",
+   "titolo": "Nuovi criteri per determinare gli organico nella scuola italiana: la proposta di Scuola Bene Comune",
+   "abstract": "Da Libero Tassella (Scuola Bene Comune) riceviamo e pubblichiamo La determinazione della pianta organica nella scuola italiana non può più essere affidata al solo conteggio degli alunni per classe, secondo parametri rigidi fissati per legge. Il numero è un dato necessario, ma…",
+   "data": "2027-01-02",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Attualità",
+    "organici ata",
+    "organici docenti"
+   ],
+   "id": "43026efbaa30",
+   "raccolto": "2027-01-02",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/la-riccheizza-dei-giovani-dipende-di-piu-dalleredita-o-dallistruzione-ecco-cosa-risponde-uno-studio-di-bankitalia/",
+   "titolo": "La ricchezza dei giovani dipende più dall’eredità o dall’istruzione? Ecco cosa risponde uno studio di Bankitalia",
+   "abstract": "Le eredità possono aiutare le generazioni più giovani ad accumulare patrimonio, ma rischiano anche di trasmettere nel tempo i vantaggi economici delle famiglie più ricche. È il doppio effetto evidenziato da uno studio della Banca d’Italia, basato su simulazioni e sui dati…",
+   "data": "2027-01-02",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "a953e9d0568e",
    "raccolto": "2027-01-02",
    "sezioni": [
     "studenti"
@@ -192,6 +285,25 @@
    "superiori": false
   },
   {
+   "url": "https://www.tecnicadellascuola.it/dispersione-scolastica-nuovi-finanziamenti-nella-legge-di-bilancio-2027-dal-d-m-170-2022-al-coinvolgimento-del-territorio",
+   "titolo": "Dispersione scolastica, nuovi finanziamenti nella Legge di Bilancio 2027: dal D.M. 170/2022 al coinvolgimento del territorio",
+   "abstract": "Con la legge 30 dicembre 2026, n. 242, è stato istituito un fondo di due milioni di euro, ripartiti tra il 2027 e il 2028, destinato al contrasto della dispersione scolastica e dell’abbandono precoce dei percorsi di istruzione e formazione. La nuova disposizione si inserisce nel…",
+   "data": "2027-01-02",
+   "fonte": "tecnicadellascuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Studenti e genitori",
+    "Dispersione scolastica"
+   ],
+   "id": "399198bad08e",
+   "raccolto": "2027-01-02",
+   "sezioni": [
+    "studenti",
+    "inclusione"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.tecnicadellascuola.it/dispersione-scolastica-a-torino-il-quartiere-in-cui-si-cresce-e-le-risorse-familiari-pesano",
    "titolo": "Dispersione scolastica, a Torino il quartiere in cui si cresce e le risorse familiari pesano",
    "abstract": "A Torino il quartiere in cui si cresce e le risorse familiari pesano sul percorso scolastico. Lo mostra la ricerca pubblicata su Ricreazione, rivista curata dal presidente Invalsi Roberto Ricci, sulla dispersione implicita, che riguarda chi ottiene il diploma senza raggiungere…",
@@ -213,6 +325,24 @@
    "superiori": false
   },
   {
+   "url": "https://www.orizzontescuola.it/didattica-a-distanza-per-le-aree-interessate-dalla-guerra-nel-golfo-emirati-chiudono-asili-scuole-e-universita/",
+   "titolo": "Didattica a distanza per le aree interessate dalla guerra nel golfo. Emirati chiudono asili, scuole e Università",
+   "abstract": "Gli Emirati Arabi Uniti spostano online le attività di asili, scuole e istituti di istruzione superiore a partire da lunedì 4 gennaio. La misura riguarda studenti, docenti e personale amministrativo degli istituti pubblici e privati in tutto il Paese. Le autorità hanno…",
+   "data": "2027-01-02",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "295aa14ca1a3",
+   "raccolto": "2027-01-02",
+   "sezioni": [
+    "studenti",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.orizzontescuola.it/dsa-e-pdp-attenzione-alla-privacy-anche-le-informazioni-sulle-misure-compensative-e-dispensative-sono-dati-relativi-alla-salute/",
    "titolo": "DSA e PDP: attenzione alla privacy. Anche le informazioni sulle misure compensative e dispensative sono dati relativi alla salute",
    "abstract": "Le informazioni relative ai disturbi specifici dell’apprendimento e alle misure compensative e dispensative previste dai Piani didattici personalizzati (PDP) costituiscono dati personali relativi alla salute degli studenti. L'articolo DSA e PDP: attenzione alla privacy. Anche le…",
@@ -229,6 +359,26 @@
    "sezioni": [
     "studenti",
     "inclusione"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/compiti-delle-vacanze-giusina-in-cucina-un-supplizio-per-bambini-e-genitori-anche-il-cagnolino-non-ne-puo-piu-sui-social-arrivano-le-proteste/",
+   "titolo": "Compiti delle vacanze, ‘Giusina in cucina’: “Un supplizio per bambini e genitori”. Anche il cagnolino non ne può più, sui social arrivano le proteste",
+   "abstract": "Per Giusina in cucina le vacanze di Natale hanno un sottofondo poco festivo: \" Anche lui non ne può più… compiti compiti e ancora compiti. Queste “bellissime” vacanze sono un supplizio per i bambini e per i genitori \". Quel \"lui\" è il cagnolino di casa, ormai coinvolto suo…",
+   "data": "2027-01-02",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca",
+    "Docenti",
+    "Genitori"
+   ],
+   "id": "962e9a4a7c70",
+   "raccolto": "2027-01-02",
+   "sezioni": [
+    "studenti",
+    "personale"
    ],
    "superiori": false
   },
@@ -254,6 +404,24 @@
    "superiori": true
   },
   {
+   "url": "https://www.orizzontescuola.it/ansia-scolastica-quando-rivolgersi-a-uno-psicologo-o-psicoterapeuta-chiedere-aiuto-non-significa-essere-malati/",
+   "titolo": "Ansia scolastica, quando rivolgersi a uno psicologo o psicoterapeuta? Chiedere aiuto non significa essere malati",
+   "abstract": "Ne ha parlato Elisabetta Rita Pasqualetto, psicologa e psicoterapeuta, esperta di disagio psicologico, adolescenza e relazioni familiari, durante Scuola in ascolto, la rubrica di Orizzonte Scuola condotta da Francesco Bunetto. L'articolo Ansia scolastica, quando rivolgersi a uno…",
+   "data": "2027-01-02",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Docenti"
+   ],
+   "id": "6c1997daff33",
+   "raccolto": "2027-01-02",
+   "sezioni": [
+    "riforme",
+    "personale"
+   ],
+   "superiori": false
+  },
+  {
    "url": "https://www.orizzontescuola.it/alunna-con-fobia-scolastica-non-ammessa-allesame-di-terza-media-i-genitori-fanno-ricorso-il-tar-nega-il-risarcimento/",
    "titolo": "Alunna con fobia scolastica non ammessa all’esame di terza media, i genitori fanno ricorso: il TAR nega il risarcimento",
    "abstract": "Un'alunna con una fobia scolastica documentata ha sostenuto l'esame di terza media a ottobre, in una sessione organizzata apposta per ordine di un tribunale. L'articolo Alunna con fobia scolastica non ammessa all’esame di terza media, i genitori fanno ricorso: il TAR nega il…",
@@ -265,6 +433,23 @@
     "Sentenze"
    ],
    "id": "fe1c0f85a507",
+   "raccolto": "2027-01-02",
+   "sezioni": [
+    "studenti"
+   ],
+   "superiori": false
+  },
+  {
+   "url": "https://www.orizzontescuola.it/80-euro-ogni-due-mesi-al-via-dal-1-gennaio-i-moduli-per-la-carta-acquisti-destinata-a-genitori-di-bimbi-sotto-i-3-anni-e-over-65-moduli/",
+   "titolo": "80 euro ogni due mesi: al via dal 1° gennaio i moduli per la Carta Acquisti destinata a genitori di bimbi sotto i 3 anni e over 65. MODULI",
+   "abstract": "Dal 1° gennaio sono disponibili sul sito del Ministero dell'Economia e delle Finanze i moduli per richiedere la Carta Acquisti, il contributo di 80 euro bimestrali destinato ai cittadini di età pari o superiore ai 65 anni e ai genitori di bambini di età inferiore ai tre anni per…",
+   "data": "2027-01-02",
+   "fonte": "orizzontescuola",
+   "tipo": "notizia",
+   "categorie": [
+    "Cronaca"
+   ],
+   "id": "711f1964cbd0",
    "raccolto": "2027-01-02",
    "sezioni": [
     "studenti"
